@@ -1,0 +1,209 @@
+{
+ "run": {
+  "_in": [
+   "app:b-exp-upworthy"
+  ],
+  "packages_in_file": 22666,
+  "tests_in_file": 4873,
+  "tests_flagged": 1050,
+  "tests_with_fewer_than_two_packages": 3,
+  "tests_whose_control_has_no_clicks": 1,
+  "treatment_arms": 14551,
+  "retained_tests": 3819,
+  "months": 22,
+  "looks": 40,
+  "replicate_streams_per_arm": 8,
+  "trajectories": 116408,
+  "permutations": 200,
+  "quadrature_nodes": 64,
+  "percentile_bins": 20,
+  "min_impressions": 1000,
+  "discovery_level": 20
+ },
+ "headline_reading": {
+  "at": [
+   "click streams, the timing panel reads",
+   "its timing panel reads an estimated debt of about"
+  ],
+  "last_maximum": [
+   0.790604626622286,
+   0.7885463013156373
+  ]
+ },
+ "maximum_reports_caption": {
+  "at": [
+   "the two maximum reports read"
+  ],
+  "last_maximum": [
+   0.790604626622286,
+   0.7885463013156373
+  ],
+  "first_maximum": [
+   0.7517711989152781,
+   0.7487908321857119
+  ]
+ },
+ "discovery_reported_at_last_look": {
+  "at": [
+   "on a minority of trajectories:",
+   "reported at the last look with independent clicks, and"
+  ],
+  "share": [
+   0.9040100336746615,
+   0.9231925640849427
+  ]
+ },
+ "discovery_floors": {
+  "at": [
+   "under both unit models, against permutation floors of"
+  ],
+  "floor": [
+   1.3673668829926275e-05,
+   5.394496216790003e-06
+  ]
+ },
+ "last_maximum_reading": {
+  "at": [
+   "interim look. It reads",
+   "its estimated debt reads"
+  ],
+  "reading": [
+   0.790604626622286,
+   0.7885463013156373
+  ],
+  "debt": [
+   0.7913617398922357,
+   0.7892584614225164
+  ]
+ },
+ "last_maximum_floor_multiple": {
+  "at": [
+   "about a thousand times its permutation floor"
+  ],
+  "debt_over_floor": [
+   1045.2355959167303,
+   1108.2598615095628
+  ]
+ },
+ "maximum_reports_floor_multiple": {
+  "at": [
+   "more than eight hundred times"
+  ],
+  "smallest_debt_over_floor": 866.7685519395966
+ },
+ "first_maximum_reading": {
+  "at": [
+   "more than one look, and it reads",
+   "the same selection reads",
+   "attains its maximum, reads"
+  ],
+  "reading": [
+   0.7517711989152781,
+   0.7487908321857119
+  ]
+ },
+ "maximum_reports_index_spread": {
+  "at": [
+   "with a standard deviation between",
+   "against permutation floors between"
+  ],
+  "index_sd": [
+   0.7742382833970484,
+   0.7997902265518804
+  ],
+  "floor": [
+   0.04054594407426354,
+   0.04326458322655734
+  ]
+ },
+ "last_maximum_index_spread": {
+  "at": [
+   "spreads across trajectories with a standard deviation of",
+   "against a permutation floor of"
+  ],
+  "index_sd": [
+   0.7997902265518804,
+   0.7935703603710514
+  ],
+  "floor": [
+   0.04326458322655734,
+   0.04260338052489682
+  ]
+ },
+ "last_maximum_index_percentiles": {
+  "at": [
+   "percentiles are"
+  ],
+  "q05": 0.30157011369788844,
+  "q95": 2.7501577928322174
+ },
+ "maximum_reports_covariance_z": {
+  "at": [
+   "at $z$ between"
+  ],
+  "z": [
+   215.99107182027424,
+   239.09939717237935
+  ]
+ },
+ "introduction": {
+  "_in": "sec:intro",
+  "last_maximum_reading": [
+   0.790604626622286,
+   0.7885463013156373
+  ]
+ },
+ "exact_readings_and_data": {
+  "_in": "sec:exp-click-streams",
+  "last_maximum_reading": [
+   0.790604626622286,
+   0.7885463013156373
+  ],
+  "last_maximum_index_sd": [
+   0.7997902265518804,
+   0.7935703603710514
+  ],
+  "last_maximum_index_sd_floor": [
+   0.04326458322655734,
+   0.04260338052489682
+  ]
+ },
+ "timing_panel_appendix": {
+  "_in": [
+   "app:b-exp-upworthy",
+   "tab:upworthy-timing"
+  ],
+  "last_maximum_reading": [
+   0.790604626622286,
+   0.7885463013156373
+  ],
+  "first_maximum_reading": [
+   0.7517711989152781,
+   0.7487908321857119
+  ],
+  "discovery_share_reported_at_the_last_look": [
+   0.9040100336746615,
+   0.9231925640849427
+  ],
+  "discovery_floor": [
+   1.3673668829926275e-05,
+   5.394496216790003e-06
+  ],
+  "maximum_reports_index_sd": [
+   0.7742382833970484,
+   0.7997902265518804
+  ],
+  "maximum_reports_index_sd_floor": [
+   0.04054594407426354,
+   0.04326458322655734
+  ],
+  "last_maximum_index_percentiles_5_95": [
+   0.30157011369788844,
+   2.7501577928322174
+  ],
+  "maximum_reports_covariance_z": [
+   215.99107182027424,
+   239.09939717237935
+  ]
+ }
+}

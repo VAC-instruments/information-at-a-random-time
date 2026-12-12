@@ -1,0 +1,8022 @@
+{
+ "experiment": "current_record_concordance",
+ "paper": "Information at a random time",
+ "registry_data_timestamp": "2026-12-03T10:00:05",
+ "registry_api_version": "2.0.5",
+ "query": {
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "query.term": "AREA[HasResults]true",
+  "pageSize": 1000,
+  "page": 1
+ },
+ "match_threshold": 0.5,
+ "page_trials": 1000,
+ "compared_trials": 1000,
+ "differing_trials": 0,
+ "agreeing_share": 1.0,
+ "count_mismatch_trials": 1,
+ "control_differing_trials": 999,
+ "control_differing_share": 0.999,
+ "trials": [
+  {
+   "nct": "NCT02573597",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01541397",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03174197",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03684590",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01211197",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00624013",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02741713",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01658813",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03053960",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00693160",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01018420",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00846482",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02137382",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02720224",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01389024",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04016623",
+   "registered_primaries": 12,
+   "posted_primaries": 12,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00823459",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03315780",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05327296",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01923896",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01082588",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04029688",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04568603",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02997761",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02469961",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04798586",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00756470",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04118270",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03761173",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02970669",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01138969",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02721069",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04434469",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00724854",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01907854",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02659605",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01312805",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04274894",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03264066",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02703922",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01743729",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05979831",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00762502",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06520553",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05418153",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02642653",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01668537",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01283997",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01250990",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03761810",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02701413",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02375113",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00583713",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04615182",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01109524",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01404923",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00390780",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00740480",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01313780",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02797080",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00794196",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00316862",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04028388",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01672788",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02891603",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03054103",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00820027",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02383927",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02200042",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02195986",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05287373",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03834883",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04118283",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00490841",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00978341",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05932654",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01987505",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01200394",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02786966",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02655666",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01240356",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04114656",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01440322",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01856322",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00546351",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01200329",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04337931",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05897853",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01306253",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00516737",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03779113",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02254460",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02943460",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04180020",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01287520",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05425420",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01994382",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03323723",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01850823",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01169259",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02862080",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01514279",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00363779",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01882062",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01009346",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02784496",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01586962",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01492088",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02006888",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02147288",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00441727",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00038142",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04854642",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01135186",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01050673",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05104073",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00929773",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02919969",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02491983",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03183141",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01251354",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02556554",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02915705",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01722994",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02910466",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03884556",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02298322",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01660022",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05239494",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04894994",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00303966",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02814890",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00604890",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01868997",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01662960",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00684320",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03490760",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03077620",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01626820",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00239720",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01114724",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00644423",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04456959",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01602380",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03017079",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04857996",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03973996",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03314662",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00683046",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03194646",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02617888",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02756403",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03338803",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00828061",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00089661",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03086486",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01137786",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03554486",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03248570",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02380183",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00755183",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00684541",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06073054",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05892341",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01620541",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02387554",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01673854",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01117454",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06272383",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05138783",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00999141",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00547105",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05677256",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03427866",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00930722",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00995722",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05827094",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05525494",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02207556",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05485922",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01857622",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04633122",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02476851",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02127710",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01536197",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02224313",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01337960",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04373460",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04028960",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00174460",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03353220",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05230082",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02957682",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01867424",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00767624",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00364923",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01817959",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04465396",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00519896",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01986946",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00894803",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00049127",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00274742",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01490086",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00306670",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01027273",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02735473",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01370369",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03342469",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06137183",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01819883",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03772041",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00142454",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05741294",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01537666",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03058666",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01827956",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00336856",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03801356",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00672256",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01597856",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03936322",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01353222",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00967551",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00959751",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05296629",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01917929",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02623829",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06167031",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03664531",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01262560",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01069120",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04523220",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02100124",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT07161024",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02341859",
+   "registered_primaries": 26,
+   "posted_primaries": 26,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02393859",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00487279",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03421496",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01849562",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00643162",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01191788",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02107703",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03126227",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00112827",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04632927",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01593761",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT07046403",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03992261",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02582242",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05257486",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03585270",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01022073",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00587769",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02502383",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01611883",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02754141",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05549505",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02106494",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01358266",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04192266",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00734656",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00357656",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05028751",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00740129",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01513902",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00108953",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02734953",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02838420",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04289623",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05766423",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02548559",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00602459",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03015259",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04047979",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05458479",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00491179",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00890396",
+   "registered_primaries": 10,
+   "posted_primaries": 10,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03998462",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00905346",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04972162",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00379288",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01382303",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01763827",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02958527",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01928927",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03798327",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00547586",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01620086",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00939770",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00723073",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04646473",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00450073",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03801369",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01419769",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00215683",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01033383",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01913041",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00717405",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05184894",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03036566",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02760056",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02958956",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00647556",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05979922",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00881751",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00354029",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01875731",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03350451",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03745651",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04796831",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02675231",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01559090",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02354690",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01036490",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02095197",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03733990",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02755090",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02973997",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05595213",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02410213",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01146613",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04048460",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02587520",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02875860",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03925324",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04233424",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06274723",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02210559",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00223080",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04782180",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03817879",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02554279",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01605396",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02405962",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00514046",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01114646",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00186446",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03375203",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01117727",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00604461",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04356261",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00990561",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00739661",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00426842",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04094870",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00986570",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04616573",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05768373",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00190983",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01728454",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00905554",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04198805",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04724694",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06476366",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03759366",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01275729",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03164629",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05987813",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00977860",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02831660",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00879060",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02247960",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00701220",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01352182",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02478320",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04879524",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00809523",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02228980",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02830880",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04732780",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00958880",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05455580",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02930980",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00829179",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05023096",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02161562",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02371746",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04047446",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00309946",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04075903",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04536727",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03506061",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02579161",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01002742",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02952586",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03989570",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00515073",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00414973",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01640873",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01198769",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03632083",
+   "registered_primaries": 14,
+   "posted_primaries": 14,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01294241",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01220869",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01500083",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03709654",
+   "registered_primaries": 10,
+   "posted_primaries": 10,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01360554",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01081769",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01857583",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03941483",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00692341",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01289041",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02317705",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02240654",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04223505",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01734694",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00900666",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03095066",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02626156",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00612222",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00942331",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00632931",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03742102",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02316002",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00759902",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04428502",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02973802",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03210402",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01025453",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01589653",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00976937",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00965237",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04884945",
+   "registered_primaries": 10,
+   "posted_primaries": 10,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03913845",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04952753",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03470545",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01172145",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00401245",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05308472",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01312272",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00029172",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03011372",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00748072",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04267172",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01434472",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04098172",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00793572",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02015754",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02534805",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03143894",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03348956",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05058456",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03737994",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00887822",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00323453",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05513937",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02465437",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02833337",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04154345",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00194077",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00579501",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00823901",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01277601",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02708212",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04246801",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01514201",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00311181",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05604781",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06191419",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00068419",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01443728",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02958865",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01205165",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01238900",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06540807",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01918007",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03520036",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03151811",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02267811",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03452371",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02270671",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02942771",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02959671",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03916744",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06242444",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03070444",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04067544",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06173544",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00980044",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02295644",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01530256",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00332605",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00393705",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01833494",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00705666",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00929656",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01017029",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01500551",
+   "registered_primaries": 26,
+   "posted_primaries": 26,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02693002",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05664802",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00883337",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00420745",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05777772",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04396795",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04640077",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03475875",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01655901",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02729701",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03737812",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00300781",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00408681",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02389881",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00821119",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03813719",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02183519",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06292130",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00423930",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01528228",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT07317128",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02290028",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02925728",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03883165",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04037865",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00670007",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02499692",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00121836",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00632411",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03068611",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03451071",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00792571",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00337571",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02600871",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03722264",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04432064",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03074409",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02117999",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00368251",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02514551",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01157351",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00842829",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04117945",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02673372",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04658472",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00300495",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01365195",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02877095",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00813995",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01118975",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02956057",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04601857",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02186301",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03895801",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01887912",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00023712",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00337181",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01977781",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01214330",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03693430",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02813265",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05469100",
+   "registered_primaries": 17,
+   "posted_primaries": 17,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03489707",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00501007",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01947907",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05445492",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01536392",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00916136",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03228836",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00770211",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04377711",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02079844",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02150044",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00713544",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03929744",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04044534",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00539734",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02702609",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00483509",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00582309",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00597909",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02580799",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02836899",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05405244",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00880334",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02090764",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01068964",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00880464",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05170009",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04254809",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04808609",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01592851",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05126953",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01438853",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02455453",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01202253",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03296137",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02137772",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04173572",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03657095",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03433677",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05641077",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02764775",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00777257",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02979301",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01639001",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00654901",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02296801",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05236712",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01686581",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01833481",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01312519",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00269919",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05672030",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00409565",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01627067",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04150900",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00502307",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03865407",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00880607",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01462292",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05073692",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01964092",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04008836",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01117311",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03602911",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05268744",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03126344",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01712334",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03662334",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02397564",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02551809",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01770509",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03724032",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00440232",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00346632",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03972163",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00162266",
+   "registered_primaries": 14,
+   "posted_primaries": 14,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02649322",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01518322",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00725751",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03221751",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02389829",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01641653",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05176353",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03090737",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00986245",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05545072",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01830595",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05176639",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00829439",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04488575",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00712075",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00613301",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00717912",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02888119",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00389519",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03452228",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01902628",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01241565",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01072500",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04344600",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02285907",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01966107",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03650192",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01757392",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02441036",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02591511",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00918671",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01439971",
+   "registered_primaries": 17,
+   "posted_primaries": 17,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03549871",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00568334",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01995266",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01864005",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00622466",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02606305",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03535194",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04286529",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01484431",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05379231",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05094102",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03380845",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00104572",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06004895",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03656939",
+   "registered_primaries": 150,
+   "posted_primaries": 150,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01787175",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00766675",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04665375",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01697501",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05515601",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02345512",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04332419",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03409328",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04151628",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02306928",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01882465",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00064792",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00609492",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03278067",
+   "registered_primaries": 66,
+   "posted_primaries": 66,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04111536",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01377636",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00522171",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00545571",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00217971",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02027311",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05463744",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01857934",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02416934",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01896934",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01288534",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00530634",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02538354",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04855305",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03269994",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02476994",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01733056",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03638466",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01500629",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04638829",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04540302",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01623037",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01806545",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04178772",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02591472",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00810095",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02641639",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02116777",
+   "registered_primaries": 17,
+   "posted_primaries": 18,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01120275",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00215657",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03886701",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00807612",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02541812",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05657119",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02554019",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00407030",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01858428",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03145207",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04505592",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04253236",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04470544",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00928434",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04487834",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02402764",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00094809",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00674609",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03493451",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02599051",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01910129",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01525602",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01208402",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03314753",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05817045",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05095272",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01838395",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04271475",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01217801",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03977701",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05166512",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03778112",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03896581",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04592419",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00771030",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00671528",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04689828",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00082628",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05199467",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03399500",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06172907",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00684307",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05026736",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02275611",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03317834",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00703534",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00746564",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03152409",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02141399",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01807598",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02208063",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02492763",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01572675",
+   "registered_primaries": 12,
+   "posted_primaries": 12,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00903357",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01201057",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01220401",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04944901",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04588519",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00041119",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01190930",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00770328",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02791230",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01462630",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04910100",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05912400",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01487200",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01349192",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03448536",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01685411",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02724644",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04229134",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00764699",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01540409",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02712099",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02459899",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01898299",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00856999",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03689699",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04327999",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00817999",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00763698",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03549598",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02891798",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03018587",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02356887",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01334554",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01854554",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02854605",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03806556",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05162066",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04424966",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00280566",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03483922",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00633022",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02232022",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03167151",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00171951",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01171651",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02955329",
+   "registered_primaries": 11,
+   "posted_primaries": 11,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02600429",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02161731",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00991302",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05331053",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02554253",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04772053",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05554237",
+   "registered_primaries": 46,
+   "posted_primaries": 46,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00443872",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00587795",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03330795",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00315939",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00304239",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04114539",
+   "registered_primaries": 22,
+   "posted_primaries": 22,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02158975",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02568475",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01866475",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03362112",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03115112",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00555581",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01967719",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01511419",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00262028",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01764919",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00729365",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02063867",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06934993",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01156116",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03003793",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01809106",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01031706",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02440204",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02975804",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00601484",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02159547",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02288247",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00557349",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02593149",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01252238",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05388058",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00866658",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00124748",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03049748",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00555555",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05866926",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00492726",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01028378",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02393885",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01366443",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00614315",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04622735",
+   "registered_primaries": 5,
+   "posted_primaries": 5,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05457608",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01136408",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05131308",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01139008",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02911025",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00707876",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02679976",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00377676",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02396589",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02728089",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00455650",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04738591",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00703391",
+   "registered_primaries": 16,
+   "posted_primaries": 16,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02459574",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04614974",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01249118",
+   "registered_primaries": 18,
+   "posted_primaries": 18,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06203990",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03219190",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04033991",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01512797",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01395797",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00809133",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01662752",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02614547",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04049747",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00589849",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03737058",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01973348",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01551758",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05444855",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02028455",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04511026",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01569126",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02094755",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02238626",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00559585",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00887315",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00714415",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00667615",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01159535",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00421408",
+   "registered_primaries": 7,
+   "posted_primaries": 7,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01870076",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00362440",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02880189",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00577889",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04195750",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02259517",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00079040",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04365868",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03319368",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03123250",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01256450",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05263791",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01701674",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04298918",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01929018",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00763490",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04833790",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02576990",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03477006",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01885104",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03220204",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04370704",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01802333",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00944047",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04727047",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01521949",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05198349",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02096458",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02248558",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03506815",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00958243",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01605435",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03772925",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02537717",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01641640",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02349789",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02907268",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01188668",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04822350",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00032591",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00642174",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04145518",
+   "registered_primaries": 8,
+   "posted_primaries": 8,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06631274",
+   "registered_primaries": 4,
+   "posted_primaries": 4,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01370018",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01613118",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01513590",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03863197",
+   "registered_primaries": 6,
+   "posted_primaries": 6,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04639310",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00667810",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT07004010",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03319810",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT06405893",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00901316",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00405821",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00429416",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01374516",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03883906",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02343406",
+   "registered_primaries": 9,
+   "posted_primaries": 9,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01568606",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01883804",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01976104",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05238233",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00440947",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03060447",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02442349",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04942938",
+   "registered_primaries": 14,
+   "posted_primaries": 14,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04922255",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03023826",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03292926",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03885726",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01411085",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00506285",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01655043",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01930643",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04320615",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04671615",
+   "registered_primaries": 17,
+   "posted_primaries": 17,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04981717",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02371889",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04711850",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00467350",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01884350",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01925950",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03526250",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05448950",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01266850",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00430950",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01912950",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT02230891",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03152591",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04212221",
+   "registered_primaries": 3,
+   "posted_primaries": 3,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT05346406",
+   "registered_primaries": 2,
+   "posted_primaries": 2,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT03438006",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT00250484",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT04752033",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  },
+  {
+   "nct": "NCT01369147",
+   "registered_primaries": 1,
+   "posted_primaries": 1,
+   "dropped_primaries": 0,
+   "added_primaries": 0,
+   "primaries_differ": false
+  }
+ ]
+}

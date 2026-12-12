@@ -1,0 +1,319 @@
+{
+  "experiment": "pwc_full",
+  "provenance": {
+    "H4_multi_benchmark": {
+      "source": "Papers-with-Code evaluation-tables full 4-shard parquet dump (sota-extractor format)",
+      "mirror": "https://huggingface.co/datasets/pwc-archive/evaluation-tables",
+      "license": "CC-BY-SA",
+      "note": "paperswithcode.com was retired in 2025; the community archive on HuggingFace is used.",
+      "unit": "one leaderboard = (dataset, primary quality metric); size/compute metrics excluded",
+      "min_subs_floor": 30
+    },
+    "H5_imagenetv2_anchor": {
+      "source": "Recht et al. 2019 ImageNetV2 via modestyachts imagenet-testbed (Taori et al. 2020)",
+      "repo": "https://github.com/modestyachts/imagenet-testbed",
+      "note": "the same file and columns as in pwc_mini.py"
+    }
+  },
+  "achieved_scale": {
+    "n_benchmarks": 378,
+    "n_benchmarks_with_h4_slope": 376,
+    "total_submissions": 21264,
+    "n_tasks_spanned": 84,
+    "largest_benchmark_n": 1037
+  },
+  "corpus_qc": {
+    "n_datasets_seen": 7737,
+    "n_benchmarks_admitted": 378,
+    "n_dropped_ambiguous": 1,
+    "direction_via_lexicon": 356,
+    "direction_via_empirical": 22,
+    "lexicon_empirical_agreement": 0.9464788732394366,
+    "lexicon_empirical_n_compared": 355
+  },
+  "H4_pooled_random_effects_dersimonian_laird": {
+    "k_benchmarks": 376,
+    "pooled_slope_nats_per_year": 0.4263688041894846,
+    "pooled_se": 0.008157758970628383,
+    "z": 52.2654329117353,
+    "p_value": 0.0,
+    "tau2_between_benchmark": 0.02194426992701258,
+    "Q": 6056.030597256867,
+    "Q_df": 375,
+    "Q_p_value": 0.0,
+    "I2_percent": 93.8078252086464,
+    "fixed_effect_pooled_slope": 0.3820367920638062
+  },
+  "H4_hierarchical_mixedlm": {
+    "n_obs": 19834,
+    "n_groups": 376,
+    "model": "random intercept + random year-slope",
+    "converged": true,
+    "year_fixed_coef": 0.4239477143330486,
+    "year_fixed_se": 0.010499882788503181,
+    "year_fixed_z": 40.37642351562715,
+    "year_fixed_p": 0.0,
+    "intercept": -0.16090768898026672,
+    "re_var_intercept": 3.4746947315875425,
+    "re_var_year_slope": 0.036760179525384296
+  },
+  "H4_cross_benchmark_consistency": {
+    "n_benchmarks_with_slope": 376,
+    "frac_positive_slope": 0.9920212765957447,
+    "frac_positive_sig_0.05": 0.9787234042553191,
+    "frac_negative_sig_0.05": 0.0,
+    "median_slope_nats_per_year": 0.3844772539766751,
+    "mean_slope_nats_per_year": 0.4382001073994627
+  },
+  "H4_frontier_advance_pooled": {
+    "n_benchmarks": 336,
+    "mean_slope_nats_per_year": 0.5693616357685831,
+    "median_slope_nats_per_year": 0.49059689045348065,
+    "frac_positive": 1.0,
+    "sign_test_p": 1.4287342391028437e-101
+  },
+  "H5_test_set_rerelease": {
+    "n_models": 212,
+    "n_models_all_paired": 335,
+    "orig_floor_pct": 55.0,
+    "mean_drop_pts": 11.665231416810233,
+    "probit_shift_line_r2": 0.9876116828857463,
+    "residual_on_search_debt": {
+      "definition": "probit residual (from shift line) regressed on the search debt K(orig_acc)",
+      "slope_probit_per_nat": -0.0006293770456014406,
+      "p_value": 0.5537418671084543,
+      "significant_at_0.05": false,
+      "interpretation": "K of a model is set by its original accuracy, so the slope does not identify an adaptive share of the drop"
+    }
+  },
+  "value_test": {
+    "h4_holds": true,
+    "dl_pooled_slope_positive_p_lt_1e-3": true,
+    "mixedlm_year_positive_p_lt_1e-3": true,
+    "majority_benchmarks_positive": true
+  },
+  "notes": [
+    "K = log(N_beat + 1) is the search debt under a uniform audit prior over the submission itself and the N_beat strictly earlier submissions that it beats. A library that also has the submission's unreported runs gives a larger debt.",
+    "K grows with the submission date also without adaptive search, because the pool of earlier submissions grows. The pooling over the frontier advances does not separate the two: a frontier advance beats every earlier submission, so its count is the whole pool.",
+    "Each dataset enters with one primary quality metric. Some datasets share an underlying corpus (COCO test-dev and minival), and related boards (the Atari games) move together.",
+    "The better direction comes from a lexicon of metric names, or from the trend of the values with the date for a metric outside it. corpus_qc has the rate at which the two agree."
+  ],
+  "exhibit_top15_climbing_benchmarks": [
+    {
+      "dataset": "MM-Vet",
+      "metric": "GPT-4 score",
+      "task": "Visual Question Answering (VQA)",
+      "n": 223,
+      "slope": 1.8998251291865929,
+      "p_value": 3.0328514471670165e-49,
+      "K_early": 3.1205382280775575,
+      "K_late": 4.353214988578036
+    },
+    {
+      "dataset": "MBPP",
+      "metric": "Accuracy",
+      "task": "Code Generation",
+      "n": 98,
+      "slope": 1.415326763614223,
+      "p_value": 3.870382674976006e-24,
+      "K_early": 2.236453460310353,
+      "K_late": 3.7576681760490307
+    },
+    {
+      "dataset": "GSM8K",
+      "metric": "Accuracy",
+      "task": "Arithmetic Reasoning",
+      "n": 150,
+      "slope": 1.2900434670975247,
+      "p_value": 1.7886474420105997e-44,
+      "K_early": 2.8649674659491784,
+      "K_late": 4.3054595821857955
+    },
+    {
+      "dataset": "MATH",
+      "metric": "Accuracy",
+      "task": "Question Answering",
+      "n": 132,
+      "slope": 1.2813793768097013,
+      "p_value": 1.1826080788367163e-47,
+      "K_early": 2.96913412732681,
+      "K_late": 4.226879888414531
+    },
+    {
+      "dataset": "CIRCO",
+      "metric": "mAP@10",
+      "task": "Image Retrieval",
+      "n": 43,
+      "slope": 1.2455092463231063,
+      "p_value": 1.3295289273102824e-14,
+      "K_early": 1.807259578634056,
+      "K_late": 2.9805106056406423
+    },
+    {
+      "dataset": "CIRR",
+      "metric": "R@5",
+      "task": "Image Retrieval",
+      "n": 44,
+      "slope": 1.2306876917975331,
+      "p_value": 4.862753165849701e-17,
+      "K_early": 1.8710509235868173,
+      "K_late": 2.9364136272496304
+    },
+    {
+      "dataset": "MML",
+      "metric": "Average (%)",
+      "task": "Transfer Learning",
+      "n": 40,
+      "slope": 1.1622502537833068,
+      "p_value": 9.681901463655042e-10,
+      "K_early": 1.6209382560073364,
+      "K_late": 2.806291605212215
+    },
+    {
+      "dataset": "ObjectNet",
+      "metric": "Top-1 Accuracy",
+      "task": "Image Classification",
+      "n": 105,
+      "slope": 1.160813688038616,
+      "p_value": 8.895727902994395e-21,
+      "K_early": 2.0773276797337377,
+      "K_late": 3.590574528127409
+    },
+    {
+      "dataset": "Fashion IQ",
+      "metric": "(Recall@10+Recall@50)/2",
+      "task": "Image Retrieval",
+      "n": 40,
+      "slope": 1.141603752442135,
+      "p_value": 3.101810887000964e-13,
+      "K_early": 1.6402223516377545,
+      "K_late": 2.8061410947080265
+    },
+    {
+      "dataset": "Winoground",
+      "metric": "Text Score",
+      "task": "Visual Reasoning",
+      "n": 111,
+      "slope": 1.1143550507315418,
+      "p_value": 1.0293088647119472e-07,
+      "K_early": 3.0497621505698516,
+      "K_late": 3.7290721519898824
+    },
+    {
+      "dataset": "OK-VQA",
+      "metric": "Accuracy",
+      "task": "Visual Question Answering (VQA)",
+      "n": 37,
+      "slope": 1.0974851851123828,
+      "p_value": 1.6146578930748224e-09,
+      "K_early": 1.7595600304670582,
+      "K_late": 2.751427518931457
+    },
+    {
+      "dataset": "ARC (Easy)",
+      "metric": "Accuracy",
+      "task": "Common Sense Reasoning",
+      "n": 47,
+      "slope": 1.0920614353104938,
+      "p_value": 3.53374989017143e-11,
+      "K_early": 1.7968497402301766,
+      "K_late": 3.1643549884495377
+    },
+    {
+      "dataset": "ARC (Challenge)",
+      "metric": "Accuracy",
+      "task": "Common Sense Reasoning",
+      "n": 52,
+      "slope": 1.0799035332956513,
+      "p_value": 4.6404614833279124e-08,
+      "K_early": 1.7164430757928442,
+      "K_late": 3.0044608216643316
+    },
+    {
+      "dataset": "MSU Super-Resolution for Video Compression",
+      "metric": "BSQ-rate over ERQA",
+      "task": "Super-Resolution",
+      "n": 70,
+      "slope": 1.0440281471690742,
+      "p_value": 1.1072893265653024e-09,
+      "K_early": 2.0329645708101918,
+      "K_late": 3.20104115132253
+    },
+    {
+      "dataset": "NExT-QA",
+      "metric": "Accuracy",
+      "task": "Video Question Answering",
+      "n": 47,
+      "slope": 0.9561713436023495,
+      "p_value": 1.1756302795755848e-27,
+      "K_early": 2.175438654509724,
+      "K_late": 3.428005868793936
+    }
+  ],
+  "exhibit_bottom8_benchmarks": [
+    {
+      "dataset": "MNIST",
+      "metric": "Percentage error",
+      "task": "Image Classification",
+      "n": 62,
+      "slope": 0.12238776536838118,
+      "p_value": 0.002442262635949462
+    },
+    {
+      "dataset": "OpenBookQA",
+      "metric": "Accuracy",
+      "task": "Question Answering",
+      "n": 40,
+      "slope": 0.1202233760082086,
+      "p_value": 0.3487350998821018
+    },
+    {
+      "dataset": "MSU SR-QA Dataset",
+      "metric": "SROCC",
+      "task": "Video Understanding",
+      "n": 48,
+      "slope": 0.1155540816176735,
+      "p_value": 2.9384093980114823e-12
+    },
+    {
+      "dataset": "RTE",
+      "metric": "Accuracy",
+      "task": "Natural Language Inference",
+      "n": 89,
+      "slope": 0.10503842487064921,
+      "p_value": 0.17025295808146956
+    },
+    {
+      "dataset": "COLLAB",
+      "metric": "Accuracy",
+      "task": "Graph Classification",
+      "n": 39,
+      "slope": 0.06398549058413969,
+      "p_value": 0.2684952854818513
+    },
+    {
+      "dataset": "MSU Video Upscalers: Quality Enhancement",
+      "metric": "SSIM",
+      "task": "Super-Resolution",
+      "n": 31,
+      "slope": -0.00980280777499107,
+      "p_value": 0.9009195104228483
+    },
+    {
+      "dataset": "Words in Context",
+      "metric": "Accuracy",
+      "task": "Word Sense Disambiguation",
+      "n": 37,
+      "slope": -0.021508144631432777,
+      "p_value": 0.8332398699247591
+    },
+    {
+      "dataset": "VTAB-1k",
+      "metric": "Top-1 Accuracy",
+      "task": "Image Classification",
+      "n": 34,
+      "slope": -0.07357953875623484,
+      "p_value": 0.4656146209301759
+    }
+  ]
+}

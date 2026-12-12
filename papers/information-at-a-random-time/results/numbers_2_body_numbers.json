@@ -1,0 +1,135 @@
+{
+ "best_arm_selection": {
+  "_in": "app:app-best-arm",
+  "false_certification_four_arms": {
+   "_at": "at $k=2$ and",
+   "_in": "app:app-best-arm",
+   "value": 0.001
+  },
+  "false_certification_two_arms": {
+   "_at": "false-certification rates are",
+   "_in": "app:app-best-arm",
+   "high": 0.07964017470833865,
+   "low": 0.06368257811984515,
+   "value": 0.07125
+  },
+  "level": {
+   "_at": [
+    "gaussian arms",
+    "against a nominal"
+   ],
+   "value": 0.05
+  },
+  "paths_per_configuration": {
+   "_at": "configurations of $k$ and $g$ runs",
+   "_in": "app:app-best-arm",
+   "value": 100000
+  },
+  "ratio_to_sizing": {
+   "_at": "realized median runs",
+   "high": 3.732897747336922,
+   "low": 1.3250975156015556
+  }
+ },
+ "peeking_dichotomy": {
+  "_in": [
+   "sec:defects",
+   "fig:peeking-dichotomy"
+  ],
+  "binomial_band_level_percent": {
+   "_at": "shaded bands are",
+   "value": 95
+  },
+  "eprocess_realized_rates_at_max_looks": {
+   "_at": "e-process realized rates are",
+   "high": 0.0183,
+   "low": 0.00405
+  },
+  "exact_bounds": {
+   "_at": "against the bounds",
+   "high": 0.05,
+   "low": 0.01
+  },
+  "nominal_levels": {
+   "_at": [
+    "two nominal levels",
+    "(left) and"
+   ],
+   "high": 0.05,
+   "low": 0.01
+  },
+  "null_trials": {
+   "_at": "null trials per",
+   "value": 20000
+  }
+ },
+ "real_corpus_deployment": {
+  "_in": [
+   "sec:exp-registries",
+   "fig:real-corpus-deployment"
+  ],
+  "boards": {
+   "_in": [
+    "fig:real-corpus-deployment"
+   ],
+   "value": 376
+  },
+  "boards_with_positive_slope": {
+   "_at": "boards,",
+   "value": 373
+  },
+  "leaderboard_debt_nats_per_year": {
+   "_at": "leaderboard debt climbs by a pooled",
+   "value": 0.4263688041894846
+  },
+  "switch_excess_search_debt_nats": {
+   "_at": "the median switched trial owes",
+   "value": 1.7180608385068896
+  },
+  "trials_with_posted_results": {
+   "_at": "median search debt",
+   "value": 16769
+  }
+ },
+ "structured_search_debt": {
+  "_in": [
+   "app:b-deferred-branch",
+   "fig:structured-search-debt"
+  ],
+  "depth": {
+   "_at": "leaves at depth",
+   "value": 5
+  },
+  "flat_debt_nats": {
+   "_at": [
+    "flat prior assigns",
+    "flat debt is"
+   ],
+   "value": 7.803026643632217
+  },
+  "leaf_averaged_excess_uniform_walk_nats": {
+   "_at": "leaf-averaged excess is",
+   "value": 0.8316012111818853
+  },
+  "leaf_averaged_excess_width_seeking_walk_nats": {
+   "_at": [
+    "uniform walk over leaves and",
+    "uniform walk and"
+   ],
+   "value": 1.8065082648934734
+  },
+  "leaves": {
+   "_at": "analysis tree with",
+   "value": 2448
+  },
+  "structured_debt_span_nats": {
+   "_at": [
+    "spanning",
+    "ranges over",
+    "path-dependent debt between"
+   ],
+   "high": 10.38591370178042,
+   "low": 4.276666119016055
+  }
+ }
+}

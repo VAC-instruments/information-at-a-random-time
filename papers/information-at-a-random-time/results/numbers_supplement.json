@@ -1,0 +1,225 @@
+{
+ "exact_readings_and_data": {
+  "_in": "sec:exact-checks",
+  "hot_hand_debt_three_heads_99_flips": 0.1369323061382989
+ },
+ "e-inflation-family": {
+  "_in": [
+   "sec:defects"
+  ],
+  "bets": {
+   "value": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    0.95
+   ],
+   "at": "\\lambda\\in\\{\\pm"
+  },
+  "tilts": {
+   "value": [
+    0.25,
+    0.5,
+    1.0
+   ],
+   "at": "\\theta\\in\\{\\pm"
+  },
+  "damped_bet": {
+   "value": 0.6,
+   "at": "product at $\\lambda="
+  },
+  "damped_gamma": {
+   "value": 0.9,
+   "at": "damped by $"
+  },
+  "plug_in_clip": {
+   "value": [
+    -0.6,
+    0.6
+   ],
+   "at": "clipped to $[-"
+  },
+  "plug_in_variance_floor": 0.001
+ },
+ "enumerated-walk-step-law": {
+  "_in": [
+   "sec:defects"
+  ],
+  "zero_step": {
+   "value": 0.3,
+   "at": "is $0$ with probability"
+  },
+  "each_sign": {
+   "value": 0.35,
+   "at": "$\\pm1$ with probability"
+  },
+  "coin_shows_one": {
+   "value": 0.3,
+   "at": "coin shows $1$ with probability"
+  }
+ },
+ "e-inflation-ledger": {
+  "_in": [
+   "sec:b-boundary",
+   "sec:defects",
+   "sec:exact-checks"
+  ],
+  "damped_supermartingale_at_trivial_factor": [
+   0.667248341732541,
+   0.7403756233491
+  ],
+  "oracle_witness": {
+   "last_passage_above_0": 1.5277044869407892,
+   "clairvoyant_argmax": 2.740467281313297
+  },
+  "last_visit_largest_factor_deviation": 31.61518541104642,
+  "last_visit_family_supremum": 0.9569212826960001,
+  "gap_in_nats": {
+   "honest_last_visit_nbhd": 0.9478799770542196,
+   "clairvoyant_argmax": 0.023399581656843416
+  },
+  "family_infimum_range": [
+   0.32048329014502247,
+   0.5612442847144447
+  ]
+ },
+ "overlap-staircase": {
+  "_in": [
+   "app:b-deferred-selection",
+   "fig:eval-overlap-staircase"
+  ],
+  "k_grid": {
+   "exact": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9
+   ],
+   "gaussian": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+   ]
+  },
+  "betting_parameter": 0.6,
+  "tilt_parameter": 0.5,
+  "wald_parameter": 0.1,
+  "mixture_scale": 0.1,
+  "gaussian_means_in_standard_errors": [
+   -4.097734237614769,
+   1.222011831365514
+  ],
+  "wald_means_largest_standard_errors": 1.218644736931556,
+  "lowest_mean": 0.9718537976060772,
+  "class_of_two_price": {
+   "nested_first_passage": 0.40782689648060455,
+   "disjoint_looks": 0.4433452526327057
+  },
+  "smallest_price_at_two_or_more": {
+   "exact": 0.11857091839244678,
+   "gaussian": 0.06990423658781579
+  },
+  "wald_nested_price": {
+   "at_4": 0.1600643180582529,
+   "at_largest": 0.16214432252098845,
+   "largest_move_after_4_bound": 0.003
+  },
+  "mixture_price": {
+   "nested_at_4": 0.07117327973487693,
+   "nested_at_largest": 0.0712738779053437,
+   "disjoint_at_largest": 0.6981022232013624
+  },
+  "mixture_overlap_ratio_at_largest": {
+   "at": [
+    "ratio accounts for this, reaching $",
+    "for the nested class against $"
+   ],
+   "nested_first_passage": 0.9775823102939271,
+   "disjoint_looks": 0.9619127292657514
+  },
+  "union_bound_over_price_at_largest": {
+   "disjoint_looks": 4.181453610201031,
+   "nested_first_passage": 25.64926738536487
+  },
+  "damped_control": {
+   "exact": {
+    "smallest_mean": 0.387420488999995,
+    "largest_slack": 1.5453767468553428
+   },
+   "gaussian": {
+    "smallest_mean": 0.27499653903032767,
+    "largest_slack": 2.873369005704627
+   }
+  },
+  "damped_control_design": {
+   "exact": {
+    "bet": 0.6,
+    "damping": 0.9
+   },
+   "gaussian": {
+    "bet": 0.1,
+    "damping": 0.995
+   }
+  },
+  "gaussian_smallest_damped_mean_exact": 0.27714603575484426,
+  "gaussian_nested_levels": [
+   0.25,
+   3.0
+  ]
+ },
+ "data-snooping-scaling": {
+  "_in": [
+   "fig:eval-data-snooping-scaling",
+   "app:b-exp-model-search"
+  ],
+  "debt_level_rounded_outward": [
+   0.24,
+   0.44
+  ],
+  "debt_slope_range_rounded_outward": [
+   -0.029,
+   -0.007
+  ],
+  "tie_free_debt": {
+   "2": 0.24950878160183693,
+   "32": 0.43409713810817613,
+   "256": 0.30751090957777355
+  },
+  "best_32_distinct_values": {
+   "adult": 3,
+   "other_tasks_least": 20
+  },
+  "untied_top_gap_to_tie_free_rounded_up": 0.01,
+  "other_tasks_gap_to_tie_free_rounded_up": 0.02,
+  "adult_debt_rounded_outward": [
+   0.24,
+   0.36
+  ],
+  "monte_carlo_largest_abs_z": 2.4871995334762915,
+  "gap_constant_share_of_benchmark": {
+   "covertype": 0.30604332748247876,
+   "adult": 0.056976271544803336,
+   "electricity": 0.9178197708281981
+  },
+  "pool_gap_constant_share_of_benchmark": [
+   0.8741404811694448,
+   1.5407355546195671,
+   1.2804458065096298
+  ],
+  "pool_spread_75_99_gaussian_units": {
+   "at": "lies between",
+   "short_tasks_rounded_outward": [
+    0.17,
+    0.36
+   ],
+   "electricity": 1.2426524327662514
+  }
+ }
+}

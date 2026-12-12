@@ -1,0 +1,131 @@
+{
+  "leaderboard_corpus": {
+    "largest_leaderboard_n": 1037,
+    "n_benchmarks": 378,
+    "n_benchmarks_fitted": 376,
+    "n_named_tasks": {
+      "_at": "$378$ leaderboards spanning",
+      "value": 83
+    },
+    "n_submissions": 21264,
+    "n_submissions_with_slope": {
+      "_at": "$378$ leaderboards, holding",
+      "value": 21159
+    },
+    "n_tasks": 84
+  },
+  "leaderboard_pooled_slope": {
+    "between_benchmark_tau2": {
+      "_in": "app:b-exp-leaderboards",
+      "value": 0.02194426992701258
+    },
+    "i_squared_percent": {
+      "_at": "a share $i^2=",
+      "value": 93.8078252086464
+    },
+    "random_effects_nats_per_year": {
+      "_at": [
+        "meta-analysis gives a pooled slope of",
+        "search debt climbs by a pooled"
+      ],
+      "value": 0.4263688041894846
+    }
+  },
+  "leaderboard_sign_consistency": {
+    "fraction_positive": {
+      "_at": "across leaderboards,",
+      "value": 0.9920212765957447
+    },
+    "mean_slope_nats_per_year": {
+      "_at": "(median slope $0.384$, mean",
+      "value": 0.4382001073994627
+    },
+    "median_slope_nats_per_year": {
+      "_at": "negative one (median slope",
+      "value": 0.3844772539766751
+    }
+  },
+  "leaderboards_in_exact_readings_and_data": {
+    "_in": "sec:exp-registries",
+    "n_leaderboards_with_slope": 376,
+    "n_positive_slopes": 373,
+    "pooled_slope_nats_per_year": 0.4263688041894846
+  },
+  "leaderboards_in_the_introduction": {
+    "_in": "sec:intro",
+    "n_leaderboards_with_slope": 376,
+    "pooled_slope_nats_per_year": 0.4263688041894846
+  },
+  "leaderboards_in_their_appendix": {
+    "_in": "app:b-exp-leaderboards",
+    "admission_floor_submissions": 30,
+    "fraction_positive": 0.9920212765957447,
+    "i_squared_percent": 93.8078252086464,
+    "mean_slope_nats_per_year": 0.4382001073994627,
+    "median_slope_nats_per_year": 0.3844772539766751,
+    "n_leaderboards": 378,
+    "n_leaderboards_with_direction_from_trend": 22,
+    "n_leaderboards_with_slope": 376,
+    "n_named_tasks": 83,
+    "n_positive_slopes": 373,
+    "n_significantly_negative_slopes": 0,
+    "n_submissions": 21264,
+    "n_submissions_with_slope": 21159,
+    "pooled_slope_nats_per_year": 0.4263688041894846,
+    "slope_test_level": 0.05
+  },
+  "peeking_naive_inflation": {
+    "nominal_level_at_two_looks": {
+      "_at": "already at two looks the naive type-i is $0.0985$ against a nominal",
+      "value": 0.05
+    },
+    "rate_at_tighter_level": {
+      "_at": "the rate at $\\alpha = 0.01$ reaches",
+      "value": 0.12165
+    },
+    "rate_at_two_looks": {
+      "_at": "already at two looks the naive type-i is",
+      "value": 0.0985
+    },
+    "rate_at_wider_level": {
+      "_at": "from there it climbs to",
+      "value": 0.4157
+    }
+  },
+  "peeking_naive_single_look_anchor": {
+    "rate_at_tighter_level": {
+      "_at": "the naive rejection rate is $0.050$ at $\\alpha = 0.05$ and",
+      "value": 0.012
+    },
+    "rate_at_wider_level": {
+      "_at": "at $k = 1$ the naive rejection rate is",
+      "value": 0.04985
+    },
+    "tighter_level": {
+      "_at": "and the rate at $\\alpha =",
+      "value": 0.01
+    },
+    "wider_level": {
+      "_at": "at $k = 1$ the naive rejection rate is $0.050$ at $\\alpha =",
+      "value": 0.05
+    }
+  },
+  "peeking_type_i_at_most_looks": {
+    "eproc_at_tighter_level": {
+      "_at": "sits well under $\\alpha$ (e.g. $0.018 \\le 0.05$ and",
+      "value": 0.00405
+    },
+    "eproc_at_wider_level": {
+      "_at": "the realized rate sits well under $\\alpha$ (e.g.",
+      "value": 0.0183
+    },
+    "tighter_level": {
+      "_at": "well under $\\alpha$ (e.g. $0.018 \\le 0.05$ and $0.004 \\le",
+      "value": 0.01
+    },
+    "wider_level": {
+      "_at": "rate sits well under $\\alpha$ (e.g. $0.018 \\le",
+      "value": 0.05
+    }
+  }
+}

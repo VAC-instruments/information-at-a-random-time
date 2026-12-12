@@ -1,0 +1,36 @@
+{
+  "experiment": "structured_search_debt",
+  "seed": 21922,
+  "levels": [
+    "resolution",
+    "cluster",
+    "cell_type",
+    "de_gene",
+    "pathway"
+  ],
+  "n_leaves": 2448,
+  "depth": 5,
+  "k_flat_nats": 7.803026643632217,
+  "k_structured_mean_uniform_walk_nats": 8.634627854814102,
+  "k_structured_mean_width_seeking_walk_nats": 9.60953490852569,
+  "k_structured_min_nats": 4.276666119016055,
+  "k_structured_max_nats": 10.38591370178042,
+  "balanced_tree_identity": {
+    "k_flat_nats": 7.803026643632217,
+    "k_structured_nats": 7.803026643632217,
+    "abs_residual": 0.0
+  },
+  "excess_identity": {
+    "uniform_walk": {
+      "lhs_mean_excess_nats": 0.8316012111818853,
+      "rhs_kl_difference_nats": 0.8316012111818862,
+      "abs_residual": 8.881784197001252e-16
+    },
+    "width_seeking_walk": {
+      "lhs_mean_excess_nats": 1.8065082648934734,
+      "rhs_kl_difference_nats": 1.8065082648934716,
+      "abs_residual": 1.7763568394002505e-15
+    }
+  },
+  "wall_s": 0.013295888900756836
+}

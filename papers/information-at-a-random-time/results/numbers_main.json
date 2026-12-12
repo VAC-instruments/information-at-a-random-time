@@ -1,0 +1,234 @@
+{
+ "fair_walk_typology": {
+  "at": [
+   "read in $\\{1,\\dots,8\\}$:",
+   "nats at $(\\sigma-4)\\vee 1$,",
+   "at $(\\sigma-1)\\vee 1$,",
+   "paths that never return) and",
+   "different times, with debts"
+  ],
+  "four_steps_early": 0.10605305523265329,
+  "one_step_early": 0.1570411580956126,
+  "last_visit": 0.3472622208124457,
+  "argmax": 0.619287394911649
+ },
+ "fair_walk_argmax_at_horizon_20": {
+  "at": [
+   "the argmax's reaching"
+  ],
+  "debt": 0.7414971153657448
+ },
+ "two_path_debt": {
+  "at": [
+   "\\tfrac12\\log 2\\approx",
+   "the debt $\\tfrac12\\log2\\approx",
+   "revision of $\\tfrac12\\log 2 \\approx"
+  ],
+  "half_log_2": 0.34657359027997264
+ },
+ "two_step_ceiling": {
+  "at": [
+   "falls below $\\log\\tfrac32\\approx"
+  ],
+  "log_three_halves": 0.4054651081081644
+ },
+ "doubling_martingale": {
+  "at": [
+   "\\sup_t n_t]=\\log 2\\approx",
+   "otherwise, gives $\\log2\\approx"
+  ],
+  "log_2": 0.6931471805599453
+ },
+ "best_of_k_debt": {
+  "at": [
+   "$k=2$. it is $",
+   "\\tfrac14$ at $k=2$,",
+   "at $k=8$ and",
+   "the limit is about"
+  ],
+  "at_8": 0.41215085416911335,
+  "at_256": 0.4557234116294043,
+  "limit": 0.4569918309462445
+ },
+ "hot_hand_first_horizons": {
+  "at": [
+   "formula. the exact rate is $",
+   "admissible position $n=k+1$ and $",
+   "while the rate sits at $",
+   "where the rate is exactly $",
+   "time and the rate is $"
+  ],
+  "n_k_plus_1": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "n_k_plus_2": [
+   0.4166666666666667,
+   0.4166666666666667,
+   0.4166666666666667,
+   0.4166666666666667,
+   0.4166666666666667
+  ]
+ },
+ "hot_hand_minimum": {
+  "at": [
+   "as the streak lengthens, from",
+   "for $k=1$ to"
+  ],
+  "k1": 0.4047619047619047,
+  "k3": 0.3508196692295711
+ },
+ "hot_hand_rate_design_horizon": {
+  "at": [
+   ", the exact rate is $"
+  ],
+  "k3_n99": 0.4598752625419899
+ },
+ "hot_hand_minimum_every_k": {
+  "at": [
+   "the minimum deepens and moves later",
+   "for $k=1$ to $"
+  ],
+  "n": [
+   4,
+   8,
+   12,
+   18,
+   26
+  ],
+  "rate": [
+   0.4047619047619047,
+   0.37047872340425536,
+   0.3508196692295711,
+   0.3382229698764613,
+   0.3295318977148445
+  ],
+  "smallest_rate_from_201_to_2000": [
+   0.49750000000000005,
+   0.492372036082774,
+   0.48149914055508497,
+   0.45688379817378133,
+   0.4102598964043939
+  ],
+  "variance_constant_v_k": [
+   0.25,
+   0.3125,
+   0.234375,
+   0.14453125,
+   0.0810546875
+  ],
+  "tail_constant_C_k": [
+   3.414213562373095,
+   14.47213595499958,
+   40.954451150103324,
+   98.33105012119287,
+   217.5363949069005
+  ],
+  "shortfall_bound_from_2001": [
+   0.0017071067811865474,
+   0.007239687821410495,
+   0.020497723298350014,
+   0.049239384136802115,
+   0.10898650249772522
+  ]
+ },
+ "model_search_debt_level": {
+  "at": [
+   "the debt stays between",
+   "search stays between",
+   "$0.24$ and"
+  ],
+  "rounded_outward": [
+   0.24,
+   0.44
+  ]
+ },
+ "model_search_debt_slope": {
+  "at": [
+   "$\\log K$ lies between",
+   "$-0.029$ and"
+  ],
+  "range_rounded_outward": [
+   -0.029,
+   -0.007
+  ]
+ },
+ "model_search_tie_free_peak": {
+  "at": [
+   "without ties the debt rises to"
+  ],
+  "at_32": 0.43409713810817613
+ },
+ "model_search_log_k": {
+  "at": [
+   "charges this report"
+  ],
+  "at_largest_search": 5.545177444479562
+ },
+ "temporal_dependence_example": {
+  "at": [
+   "equal $X_1$ with probability",
+   "and let $e_1:=1$ and $e_2:=",
+   "when $X_2=1$, $e_2:=",
+   "but $\\bar e_2=",
+   "the stopped product a mean of"
+  ],
+  "p_repeat": 0.8,
+  "e2_values": [
+   1.4,
+   0.6
+  ],
+  "conditional_mean_e2": 1.24,
+  "stopped_mean": 1.12
+ },
+ "introduction": {
+  "_in": "sec:intro",
+  "best_of_k_debt_limit": 0.4569918309462445
+ },
+ "index_and_survival_pair": {
+  "_in": "sec:objects",
+  "two_step_debt": 0.34657359027997264
+ },
+ "ledger_and_ladder": {
+  "_in": "sec:ledger",
+  "two_step_revision_floor": 0.14384103622589042
+ },
+ "selection_on_two_axes": {
+  "_in": "sec:branch-axis",
+  "best_of_k_debt": {
+   "at_8": 0.41215085416911335,
+   "at_256": 0.4557234116294043,
+   "limit": 0.4569918309462445
+  }
+ },
+ "debt_on_the_logarithmic_scale": {
+  "_in": "app:b-deferred-debt",
+  "two_step_debt": 0.34657359027997264,
+  "log_three_halves": 0.4054651081081644
+ },
+ "doob_maximal_identity": {
+  "_in": "app:ville-tight",
+  "doubling_martingale": 0.6931471805599453
+ },
+ "combining_dependent_looks": {
+  "_in": "sec:combining-looks",
+  "p_repeat": 0.8,
+  "e2_values": [
+   1.4,
+   0.6
+  ],
+  "conditional_mean_e2": 1.24,
+  "stopped_mean": 1.12
+ },
+ "hot_hand_fallacy": {
+  "_in": "sec:hot-hand",
+  "largest_factor_deviation_at_k_plus_3": [
+   1.0,
+   0.14285714285714285,
+   0.14285714285714285
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below. The paper is a manuscript with no arXiv identifier yet."
+title: "Information at a random time: reproduction code"
+type: software
+authors:
+  - family-names: Balsubramani
+    given-names: Akshay
+license: MIT
+repository-code: "https://github.com/VAC-instruments/information-at-a-random-time/tree/main/papers/information-at-a-random-time"
+preferred-citation:
+  type: unpublished
+  title: "Information at a random time"
+  authors:
+    - family-names: Balsubramani
+      given-names: Akshay
+  year: 2026
+  notes: "Manuscript. It has no arXiv identifier yet."
+  url: "https://github.com/VAC-instruments/information-at-a-random-time/blob/main/papers/information-at-a-random-time/paper/information-at-a-random-time.pdf"
+  filename: paper/information-at-a-random-time.pdf

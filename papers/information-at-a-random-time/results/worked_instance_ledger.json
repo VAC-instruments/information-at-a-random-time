@@ -1,0 +1,130 @@
+{
+ "T": 3,
+ "atoms": 32,
+ "times": {
+  "first-success": {
+   "debt": 0.0,
+   "revision": 0.0,
+   "alignment": 1.0397207708399179,
+   "mi": 1.0397207708399179,
+   "H_cond": 0.0,
+   "H": 1.0397207708399179,
+   "law": [
+    "1/2",
+    "1/4",
+    "1/4"
+   ],
+   "E_FT": "1",
+   "floor": -0.0,
+   "alignment_measure_mass": "3/8",
+   "reciprocal_tilt_mass": "1",
+   "factor_identically_one": true,
+   "D": -1.33675248558701e-09,
+   "D_status": "optimal"
+  },
+  "argmax": {
+   "debt": 0.38904834947882194,
+   "revision": 0.5198603854199589,
+   "alignment": 0.13081203594113697,
+   "mi": 1.0397207708399179,
+   "H_cond": 0.5198603854199589,
+   "H": 1.0397207708399179,
+   "law": [
+    "1/4",
+    "1/4",
+    "1/2"
+   ],
+   "E_FT": "23/32",
+   "floor": 0.33024168687057687,
+   "alignment_measure_mass": "11/12",
+   "reciprocal_tilt_mass": "23/32",
+   "factor_identically_one": false,
+   "D": 0.6931471773116584,
+   "D_status": "optimal"
+  },
+  "randomized look-ahead": {
+   "debt": 0.25993019270997947,
+   "revision": 0.4332169878499658,
+   "alignment": 0.04247475919884931,
+   "mi": 0.7356219397587948,
+   "H_cond": 0.7797905781299385,
+   "H": 1.0821955300387673,
+   "law": [
+    "1/4",
+    "3/8",
+    "3/8"
+   ],
+   "E_FT": "13/16",
+   "floor": 0.2076393647782445,
+   "alignment_measure_mass": "1",
+   "reciprocal_tilt_mass": "13/16",
+   "factor_identically_one": false,
+   "D": 0.4544543696950813,
+   "D_status": "optimal"
+  },
+  "positive-field": {
+   "debt": 0.021237379599424656,
+   "revision": 0.021237379599424656,
+   "alignment": 0.0,
+   "mi": 0.04247475919884931,
+   "H_cond": 1.0609581504393426,
+   "H": 1.0821955300387673,
+   "law": [
+    "3/8",
+    "1/4",
+    "3/8"
+   ],
+   "E_FT": "1",
+   "floor": -0.0,
+   "alignment_measure_mass": "1",
+   "reciprocal_tilt_mass": "1",
+   "factor_identically_one": false,
+   "D": 0.033822076354835064,
+   "D_status": "optimal"
+  },
+  "late-information": {
+   "debt": 0.0,
+   "revision": 0.2386928131105548,
+   "alignment": 0.0,
+   "mi": 0.2386928131105548,
+   "H_cond": 1.0397207708399177,
+   "H": 1.0397207708399179,
+   "law": [
+    "1/2",
+    "1/4",
+    "1/4"
+   ],
+   "E_FT": "1",
+   "floor": -0.0,
+   "alignment_measure_mass": "1",
+   "reciprocal_tilt_mass": "1",
+   "factor_identically_one": true,
+   "D": -4.702988538968516e-10,
+   "D_status": "optimal"
+  }
+ },
+ "positive_field_reciprocal_tilt_max_path_deviation": "1/64",
+ "path_probability": "1/8",
+ "late_information_field_frozen_through_t2": true,
+ "late_information_revision_closed_form": 0.23869281311055482,
+ "polytope_max_no_lookahead_violation": 0.5,
+ "polytope_max_no_lookahead_violation_at": {
+  "t": 1,
+  "path": [
+   1,
+   1,
+   1
+  ],
+  "sign": 1.0
+ },
+ "argmax_optional_hazard_not_predictable_witness": {
+  "s": 2,
+  "prefix": [
+   -1
+  ],
+  "H_s_values": [
+   "0",
+   "1/2"
+  ]
+ }
+}

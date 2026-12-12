@@ -1,0 +1,93 @@
+{
+  "experiment": "compare_mini",
+  "real_data": true,
+  "provenance": {
+    "source": "COMPare project public results table (Google Sheet 1EgNcKJ_p4v7P0JNq5GSElKGvDX88z8QZN52n8C-yQAc), gviz CSV export",
+    "citation": "Goldacre et al., Trials 2019;20:118, doi:10.1186/s13063-019-3173-2",
+    "access_date": "2026-07-11",
+    "snapshot": "data/registered_vs_published_outcomes.csv",
+    "n_rows": 67,
+    "n_usable_trials": 65,
+    "n_excluded_no_library": 2
+  },
+  "debt_summary": {
+    "mean_k_total": 1.186364393370645,
+    "median_k_total": 0.7985076962177716,
+    "mean_k_supp": 0.7434482109754416,
+    "mean_k_add": 0.4429161823952033,
+    "frac_zero_debt": 0.0,
+    "max_k_total": 4.3481250829982
+  },
+  "H1_debt_and_letter_decision": {
+    "obs_median_diff": 0.7985076962177716,
+    "ci95": [
+      0.2876820724517809,
+      0.9852836033611064
+    ],
+    "ci_excludes_zero": true,
+    "perm_p_value": 0.0127,
+    "n_flagged": 55,
+    "n_nonflagged": 9,
+    "median_k_flagged": 0.9808292530117262,
+    "median_k_nonflagged": 0.1823215567939546,
+    "mean_k_flagged": 1.328841146723336,
+    "mean_k_nonflagged": 0.26755864696110804
+  },
+  "H1_direction_check": {
+    "spearman_k_vs_severity": 0.7581970933082796,
+    "p_value": 2.597872616089052e-13,
+    "interpretation": "positive: more dropped+undeclared outcomes -> higher search debt"
+  },
+  "H2_certified_vs_nominal_raw": {
+    "raw_nominal_ville_nats": 2.995732273553991,
+    "raw_nominal_calibrator_nats": 0.5784780188458631,
+    "median_k_all": 0.7985076962177716,
+    "median_certified_ville_all": 2.197224577336219,
+    "median_certified_ville_flagged": 2.0149030205422647,
+    "frac_flagged_debt_exceeds_ville": 0.12727272727272726,
+    "frac_flagged_debt_exceeds_calibrator": 0.8181818181818182,
+    "note": "raw is a NOMINAL face-value anchor for a p<0.05 headline; COMPare provides no per-trial evidence, so this is an illustration of the discount magnitude, not a measured raw-vs-certified gap."
+  },
+  "H3_temporal_dimension": {
+    "status": "not computable",
+    "reason": "The COMPare table has no stopping times, so the temporal dimension by stopping class is not computable from this corpus."
+  },
+  "corpus_dashboard_metrics": {
+    "n_studies": 65,
+    "mean_raw_log_evidence": 2.995732273553991,
+    "mean_certified_log_evidence": 1.809367880183346,
+    "mean_search_debt": 1.186364393370645,
+    "mean_anticipation_debt": 0.0,
+    "median_search_debt": 0.7985076962177716,
+    "mean_overlap_score": 1.0,
+    "mean_temporal_dimension": 1.0,
+    "evidence_gap": 1.186364393370645,
+    "ville_violation_rate": 0.0,
+    "ville_alpha": 0.05,
+    "ville_passes": true,
+    "frac_positive_search_debt": 1.0,
+    "frac_positive_anticipation_debt": 0.0
+  },
+  "journal_mean_k": {
+    "Ann Intern Med.": {
+      "n": 5,
+      "mean_k": 2.099385147331585
+    },
+    "BMJ": {
+      "n": 3,
+      "mean_k": 1.7488151786137323
+    },
+    "Lancet": {
+      "n": 23,
+      "mean_k": 1.5045902485033122
+    },
+    "NEJM": {
+      "n": 22,
+      "mean_k": 0.8367523764062472
+    },
+    "JAMA": {
+      "n": 12,
+      "mean_k": 0.6963488583399314
+    }
+  }
+}

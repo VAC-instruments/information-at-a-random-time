@@ -1,0 +1,181 @@
+{
+ "reporting_rule_ledger": {
+  "_in": [
+   "sec:ledger",
+   "sec:exact-checks",
+   "sec:taxonomy",
+   "app:b-deferred-ledger",
+   "fig:eval-rules"
+  ],
+  "argmax_debt": {
+   "_at": [
+    "the full argmax report has a debt of",
+    "with debts $0.62$ and"
+   ],
+   "value": 0.7032300866960071,
+   "source": "the full argmax rule's anticipation debt"
+  },
+  "argmax_reported_wealth_mean": {
+   "_at": "multiplies expected reported wealth by",
+   "value": 2.15557861328125,
+   "source": "the full argmax rule's mean reported wealth"
+  },
+  "argmax_log_wealth_at_reported_time": {
+   "_at": "at the reported time it is",
+   "value": 0.3935680226860132,
+   "source": "the full argmax rule's mean logarithm of wealth at the reported time"
+  },
+  "argmax_debt_as_the_bound_on_log_wealth": {
+   "_at": "against a debt of",
+   "value": 0.7032300866960071,
+   "source": "the full argmax rule's anticipation debt, the bound on its mean log-wealth"
+  },
+  "half_argmax_log_wealth_at_reported_time": {
+   "_at": "for the full argmax report and",
+   "value": 0.2256638128258013,
+   "source": "the windowed argmax rule's mean logarithm of wealth at the reported time"
+  },
+  "half_argmax_debt_as_the_bound_on_log_wealth": {
+   "_at": "$0.226$ against",
+   "value": 0.5536824609885641,
+   "source": "the windowed argmax rule's anticipation debt, the bound on its mean log-wealth"
+  }
+ },
+ "argmax_horizon_scaling": {
+  "_in": [
+   "sec:ledger",
+   "sec:exact-checks",
+   "app:b-deferred-ledger",
+   "fig:horizon-scaling"
+  ],
+  "debt_share_of_mutual_information_shortest_horizon": {
+   "_at": "the mutual information falls from",
+   "value": 0.5,
+   "source": "debt divided by mutual information at the shortest horizon"
+  },
+  "debt_share_of_mutual_information_longest_horizon": {
+   "_at": "at $t=2$ to",
+   "value": 0.28924727572679143,
+   "source": "debt divided by mutual information at the longest horizon"
+  },
+  "revision_longest_horizon": {
+   "_at": "of the three terms, reaching",
+   "value": 1.2734119265207882,
+   "source": "the post-time revision at the longest horizon"
+  },
+  "mutual_information_longest_horizon": {
+   "_at": "reaching $1.27$ of the",
+   "value": 2.3459505930599858,
+   "source": "the total nats, the mutual information, at the longest horizon"
+  },
+  "distance_at_the_last_solved_horizon": {
+   "_at": "$t=2$ and $t=3$ to",
+   "value": 0.8816216020169959,
+   "source": "the anticipation distance at the last horizon the program solved"
+  },
+  "floor_to_debt_ratio_lowest": {
+   "_at": "tracks the debt at a ratio between",
+   "value": 0.7961967488139063,
+   "source": "the lowest ratio of the debt floor to the debt across horizons"
+  },
+  "floor_to_debt_ratio_highest": {
+   "_at": "between $0.796$ and",
+   "value": 0.848844847466841,
+   "source": "the highest ratio of the debt floor to the debt across horizons"
+  },
+  "distance_before_the_parity_reversal": {
+   "_at": "accordingly lowers it from",
+   "value": 0.8521317994435833,
+   "source": "the anticipation distance at the horizon before the reversal"
+  },
+  "distance_after_the_parity_reversal": {
+   "_at": "lowers it from $0.852$ to",
+   "value": 0.8486814240209242,
+   "source": "the anticipation distance at the horizon after the reversal"
+  }
+ },
+ "anticipation_distance": {
+  "_in": "sec:worked",
+  "instance_positive_field_distance": {
+   "_at": "its distance exceeds its debt,",
+   "value": 0.033822076354835064,
+   "source": "the instance positive-field time's anticipation distance"
+  },
+  "instance_positive_field_debt": {
+   "_at": "$0.0338$ against",
+   "value": 0.021237379599424656,
+   "source": "the instance positive-field time's anticipation debt"
+  }
+ },
+ "worked_instance": {
+  "_in": [
+   "sec:ledger",
+   "sec:worked"
+  ],
+  "instance_argmax_reciprocal_tilt_mass": {
+   "_at": "the reciprocal tilt has mass only",
+   "value": 0.71875,
+   "source": "the mass $\\E[F_T]$ of the instance argmax time's reciprocal tilt"
+  },
+  "instance_argmax_debt_floor": {
+   "_at": "and the debt floor $",
+   "value": 0.33024168687057687,
+   "source": "the instance argmax time's debt floor"
+  },
+  "instance_argmax_debt": {
+   "_at": "the four rungs (figure",
+   "value": 0.38904834947882194,
+   "source": "the instance argmax time's anticipation debt"
+  }
+ },
+ "distance_against_ledger": {
+  "_in": "sec:ledger",
+  "instance_argmax_debt_plus_revision_above_distance": {
+   "_at": "debt plus revision $",
+   "value": 0.9089087348987809,
+   "source": "the instance argmax time's debt plus revision, an upper bound on its distance"
+  },
+  "instance_argmax_alignment": {
+   "_at": "higher by the alignment,",
+   "value": 0.13081203594113697,
+   "source": "the instance argmax time's clock alignment, by which debt plus revision falls short of the mutual information"
+  }
+ },
+ "ledger_and_ladder": {
+  "_in": "sec:ledger",
+  "instance_argmax_debt": 0.38904834947882194,
+  "instance_argmax_debt_plus_revision": 0.9089087348987809,
+  "instance_argmax_alignment": 0.13081203594113697
+ },
+ "enumerated_instance": {
+  "_in": "sec:worked",
+  "instance_argmax_reciprocal_tilt_mass": 0.71875,
+  "instance_argmax_debt_floor": 0.33024168687057687,
+  "instance_positive_field_distance": 0.033822076354835064,
+  "instance_positive_field_debt": 0.021237379599424656,
+  "anticipation_index_values": {
+   "first-success": [
+    "1"
+   ],
+   "argmax": [
+    "1/4",
+    "3/4",
+    "5/4",
+    "7/4"
+   ],
+   "randomized look-ahead": [
+    "1/2",
+    "3/4",
+    "5/4",
+    "3/2"
+   ],
+   "positive-field": [
+    "7/8",
+    "9/8"
+   ],
+   "late-information": [
+    "1"
+   ]
+  }
+ }
+}

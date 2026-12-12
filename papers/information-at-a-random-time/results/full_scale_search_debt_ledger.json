@@ -1,0 +1,375 @@
+{
+  "experiment": "compare_full",
+  "real_data": true,
+  "method": "Both sides of the comparison are from the registry's own records: the outcomes as first registered (version 0, from the history-of-changes endpoint) and the outcomes of the posted results. The audit prior is uniform over the registered and the undeclared outcomes, and the selection is uniform over the reported ones.",
+  "provenance": {
+    "source": "ClinicalTrials.gov v2 API (AREA[HasResults]true) + internal history-of-changes endpoint (/api/int/studies/{nct}/history/0)",
+    "citation": "ClinicalTrials.gov, U.S. National Library of Medicine. Method after Goldacre et al. COMPare, Trials 2019;20:118.",
+    "access_date": "2026-07-11",
+    "snapshot": "results/registry_outcomes_2026-07-11.jsonl.gz",
+    "n_pulled_with_posted_primaries": 17988,
+    "n_usable_orig_and_posted": 16769,
+    "usable_definition": ">=1 original (v0) registered primary AND >=1 posted-results primary outcome",
+    "matcher": "stopword-stripped token Dice, default threshold 0.5"
+  },
+  "debt_summary": {
+    "mean_k_total": 1.1939986030418874,
+    "median_k_total": 0.7864351149835023,
+    "mean_k_supp": 0.7053335696866119,
+    "mean_k_add": 0.48866503335527534,
+    "frac_positive_debt": 1.0,
+    "frac_switched": 0.4577494185699803,
+    "mean_promoted_primaries": 0.052597054087900295,
+    "max_k_total": 5.8971538676367405,
+    "p90_k_total": 2.9535201831149047
+  },
+  "H1_debt_and_switch_flag": {
+    "obs_median_diff": 1.7180608385068896,
+    "ci95": [
+      1.6582280766035327,
+      1.791759469228055
+    ],
+    "ci_excludes_zero": true,
+    "perm_p_value": 0.0,
+    "n_switched": 7676,
+    "n_concordant": 9093,
+    "median_k_switched": 2.0057429109586704,
+    "median_k_concordant": 0.28768207245178085,
+    "mean_k_switched": 1.9630528505771268,
+    "mean_k_concordant": 0.5447892767380823,
+    "mannwhitney_U": 61059975.5,
+    "mannwhitney_p_greater": 0.0,
+    "rank_biserial_effect": 0.7496229397723151
+  },
+  "H1_direction_check": {
+    "spearman_k_vs_primary_severity": 0.6659989222348974,
+    "p_value": 0.0,
+    "interpretation": "positive: more dropped+added primaries -> higher K"
+  },
+  "matcher_threshold_sensitivity": {
+    "thr_0.4": {
+      "switch_rate": 0.40384041982229113,
+      "median_k": 0.6013396313068224,
+      "mean_k": 1.0283837458285057
+    },
+    "thr_0.5": {
+      "switch_rate": 0.4577494185699803,
+      "median_k": 0.7864351149835023,
+      "mean_k": 1.1939986030418874
+    },
+    "thr_0.6": {
+      "switch_rate": 0.529727473313853,
+      "median_k": 1.0986122886681096,
+      "mean_k": 1.4087469482778223
+    }
+  },
+  "matcher_independent_count_signal": {
+    "frac_posted_more_primaries": 0.19452561273778998,
+    "frac_posted_fewer_primaries": 0.07883594728367821,
+    "frac_equal_primary_count": 0.7266384399785318,
+    "mean_primary_count_delta": 0.5184566760093029,
+    "note": "compares the number of posted primary outcomes with the number of originally registered ones, with no text match"
+  },
+  "H2_certified_vs_nominal_raw": {
+    "raw_nominal_ville_nats": 2.995732273553991,
+    "raw_nominal_calibrator_nats": 0.5784780188458631,
+    "median_k_all": 0.7864351149835023,
+    "median_certified_ville_all": 2.2092971585704886,
+    "median_certified_ville_switched": 0.9899893625953204,
+    "frac_switched_debt_exceeds_ville": 0.19906201146430433,
+    "frac_switched_debt_exceeds_calibrator": 0.8852266805627931,
+    "note": "raw is a NOMINAL face-value anchor for a p<0.05 headline; the script reads no per-trial p-values, so this illustrates the discount magnitude, not a measured raw-vs-certified gap."
+  },
+  "H3_temporal_dimension": {
+    "status": "not computable",
+    "reason": "The outcome records that the script reads have no stopping times, so the temporal dimension by stopping class is not computable from this corpus."
+  },
+  "corpus_dashboard_metrics": {
+    "n_studies": 16769,
+    "mean_raw_log_evidence": 2.995732273553991,
+    "mean_certified_log_evidence": 1.8017336705121036,
+    "mean_search_debt": 1.1939986030418874,
+    "mean_anticipation_debt": 0.0,
+    "median_search_debt": 0.7864351149835023,
+    "mean_overlap_score": 1.0,
+    "mean_temporal_dimension": 1.0,
+    "evidence_gap": 1.1939986030418872,
+    "ville_violation_rate": 0.0,
+    "ville_alpha": 0.05,
+    "ville_passes": true,
+    "frac_positive_search_debt": 1.0,
+    "frac_positive_anticipation_debt": 0.0
+  },
+  "stratifications": {
+    "sponsor_class": {
+      "groups": {
+        "NIH": {
+          "n": 414,
+          "mean_k": 1.4862670935250109,
+          "median_k": 1.1833535171232004,
+          "switch_rate": 0.5507246376811594
+        },
+        "INDUSTRY": {
+          "n": 7702,
+          "mean_k": 1.3863526023616513,
+          "median_k": 1.0214859309492224,
+          "switch_rate": 0.503245910153207
+        },
+        "NETWORK": {
+          "n": 129,
+          "mean_k": 1.1946238123867388,
+          "median_k": 0.8615312295101184,
+          "switch_rate": 0.43410852713178294
+        },
+        "FED": {
+          "n": 388,
+          "mean_k": 1.130230314367586,
+          "median_k": 0.78034165159407,
+          "switch_rate": 0.4793814432989691
+        },
+        "OTHER": {
+          "n": 8049,
+          "mean_k": 1.0023877160052581,
+          "median_k": 0.587786664902119,
+          "switch_rate": 0.4096161013790533
+        },
+        "OTHER_GOV": {
+          "n": 61,
+          "mean_k": 0.8714484125570079,
+          "median_k": 0.3953127366441464,
+          "switch_rate": 0.4098360655737705
+        }
+      },
+      "kruskal_wallis": {
+        "H": 424.4980306645277,
+        "p_value": 1.552822372425576e-89,
+        "n_groups": 6
+      }
+    },
+    "masking": {
+      "groups": {
+        "UNKNOWN": {
+          "n": 1050,
+          "mean_k": 1.3172060854112266,
+          "median_k": 0.9808292530117262,
+          "switch_rate": 0.5295238095238095
+        },
+        "TRIPLE": {
+          "n": 1277,
+          "mean_k": 1.2498219314508978,
+          "median_k": 0.8754687373538999,
+          "switch_rate": 0.45653876272513705
+        },
+        "QUADRUPLE": {
+          "n": 2180,
+          "mean_k": 1.24395829773687,
+          "median_k": 0.8501468709445226,
+          "switch_rate": 0.4261467889908257
+        },
+        "NONE": {
+          "n": 8580,
+          "mean_k": 1.2118538176456823,
+          "median_k": 0.8266785731844679,
+          "switch_rate": 0.47645687645687645
+        },
+        "DOUBLE": {
+          "n": 2169,
+          "mean_k": 1.1675008810950072,
+          "median_k": 0.753387260937302,
+          "switch_rate": 0.43015214384508993
+        },
+        "SINGLE": {
+          "n": 1513,
+          "mean_k": 0.9261264525468748,
+          "median_k": 0.5108256237659907,
+          "switch_rate": 0.38797091870456046
+        }
+      },
+      "kruskal_wallis": {
+        "H": 108.11401595480336,
+        "p_value": 1.0255948815366538e-21,
+        "n_groups": 6
+      }
+    },
+    "phase": {
+      "groups": {
+        "PHASE3": {
+          "n": 3079,
+          "mean_k": 1.3726635721640295,
+          "median_k": 1.0577902941478545,
+          "switch_rate": 0.4696329977265346
+        },
+        "EARLY_PHASE1": {
+          "n": 104,
+          "mean_k": 1.3098502685223816,
+          "median_k": 0.8804939052806506,
+          "switch_rate": 0.5288461538461539
+        },
+        "PHASE2": {
+          "n": 4877,
+          "mean_k": 1.2862502285256157,
+          "median_k": 0.9540310598570021,
+          "switch_rate": 0.4767274964117285
+        },
+        "PHASE1": {
+          "n": 1247,
+          "mean_k": 1.2352510547053375,
+          "median_k": 0.7576857016975165,
+          "switch_rate": 0.53728949478749
+        },
+        "PHASE4": {
+          "n": 1725,
+          "mean_k": 1.1114906304482566,
+          "median_k": 0.6931471805599453,
+          "switch_rate": 0.3982608695652174
+        },
+        "NA": {
+          "n": 5737,
+          "mean_k": 1.0334295346923144,
+          "median_k": 0.6102595207541776,
+          "switch_rate": 0.4345476729998257
+        }
+      },
+      "kruskal_wallis": {
+        "H": 245.6446364246834,
+        "p_value": 4.72626137908137e-51,
+        "n_groups": 6
+      }
+    },
+    "year": {
+      "groups": {
+        "2006": {
+          "n": 374,
+          "mean_k": 2.0393866832658563,
+          "median_k": 2.0653561031964878,
+          "switch_rate": 0.6871657754010695
+        },
+        "2005": {
+          "n": 310,
+          "mean_k": 1.993248213171397,
+          "median_k": 2.0478520908690703,
+          "switch_rate": 0.7
+        },
+        "2007": {
+          "n": 674,
+          "mean_k": 1.9684697540173388,
+          "median_k": 1.9459101490553135,
+          "switch_rate": 0.6572700296735905
+        },
+        "2008": {
+          "n": 1102,
+          "mean_k": 1.7707081787519463,
+          "median_k": 1.7496292974191852,
+          "switch_rate": 0.5807622504537205
+        },
+        "2009": {
+          "n": 1029,
+          "mean_k": 1.6576242825574174,
+          "median_k": 1.491654876777717,
+          "switch_rate": 0.5957240038872692
+        },
+        "2010": {
+          "n": 960,
+          "mean_k": 1.467473562456477,
+          "median_k": 1.0986122886681098,
+          "switch_rate": 0.54375
+        },
+        "2011": {
+          "n": 947,
+          "mean_k": 1.2927086288795835,
+          "median_k": 0.9808292530117264,
+          "switch_rate": 0.4699049630411827
+        },
+        "2013": {
+          "n": 986,
+          "mean_k": 1.2467393911098608,
+          "median_k": 0.9779843008794948,
+          "switch_rate": 0.4614604462474645
+        },
+        "2012": {
+          "n": 1005,
+          "mean_k": 1.2043055281565107,
+          "median_k": 0.8266785731844679,
+          "switch_rate": 0.454726368159204
+        },
+        "2014": {
+          "n": 1087,
+          "mean_k": 1.09410860245553,
+          "median_k": 0.72951482473082,
+          "switch_rate": 0.40110395584176634
+        },
+        "2015": {
+          "n": 1108,
+          "mean_k": 1.0283195970419499,
+          "median_k": 0.6250463699697444,
+          "switch_rate": 0.40884476534296027
+        },
+        "2016": {
+          "n": 1124,
+          "mean_k": 1.0221278911016412,
+          "median_k": 0.6931471805599453,
+          "switch_rate": 0.42437722419928825
+        },
+        "2017": {
+          "n": 1098,
+          "mean_k": 0.9837969871586648,
+          "median_k": 0.5918850485042082,
+          "switch_rate": 0.3907103825136612
+        },
+        "2018": {
+          "n": 1081,
+          "mean_k": 0.9111121571011721,
+          "median_k": 0.5082248420659332,
+          "switch_rate": 0.3792784458834413
+        },
+        "2019": {
+          "n": 996,
+          "mean_k": 0.8580315288592304,
+          "median_k": 0.3953127366441464,
+          "switch_rate": 0.3744979919678715
+        },
+        "2020": {
+          "n": 958,
+          "mean_k": 0.8220984765417347,
+          "median_k": 0.4051859812098306,
+          "switch_rate": 0.3736951983298539
+        },
+        "2021": {
+          "n": 784,
+          "mean_k": 0.7811436477511143,
+          "median_k": 0.3801673549345467,
+          "switch_rate": 0.39158163265306123
+        },
+        "2023": {
+          "n": 363,
+          "mean_k": 0.7450115565824891,
+          "median_k": 0.34117075740276714,
+          "switch_rate": 0.3415977961432507
+        },
+        "2025": {
+          "n": 48,
+          "mean_k": 0.7343504260876964,
+          "median_k": 0.28768207245178085,
+          "switch_rate": 0.2916666666666667
+        },
+        "2024": {
+          "n": 162,
+          "mean_k": 0.6871449135746807,
+          "median_k": 0.28768207245178085,
+          "switch_rate": 0.36419753086419754
+        },
+        "2022": {
+          "n": 557,
+          "mean_k": 0.6339866999910883,
+          "median_k": 0.28768207245178085,
+          "switch_rate": 0.3267504488330341
+        }
+      },
+      "kruskal_wallis": {
+        "H": 1939.0448881181453,
+        "p_value": 0.0,
+        "n_groups": 21
+      }
+    }
+  }
+}

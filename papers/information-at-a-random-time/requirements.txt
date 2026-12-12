@@ -1,0 +1,34 @@
+# The packages of the notebooks and the scripts. The pins of the first group are the versions with which
+# the notebooks were recorded, and at these versions a rerun writes the same bytes as the files in figures/.
+
+# --- the notebooks, smoke_test.py and most scripts --------------------------
+numpy==2.4.4
+scipy==1.17.1
+matplotlib==3.10.9
+# Matplotlib embeds the fonts of a PDF file with fonttools, whose version decides the bytes of the figures.
+fonttools==4.66.0
+# notebooks/webpage_animations.py writes two GIF files with Pillow, whose palette decides their bytes.
+pillow==12.3.0
+# reproduce/data_snooping_logK_scaling.py trains its models with scikit-learn, and
+# notebooks/numbers_supplement.py imports that script.
+scikit-learn==1.8.0
+# reproduce/pwc_full.py uses pandas, and scikit-learn loads it where it is installed.
+pandas==2.3.3
+# reproduce/p_hacking_dashboard_eval.py, a module that compare_full.py, compare_mini.py,
+# current_record_concordance.py and pwc_full.py import.
+typer==0.23.1
+pydantic==2.12.5
+
+# --- packages of single scripts in reproduce/ -------------------------------
+# The notebooks and the smoke test run without them.
+# reporting_rules.py, horizon_scaling.py and worked_instance_ledger.py solve for the anticipation distance.
+cvxpy==1.9.3
+# pwc_full.py reads parquet files and fits a mixed model.
+pyarrow==24.0.0
+statsmodels==0.14.6
+
+# --- optional ---------------------------------------------------------------
+# To open a notebook in Jupyter:
+#   pip install "jupytext==1.19.6" "notebook"
+# To run the tests:
+#   pip install "pytest==8.4.2"

@@ -1,0 +1,3789 @@
+{
+ "description": "Per-leaderboard search-debt slope against submission date, one row per admitted leaderboard (dataset x primary quality metric), from the archived Papers-with-Code evaluation-tables dump. Filtering on n_submissions and pooling the slopes by DerSimonian-Laird gives the reading at any admission floor at or above 30.",
+ "source": "Papers-with-Code evaluation-tables parquet dump (sota-extractor format, CC-BY-SA)",
+ "mirror": "https://huggingface.co/datasets/pwc-archive/evaluation-tables",
+ "admission_floor_of_this_build": 30,
+ "n_leaderboards": 378,
+ "rows": [
+  {
+   "dataset": "ImageNet",
+   "metric": "Top 1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 1037,
+   "slope_nats_per_year": 0.5797745558802204,
+   "se": 0.016177354693253463,
+   "p_value": 2.1716357254159354e-183,
+   "frontier_slope_nats_per_year": 0.8257492730780485
+  },
+  {
+   "dataset": "CIFAR-10",
+   "metric": "Percentage correct",
+   "task": "Image Classification",
+   "n_submissions": 260,
+   "slope_nats_per_year": 0.19203249767078376,
+   "se": 0.020164589575847724,
+   "p_value": 1.456661610593112e-18,
+   "frontier_slope_nats_per_year": 0.41656067502917804
+  },
+  {
+   "dataset": "ADE20K",
+   "metric": "Validation mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 230,
+   "slope_nats_per_year": 0.5537525457611143,
+   "se": 0.026324588813777205,
+   "p_value": 3.9012216039068064e-55,
+   "frontier_slope_nats_per_year": 0.546884458820436
+  },
+  {
+   "dataset": "COCO test-dev",
+   "metric": "box mAP",
+   "task": "Object Detection",
+   "n_submissions": 225,
+   "slope_nats_per_year": 0.5216610131232075,
+   "se": 0.02761314042957057,
+   "p_value": 5.0515723828121695e-48,
+   "frontier_slope_nats_per_year": 0.7344150203758918
+  },
+  {
+   "dataset": "MM-Vet",
+   "metric": "GPT-4 score",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 223,
+   "slope_nats_per_year": 1.899825129186593,
+   "se": 0.0978775954906167,
+   "p_value": 3.032851447166369e-49,
+   "frontier_slope_nats_per_year": 3.557379907592291
+  },
+  {
+   "dataset": "COCO minival",
+   "metric": "box AP",
+   "task": "Object Detection",
+   "n_submissions": 211,
+   "slope_nats_per_year": 0.6118393540110183,
+   "se": 0.025432523064952087,
+   "p_value": 4.396574853453188e-61,
+   "frontier_slope_nats_per_year": 0.40923977391064087
+  },
+  {
+   "dataset": "CIFAR-100",
+   "metric": "Percentage correct",
+   "task": "Image Classification",
+   "n_submissions": 205,
+   "slope_nats_per_year": 0.24523377988535702,
+   "se": 0.01920497417699694,
+   "p_value": 1.2394121865069574e-27,
+   "frontier_slope_nats_per_year": 0.4792161750927662
+  },
+  {
+   "dataset": "Kinetics-400",
+   "metric": "Acc@1",
+   "task": "Video",
+   "n_submissions": 202,
+   "slope_nats_per_year": 0.558281230796572,
+   "se": 0.033303213146942894,
+   "p_value": 5.784178460912557e-39,
+   "frontier_slope_nats_per_year": 0.5397439048861196
+  },
+  {
+   "dataset": "GSM8K",
+   "metric": "Accuracy",
+   "task": "Arithmetic Reasoning",
+   "n_submissions": 150,
+   "slope_nats_per_year": 1.2900434670975247,
+   "se": 0.06302530641977472,
+   "p_value": 1.7886474420112952e-44,
+   "frontier_slope_nats_per_year": 1.1727704432135093
+  },
+  {
+   "dataset": "NTU RGB+D",
+   "metric": "Accuracy (CS)",
+   "task": "Video",
+   "n_submissions": 134,
+   "slope_nats_per_year": 0.32088160615254474,
+   "se": 0.014883340066025102,
+   "p_value": 9.285801302660353e-45,
+   "frontier_slope_nats_per_year": 0.495427144883452
+  },
+  {
+   "dataset": "PACS",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 132,
+   "slope_nats_per_year": 0.4977393227416836,
+   "se": 0.023755321211574375,
+   "p_value": 7.049310960897281e-43,
+   "frontier_slope_nats_per_year": 0.6455037712608894
+  },
+  {
+   "dataset": "MATH",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 132,
+   "slope_nats_per_year": 1.2813793768097017,
+   "se": 0.05361184336806872,
+   "p_value": 1.1826080788363765e-47,
+   "frontier_slope_nats_per_year": 1.3046292518125477
+  },
+  {
+   "dataset": "Market-1501",
+   "metric": "mAP",
+   "task": "Person Re-Identification",
+   "n_submissions": 131,
+   "slope_nats_per_year": 0.34501729359518907,
+   "se": 0.01980245174532844,
+   "p_value": 1.7951939439551707e-35,
+   "frontier_slope_nats_per_year": 0.7586997253033361
+  },
+  {
+   "dataset": "MVTec AD",
+   "metric": "Detection AUROC",
+   "task": "Anomaly Detection",
+   "n_submissions": 121,
+   "slope_nats_per_year": 0.6317363953361129,
+   "se": 0.05267425508742803,
+   "p_value": 3.7094032720567775e-22,
+   "frontier_slope_nats_per_year": 0.865459345599599
+  },
+  {
+   "dataset": "NYU Depth v2",
+   "metric": "Mean IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 120,
+   "slope_nats_per_year": 0.39359892246241496,
+   "se": 0.02713855587717646,
+   "p_value": 8.079037961491001e-28,
+   "frontier_slope_nats_per_year": 0.4050494825155825
+  },
+  {
+   "dataset": "Something-Something V2",
+   "metric": "Top-1 Accuracy",
+   "task": "Activity Recognition",
+   "n_submissions": 119,
+   "slope_nats_per_year": 0.6929552188335752,
+   "se": 0.039442571712120476,
+   "p_value": 4.259752678963132e-34,
+   "frontier_slope_nats_per_year": 0.9341247727470499
+  },
+  {
+   "dataset": "STL-10",
+   "metric": "Percentage correct",
+   "task": "Image Classification",
+   "n_submissions": 117,
+   "slope_nats_per_year": 0.3049230886582479,
+   "se": 0.04147473352886281,
+   "p_value": 3.30880286912827e-11,
+   "frontier_slope_nats_per_year": 0.38166281288968873
+  },
+  {
+   "dataset": "3DPW",
+   "metric": "PA-MPJPE",
+   "task": "3D Human Pose Estimation",
+   "n_submissions": 113,
+   "slope_nats_per_year": 0.6046227204002896,
+   "se": 0.0307294876749822,
+   "p_value": 1.1607348023295455e-37,
+   "frontier_slope_nats_per_year": 0.5863191864774023
+  },
+  {
+   "dataset": "Winoground",
+   "metric": "Text Score",
+   "task": "Visual Reasoning",
+   "n_submissions": 111,
+   "slope_nats_per_year": 1.1143550507315414,
+   "se": 0.1915827442354566,
+   "p_value": 1.0293088647119505e-07,
+   "frontier_slope_nats_per_year": 0.9087836784653649
+  },
+  {
+   "dataset": "Cityscapes test",
+   "metric": "Mean IoU (class)",
+   "task": "Semantic Segmentation",
+   "n_submissions": 105,
+   "slope_nats_per_year": 0.4175897794884577,
+   "se": 0.03437520689124329,
+   "p_value": 2.911591215601401e-21,
+   "frontier_slope_nats_per_year": 0.43223877607411587
+  },
+  {
+   "dataset": "Mini-Imagenet 5-way (1-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 105,
+   "slope_nats_per_year": 0.4217820171676583,
+   "se": 0.03424941587667453,
+   "p_value": 7.8876472288380975e-22,
+   "frontier_slope_nats_per_year": 0.6513293704670476
+  },
+  {
+   "dataset": "ObjectNet",
+   "metric": "Top-1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 105,
+   "slope_nats_per_year": 1.1608136880386148,
+   "se": 0.09738728577799478,
+   "p_value": 8.895727902994571e-21,
+   "frontier_slope_nats_per_year": 1.2604724263873262
+  },
+  {
+   "dataset": "ModelNet40",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 105,
+   "slope_nats_per_year": 0.32243424745107024,
+   "se": 0.021610787625902312,
+   "p_value": 4.490320253917561e-27,
+   "frontier_slope_nats_per_year": 0.41720666243227805
+  },
+  {
+   "dataset": "PASCAL-5i (1-Shot)",
+   "metric": "Mean IoU",
+   "task": "Few-Shot Learning",
+   "n_submissions": 104,
+   "slope_nats_per_year": 0.6406319406753458,
+   "se": 0.0345358588795016,
+   "p_value": 2.659479023882875e-34,
+   "frontier_slope_nats_per_year": 0.854993546649185
+  },
+  {
+   "dataset": "PROTEINS",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 102,
+   "slope_nats_per_year": 0.3482899495045566,
+   "se": 0.03872294079468917,
+   "p_value": 2.329701931029376e-14,
+   "frontier_slope_nats_per_year": 0.4681559138514365
+  },
+  {
+   "dataset": "Set14 - 4x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 101,
+   "slope_nats_per_year": 0.27128158849350636,
+   "se": 0.02400176889511257,
+   "p_value": 2.4472847839899e-19,
+   "frontier_slope_nats_per_year": 0.4139758449547354
+  },
+  {
+   "dataset": "MBPP",
+   "metric": "Accuracy",
+   "task": "Code Generation",
+   "n_submissions": 98,
+   "slope_nats_per_year": 1.4153267636142222,
+   "se": 0.10253671084348727,
+   "p_value": 3.870382674976548e-24,
+   "frontier_slope_nats_per_year": 1.1039233646453719
+  },
+  {
+   "dataset": "Cityscapes val",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 97,
+   "slope_nats_per_year": 0.42249980174518564,
+   "se": 0.032838843847607935,
+   "p_value": 9.545802294787523e-22,
+   "frontier_slope_nats_per_year": 0.4284855570894475
+  },
+  {
+   "dataset": "PASCAL-5i (5-Shot)",
+   "metric": "Mean IoU",
+   "task": "Few-Shot Learning",
+   "n_submissions": 96,
+   "slope_nats_per_year": 0.6257858766966888,
+   "se": 0.032022230139936776,
+   "p_value": 1.0845652989233483e-34,
+   "frontier_slope_nats_per_year": 0.8621269698378069
+  },
+  {
+   "dataset": "Mini-Imagenet 5-way (5-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 95,
+   "slope_nats_per_year": 0.42651713165173516,
+   "se": 0.04109901851423048,
+   "p_value": 3.6819238719067305e-17,
+   "frontier_slope_nats_per_year": 0.6388429662015122
+  },
+  {
+   "dataset": "DukeMTMC-reID",
+   "metric": "mAP",
+   "task": "Person Re-Identification",
+   "n_submissions": 94,
+   "slope_nats_per_year": 0.40213302632847936,
+   "se": 0.02934800111824644,
+   "p_value": 9.612107059846141e-24,
+   "frontier_slope_nats_per_year": 0.621069073955414
+  },
+  {
+   "dataset": "ADE20K val",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 94,
+   "slope_nats_per_year": 0.46665671404882725,
+   "se": 0.02580866207557924,
+   "p_value": 1.0300762839098928e-31,
+   "frontier_slope_nats_per_year": 0.5817511321141206
+  },
+  {
+   "dataset": "ImageNet 256x256",
+   "metric": "FID",
+   "task": "Image Generation",
+   "n_submissions": 91,
+   "slope_nats_per_year": 0.6547085046406165,
+   "se": 0.02823749469317915,
+   "p_value": 5.293036288251881e-39,
+   "frontier_slope_nats_per_year": 0.7330741867823332
+  },
+  {
+   "dataset": "VizWiz-Classification",
+   "metric": "Accuracy - All Images",
+   "task": "Domain Adaptation",
+   "n_submissions": 89,
+   "slope_nats_per_year": 0.4225850157613108,
+   "se": 0.07492538100247109,
+   "p_value": 2.853195305828945e-07,
+   "frontier_slope_nats_per_year": 0.41109167726493534
+  },
+  {
+   "dataset": "RTE",
+   "metric": "Accuracy",
+   "task": "Natural Language Inference",
+   "n_submissions": 89,
+   "slope_nats_per_year": 0.10503842487064924,
+   "se": 0.07586668105929963,
+   "p_value": 0.17025295808146948,
+   "frontier_slope_nats_per_year": 0.6544139291646998
+  },
+  {
+   "dataset": "SNLI",
+   "metric": "% Test Accuracy",
+   "task": "Natural Language Inference",
+   "n_submissions": 89,
+   "slope_nats_per_year": 0.35754925707727425,
+   "se": 0.03545764572143314,
+   "p_value": 3.948274913673036e-16,
+   "frontier_slope_nats_per_year": 0.27447722652111
+  },
+  {
+   "dataset": "Human3.6M",
+   "metric": "Average MPJPE (mm)",
+   "task": "3D Human Pose Estimation",
+   "n_submissions": 88,
+   "slope_nats_per_year": 0.3806648991521887,
+   "se": 0.05558170651719214,
+   "p_value": 1.2019829366018877e-09,
+   "frontier_slope_nats_per_year": 0.867784429692427
+  },
+  {
+   "dataset": "WMT2014 English-German",
+   "metric": "BLEU score",
+   "task": "Machine Translation",
+   "n_submissions": 88,
+   "slope_nats_per_year": 0.44343507933976506,
+   "se": 0.03790758526065563,
+   "p_value": 3.058021306361002e-19,
+   "frontier_slope_nats_per_year": 0.5036147526879259
+  },
+  {
+   "dataset": "UCF101",
+   "metric": "3-fold Accuracy",
+   "task": "Activity Recognition",
+   "n_submissions": 88,
+   "slope_nats_per_year": 0.2793541976106215,
+   "se": 0.034173330501825194,
+   "p_value": 3.1489097304289895e-12,
+   "frontier_slope_nats_per_year": 0.34747995889548716
+  },
+  {
+   "dataset": "HellaSwag",
+   "metric": "Accuracy",
+   "task": "Sentence Completion",
+   "n_submissions": 86,
+   "slope_nats_per_year": 0.3890848319827351,
+   "se": 0.060312449131888914,
+   "p_value": 9.732823913895008e-09,
+   "frontier_slope_nats_per_year": 0.3717784189927243
+  },
+  {
+   "dataset": "COCO-20i (1-shot)",
+   "metric": "Mean IoU",
+   "task": "Few-Shot Learning",
+   "n_submissions": 85,
+   "slope_nats_per_year": 0.6733129579196833,
+   "se": 0.034949506278829305,
+   "p_value": 5.529805993976704e-32,
+   "frontier_slope_nats_per_year": 0.9744181391342196
+  },
+  {
+   "dataset": "WikiText-103",
+   "metric": "Test perplexity",
+   "task": "Language Modelling",
+   "n_submissions": 85,
+   "slope_nats_per_year": 0.37847765259281374,
+   "se": 0.02934759303298099,
+   "p_value": 3.130829784844142e-21,
+   "frontier_slope_nats_per_year": 0.6042882157974809
+  },
+  {
+   "dataset": "MPI-INF-3DHP",
+   "metric": "PCK",
+   "task": "3D Human Pose Estimation",
+   "n_submissions": 84,
+   "slope_nats_per_year": 0.4772971612388711,
+   "se": 0.02576551091328684,
+   "p_value": 1.759253205415125e-30,
+   "frontier_slope_nats_per_year": 0.578690501761218
+  },
+  {
+   "dataset": "Stanford Cars",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 83,
+   "slope_nats_per_year": 0.29437477733125583,
+   "se": 0.04981087994052163,
+   "p_value": 1.173898847227281e-07,
+   "frontier_slope_nats_per_year": 0.4672878332228749
+  },
+  {
+   "dataset": "SST-2 Binary classification",
+   "metric": "Accuracy",
+   "task": "Sentiment Analysis",
+   "n_submissions": 83,
+   "slope_nats_per_year": 0.43395770977259196,
+   "se": 0.03762903744452619,
+   "p_value": 1.3060023000472688e-18,
+   "frontier_slope_nats_per_year": 0.5704309008144388
+  },
+  {
+   "dataset": "NTU RGB+D 120",
+   "metric": "Accuracy (Cross-Subject)",
+   "task": "Video",
+   "n_submissions": 82,
+   "slope_nats_per_year": 0.36452514741739894,
+   "se": 0.019423077974672503,
+   "p_value": 7.58588556568248e-31,
+   "frontier_slope_nats_per_year": 0.4269101896780502
+  },
+  {
+   "dataset": "Winograd Schema Challenge",
+   "metric": "Accuracy",
+   "task": "Coreference Resolution",
+   "n_submissions": 82,
+   "slope_nats_per_year": 0.37642457711556865,
+   "se": 0.05707917855070708,
+   "p_value": 6.121020891110665e-09,
+   "frontier_slope_nats_per_year": 0.640683626089724
+  },
+  {
+   "dataset": "COCO (Common Objects in Context)",
+   "metric": "box AP",
+   "task": "Object Detection",
+   "n_submissions": 81,
+   "slope_nats_per_year": 0.4285908761560848,
+   "se": 0.051905655251502585,
+   "p_value": 3.2500792474681146e-12,
+   "frontier_slope_nats_per_year": 0.7358978373832379
+  },
+  {
+   "dataset": "COCO-20i (5-shot)",
+   "metric": "Mean IoU",
+   "task": "Few-Shot Learning",
+   "n_submissions": 81,
+   "slope_nats_per_year": 0.6490075556201912,
+   "se": 0.036840350419047534,
+   "p_value": 1.4857646662067673e-28,
+   "frontier_slope_nats_per_year": 0.9740409203967879
+  },
+  {
+   "dataset": "DAVIS 2017 (val)",
+   "metric": "J&F",
+   "task": "Video",
+   "n_submissions": 80,
+   "slope_nats_per_year": 0.5176751808236384,
+   "se": 0.029304407204763586,
+   "p_value": 1.9106155554012258e-28,
+   "frontier_slope_nats_per_year": 0.5006610787944653
+  },
+  {
+   "dataset": "KITTI Eigen split",
+   "metric": "absolute relative error",
+   "task": "Depth Estimation",
+   "n_submissions": 79,
+   "slope_nats_per_year": 0.433214762185994,
+   "se": 0.03383018548330515,
+   "p_value": 2.4007304521016888e-20,
+   "frontier_slope_nats_per_year": 0.39476070327508267
+  },
+  {
+   "dataset": "NYU-Depth V2",
+   "metric": "RMSE",
+   "task": "Depth Estimation",
+   "n_submissions": 78,
+   "slope_nats_per_year": 0.41922531721329087,
+   "se": 0.0255540799027046,
+   "p_value": 1.5926535214572966e-26,
+   "frontier_slope_nats_per_year": 0.4478017533332162
+  },
+  {
+   "dataset": "DAVIS 2016",
+   "metric": "J&F",
+   "task": "Video",
+   "n_submissions": 77,
+   "slope_nats_per_year": 0.4154222779564888,
+   "se": 0.02256551253124898,
+   "p_value": 2.4114689389438074e-29,
+   "frontier_slope_nats_per_year": 0.46879082487378887
+  },
+  {
+   "dataset": "HMDB-51",
+   "metric": "Average accuracy of 3 splits",
+   "task": "Activity Recognition",
+   "n_submissions": 77,
+   "slope_nats_per_year": 0.36718189574072624,
+   "se": 0.043447913872264515,
+   "p_value": 2.436358938857582e-12,
+   "frontier_slope_nats_per_year": 0.4308292486488114
+  },
+  {
+   "dataset": "WinoGrande",
+   "metric": "Accuracy",
+   "task": "Common Sense Reasoning",
+   "n_submissions": 76,
+   "slope_nats_per_year": 0.6443149790988975,
+   "se": 0.05687014410435881,
+   "p_value": 3.2048813382665923e-17,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ScanObjectNN",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 76,
+   "slope_nats_per_year": 0.49042853578867074,
+   "se": 0.020025798184567945,
+   "p_value": 1.2026157536932432e-36,
+   "frontier_slope_nats_per_year": 0.5705362727745481
+  },
+  {
+   "dataset": "SQuAD1.1",
+   "metric": "F1",
+   "task": "Question Answering",
+   "n_submissions": 75,
+   "slope_nats_per_year": 0.36052230522706524,
+   "se": 0.0567258446228849,
+   "p_value": 2.013029689154055e-08,
+   "frontier_slope_nats_per_year": 0.5747908869978754
+  },
+  {
+   "dataset": "Something-Something V1",
+   "metric": "Top 1 Accuracy",
+   "task": "Activity Recognition",
+   "n_submissions": 74,
+   "slope_nats_per_year": 0.4814785527411443,
+   "se": 0.03384476961330774,
+   "p_value": 3.3447329892490615e-22,
+   "frontier_slope_nats_per_year": 0.5595958702331869
+  },
+  {
+   "dataset": "ogbn-arxiv",
+   "metric": "Test Accuracy",
+   "task": "Node Property Prediction",
+   "n_submissions": 74,
+   "slope_nats_per_year": 0.370857045683001,
+   "se": 0.04358563470235313,
+   "p_value": 2.1128805882226745e-12,
+   "frontier_slope_nats_per_year": 0.4743166716797046
+  },
+  {
+   "dataset": "PASCAL VOC 2012 val",
+   "metric": "Mean IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 73,
+   "slope_nats_per_year": 0.680538952692676,
+   "se": 0.039946999300819006,
+   "p_value": 1.3230700063575116e-26,
+   "frontier_slope_nats_per_year": 0.7816802563191428
+  },
+  {
+   "dataset": "FB15k-237",
+   "metric": "Hits@10",
+   "task": "Link Prediction",
+   "n_submissions": 72,
+   "slope_nats_per_year": 0.31846629692772604,
+   "se": 0.04484590653079634,
+   "p_value": 9.97337559304865e-10,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Cora",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 72,
+   "slope_nats_per_year": 0.354100950341466,
+   "se": 0.05429910746767936,
+   "p_value": 1.0218594113560284e-08,
+   "frontier_slope_nats_per_year": 0.739379112950161
+  },
+  {
+   "dataset": "GTAV-to-Cityscapes Labels",
+   "metric": "mIoU",
+   "task": "Image-to-Image Translation",
+   "n_submissions": 72,
+   "slope_nats_per_year": 0.5338473023207859,
+   "se": 0.02190367871842031,
+   "p_value": 1.2640247447402326e-35,
+   "frontier_slope_nats_per_year": 0.5559735627457225
+  },
+  {
+   "dataset": "CoNLL 2003 (English)",
+   "metric": "F1",
+   "task": "Named Entity Recognition (NER)",
+   "n_submissions": 72,
+   "slope_nats_per_year": 0.3262912646599758,
+   "se": 0.034815069704848614,
+   "p_value": 1.1007603678804789e-13,
+   "frontier_slope_nats_per_year": 0.5111935702590444
+  },
+  {
+   "dataset": "MUTAG",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 72,
+   "slope_nats_per_year": 0.33132337122170163,
+   "se": 0.04817094209810274,
+   "p_value": 2.847052093134622e-09,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "WN18RR",
+   "metric": "Hits@10",
+   "task": "Link Prediction",
+   "n_submissions": 71,
+   "slope_nats_per_year": 0.37814971192735836,
+   "se": 0.04851954335587792,
+   "p_value": 6.194973344053255e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "MSU Super-Resolution for Video Compression",
+   "metric": "BSQ-rate over ERQA",
+   "task": "Super-Resolution",
+   "n_submissions": 70,
+   "slope_nats_per_year": 1.044028147169074,
+   "se": 0.1448553435119398,
+   "p_value": 1.1072893265653225e-09,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ImageNet-LT",
+   "metric": "Top-1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 69,
+   "slope_nats_per_year": 0.5655464003834437,
+   "se": 0.055862151432579096,
+   "p_value": 5.44623423961217e-15,
+   "frontier_slope_nats_per_year": 0.8604946588994937
+  },
+  {
+   "dataset": "ETTh1 (336) Multivariate",
+   "metric": "MSE",
+   "task": "Time Series Forecasting",
+   "n_submissions": 69,
+   "slope_nats_per_year": 0.723412786792696,
+   "se": 0.092597818298569,
+   "p_value": 5.7364710429699676e-11,
+   "frontier_slope_nats_per_year": 0.8112012014505606
+  },
+  {
+   "dataset": "NCI1",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 69,
+   "slope_nats_per_year": 0.33486781484544315,
+   "se": 0.041112339646159235,
+   "p_value": 2.4754720225093027e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Citeseer",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 68,
+   "slope_nats_per_year": 0.40254179495323733,
+   "se": 0.049330281223160216,
+   "p_value": 1.8727238168674465e-11,
+   "frontier_slope_nats_per_year": 0.6157557862814529
+  },
+  {
+   "dataset": "BSD100 - 4x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 68,
+   "slope_nats_per_year": 0.24019638364273738,
+   "se": 0.041068970013046706,
+   "p_value": 1.9170982754119605e-07,
+   "frontier_slope_nats_per_year": 0.36343267045940897
+  },
+  {
+   "dataset": "PIQA",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 67,
+   "slope_nats_per_year": 0.5941898347480925,
+   "se": 0.06519397195344798,
+   "p_value": 4.1104067683715513e-13,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "PASCAL Context",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 66,
+   "slope_nats_per_year": 0.2894741455402168,
+   "se": 0.013486482533279004,
+   "p_value": 7.647804365961754e-30,
+   "frontier_slope_nats_per_year": 0.31098623618858157
+  },
+  {
+   "dataset": "CIFAR-100-LT (\u03c1=100)",
+   "metric": "Error Rate",
+   "task": "Image Classification",
+   "n_submissions": 66,
+   "slope_nats_per_year": 0.6845167650923708,
+   "se": 0.07199432966566546,
+   "p_value": 1.0102097810598813e-13,
+   "frontier_slope_nats_per_year": 1.0793486678600521
+  },
+  {
+   "dataset": "Pubmed",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 65,
+   "slope_nats_per_year": 0.3793367769739366,
+   "se": 0.061743621411039416,
+   "p_value": 7.059619245106604e-08,
+   "frontier_slope_nats_per_year": 0.47634445355590876
+  },
+  {
+   "dataset": "QUESST",
+   "metric": "MinCnxe",
+   "task": "Keyword Spotting",
+   "n_submissions": 65,
+   "slope_nats_per_year": null,
+   "se": null,
+   "p_value": null,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "BoolQ",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 65,
+   "slope_nats_per_year": 0.31708320230534504,
+   "se": 0.09305233936849516,
+   "p_value": 0.001302285767852033,
+   "frontier_slope_nats_per_year": 0.5098242596830462
+  },
+  {
+   "dataset": "ImageNet (finetuned)",
+   "metric": "Top 1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 65,
+   "slope_nats_per_year": 0.7021114620260712,
+   "se": 0.06739726932393665,
+   "p_value": 2.999738378734922e-15,
+   "frontier_slope_nats_per_year": 0.9888871165419237
+  },
+  {
+   "dataset": "CULane",
+   "metric": "F1 score",
+   "task": "Autonomous Vehicles",
+   "n_submissions": 63,
+   "slope_nats_per_year": 0.41786742847546127,
+   "se": 0.04523381068886667,
+   "p_value": 5.382213022639553e-13,
+   "frontier_slope_nats_per_year": 0.4559339752734016
+  },
+  {
+   "dataset": "Kinetics-600",
+   "metric": "Top-1 Accuracy",
+   "task": "Video",
+   "n_submissions": 63,
+   "slope_nats_per_year": 0.5872979994414779,
+   "se": 0.046479141756082996,
+   "p_value": 2.6716771048138564e-18,
+   "frontier_slope_nats_per_year": 0.5655530195539826
+  },
+  {
+   "dataset": "ShapeNet-Part",
+   "metric": "Instance Average IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 63,
+   "slope_nats_per_year": 0.2468731827446599,
+   "se": 0.03846669234170293,
+   "p_value": 2.9495288257786443e-08,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Wisconsin",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 63,
+   "slope_nats_per_year": 0.4227670502206193,
+   "se": 0.046821803410052945,
+   "p_value": 1.6172295808417758e-12,
+   "frontier_slope_nats_per_year": 0.6412330706779047
+  },
+  {
+   "dataset": "MNIST",
+   "metric": "Percentage error",
+   "task": "Image Classification",
+   "n_submissions": 62,
+   "slope_nats_per_year": 0.12238776536838125,
+   "se": 0.03845511199287122,
+   "p_value": 0.002442262635949447,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Urban100 - 4x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 62,
+   "slope_nats_per_year": 0.2662147476814015,
+   "se": 0.03338202258085722,
+   "p_value": 6.750490797704891e-11,
+   "frontier_slope_nats_per_year": 0.3439301320581505
+  },
+  {
+   "dataset": "Texas",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 62,
+   "slope_nats_per_year": 0.45518696950939647,
+   "se": 0.04787517456443309,
+   "p_value": 3.2966878061993046e-13,
+   "frontier_slope_nats_per_year": 0.5459178091872553
+  },
+  {
+   "dataset": "Actor",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 62,
+   "slope_nats_per_year": 0.4850338540398133,
+   "se": 0.04299381330984887,
+   "p_value": 6.23350285525067e-16,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "MSR-VTT-1kA",
+   "metric": "text-to-video R@10",
+   "task": "Video",
+   "n_submissions": 61,
+   "slope_nats_per_year": 0.6308050921559043,
+   "se": 0.03976147357797805,
+   "p_value": 9.21017387445243e-23,
+   "frontier_slope_nats_per_year": 0.8074643738255792
+  },
+  {
+   "dataset": "MELD",
+   "metric": "Weighted-F1",
+   "task": "Emotion Recognition",
+   "n_submissions": 61,
+   "slope_nats_per_year": 0.48834330118923824,
+   "se": 0.03125453249210697,
+   "p_value": 1.8908165143600938e-22,
+   "frontier_slope_nats_per_year": 0.6039941289252824
+  },
+  {
+   "dataset": "Chameleon",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 61,
+   "slope_nats_per_year": 0.4553054782144976,
+   "se": 0.06456385934015922,
+   "p_value": 3.719297394401846e-09,
+   "frontier_slope_nats_per_year": 0.7883971349820578
+  },
+  {
+   "dataset": "LibriSpeech test-clean",
+   "metric": "Word Error Rate (WER)",
+   "task": "Speech Recognition",
+   "n_submissions": 60,
+   "slope_nats_per_year": 0.2597098446268826,
+   "se": 0.04078891004438034,
+   "p_value": 4.6913239821713536e-08,
+   "frontier_slope_nats_per_year": 0.366570452183975
+  },
+  {
+   "dataset": "DocRED",
+   "metric": "F1",
+   "task": "Relation Extraction",
+   "n_submissions": 60,
+   "slope_nats_per_year": 0.7228643294637151,
+   "se": 0.053146106528753706,
+   "p_value": 4.415906483541377e-19,
+   "frontier_slope_nats_per_year": 0.7765028082189885
+  },
+  {
+   "dataset": "COPA",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 60,
+   "slope_nats_per_year": 0.2555376085363204,
+   "se": 0.07513631010617693,
+   "p_value": 0.0012835987140490553,
+   "frontier_slope_nats_per_year": 0.5420707813545753
+  },
+  {
+   "dataset": "PASCAL VOC 2012 test",
+   "metric": "Mean IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 60,
+   "slope_nats_per_year": 0.6992871554661145,
+   "se": 0.04920552830507347,
+   "p_value": 3.1798099728998493e-20,
+   "frontier_slope_nats_per_year": 0.8539535833155955
+  },
+  {
+   "dataset": "iNaturalist 2018",
+   "metric": "Top-1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 60,
+   "slope_nats_per_year": 0.6550363680302922,
+   "se": 0.0582081855981625,
+   "p_value": 8.880094292758807e-16,
+   "frontier_slope_nats_per_year": 0.7373055191304464
+  },
+  {
+   "dataset": "DAVIS 2017 (test-dev)",
+   "metric": "J&F",
+   "task": "Video",
+   "n_submissions": 59,
+   "slope_nats_per_year": 0.49465791243574614,
+   "se": 0.027109922074764346,
+   "p_value": 5.382457638101702e-25,
+   "frontier_slope_nats_per_year": 0.42869094086553977
+  },
+  {
+   "dataset": "Squirrel",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 59,
+   "slope_nats_per_year": 0.44445245252389004,
+   "se": 0.054337623596971585,
+   "p_value": 7.622933060140325e-11,
+   "frontier_slope_nats_per_year": 0.6579219926583727
+  },
+  {
+   "dataset": "Cornell",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 59,
+   "slope_nats_per_year": 0.3372797113892075,
+   "se": 0.05790761387364515,
+   "p_value": 3.8588199384904924e-07,
+   "frontier_slope_nats_per_year": 0.5360041325301098
+  },
+  {
+   "dataset": "Kvasir-SEG",
+   "metric": "mean Dice",
+   "task": "Medical Image Segmentation",
+   "n_submissions": 58,
+   "slope_nats_per_year": 0.43105847506134964,
+   "se": 0.041739116117320736,
+   "p_value": 3.376400980427795e-14,
+   "frontier_slope_nats_per_year": 0.6409536461626029
+  },
+  {
+   "dataset": "Atari 2600 Freeway",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 58,
+   "slope_nats_per_year": 0.26455453263165357,
+   "se": 0.0389854462862173,
+   "p_value": 1.4235353946507396e-08,
+   "frontier_slope_nats_per_year": 1.1342091481320755
+  },
+  {
+   "dataset": "DOTA",
+   "metric": "mAP",
+   "task": "Object Detection",
+   "n_submissions": 58,
+   "slope_nats_per_year": 0.4409798081223149,
+   "se": 0.03401075344037384,
+   "p_value": 2.313407071986375e-18,
+   "frontier_slope_nats_per_year": 0.5162883597863319
+  },
+  {
+   "dataset": "Atari 2600 Breakout",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 57,
+   "slope_nats_per_year": 0.2049881696944384,
+   "se": 0.043850665398963005,
+   "p_value": 2.1252099905767144e-05,
+   "frontier_slope_nats_per_year": 0.207275610508847
+  },
+  {
+   "dataset": "ogbn-products",
+   "metric": "Test Accuracy",
+   "task": "Node Property Prediction",
+   "n_submissions": 57,
+   "slope_nats_per_year": 0.4229009639855726,
+   "se": 0.044020933680409526,
+   "p_value": 3.3562960510120227e-13,
+   "frontier_slope_nats_per_year": 0.5531752982434068
+  },
+  {
+   "dataset": "WMT2014 English-French",
+   "metric": "BLEU score",
+   "task": "Machine Translation",
+   "n_submissions": 56,
+   "slope_nats_per_year": 0.3115939360091601,
+   "se": 0.04977208379999536,
+   "p_value": 8.605165260939295e-08,
+   "frontier_slope_nats_per_year": 0.4689359595680482
+  },
+  {
+   "dataset": "MultiNLI",
+   "metric": "Matched",
+   "task": "Natural Language Inference",
+   "n_submissions": 56,
+   "slope_nats_per_year": 0.3942944492768187,
+   "se": 0.04982414823775214,
+   "p_value": 8.724527950981475e-10,
+   "frontier_slope_nats_per_year": 0.5498139721804236
+  },
+  {
+   "dataset": "GoPro",
+   "metric": "PSNR",
+   "task": "Deblurring",
+   "n_submissions": 55,
+   "slope_nats_per_year": 0.4674309247188302,
+   "se": 0.03745357975965178,
+   "p_value": 7.867264721171248e-17,
+   "frontier_slope_nats_per_year": 0.575165921117494
+  },
+  {
+   "dataset": "KITTI Eigen split unsupervised",
+   "metric": "absolute relative error",
+   "task": "Depth Estimation",
+   "n_submissions": 55,
+   "slope_nats_per_year": 0.39430831598934707,
+   "se": 0.038347292765498524,
+   "p_value": 4.945611806717208e-14,
+   "frontier_slope_nats_per_year": 0.5482324080051812
+  },
+  {
+   "dataset": "MFN Dataset",
+   "metric": "mIOU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 55,
+   "slope_nats_per_year": 0.35638923141675355,
+   "se": 0.016867489056880746,
+   "p_value": 1.413578581366281e-26,
+   "frontier_slope_nats_per_year": 0.3303111324634658
+  },
+  {
+   "dataset": "Atari 2600 Seaquest",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 55,
+   "slope_nats_per_year": 0.25053986204278883,
+   "se": 0.04376459794174302,
+   "p_value": 6.583919873553122e-07,
+   "frontier_slope_nats_per_year": 0.31251568673567964
+  },
+  {
+   "dataset": "Atari 2600 Q*Bert",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 55,
+   "slope_nats_per_year": 0.2618439665759533,
+   "se": 0.04461548065688586,
+   "p_value": 3.72384557648239e-07,
+   "frontier_slope_nats_per_year": 0.2600663148113127
+  },
+  {
+   "dataset": "SVHN",
+   "metric": "Percentage error",
+   "task": "Image Classification",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.20915307538444686,
+   "se": 0.034387218732779036,
+   "p_value": 2.3565739087195683e-07,
+   "frontier_slope_nats_per_year": 0.42783123828348263
+  },
+  {
+   "dataset": "FGVC Aircraft",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.43498768601710924,
+   "se": 0.059173597074388615,
+   "p_value": 3.082011132149514e-09,
+   "frontier_slope_nats_per_year": 0.4165178466124715
+  },
+  {
+   "dataset": "VQA v2 test-dev",
+   "metric": "Accuracy",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.24022622265530227,
+   "se": 0.06687390091768541,
+   "p_value": 0.0007583372372562986,
+   "frontier_slope_nats_per_year": 0.47500755556763524
+  },
+  {
+   "dataset": "S3DIS Area5",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.4746141498989002,
+   "se": 0.025907616110187423,
+   "p_value": 7.942030245782878e-24,
+   "frontier_slope_nats_per_year": 0.5023575196544037
+  },
+  {
+   "dataset": "HICO-DET",
+   "metric": "mAP",
+   "task": "Human-Object Interaction Detection",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.523225406156044,
+   "se": 0.02812111135086233,
+   "p_value": 2.2044100470338727e-24,
+   "frontier_slope_nats_per_year": 0.5394471763063307
+  },
+  {
+   "dataset": "Atari 2600 Venture",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 54,
+   "slope_nats_per_year": 0.31626332973962523,
+   "se": 0.043003496635912145,
+   "p_value": 3.4686906114773235e-09,
+   "frontier_slope_nats_per_year": 0.5519097071311478
+  },
+  {
+   "dataset": "IEMOCAP",
+   "metric": "Weighted-F1",
+   "task": "Emotion Recognition",
+   "n_submissions": 53,
+   "slope_nats_per_year": 0.41986931725217363,
+   "se": 0.024383299792464213,
+   "p_value": 2.013146420400423e-22,
+   "frontier_slope_nats_per_year": 0.5249614886188294
+  },
+  {
+   "dataset": "Atari 2600 Space Invaders",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 53,
+   "slope_nats_per_year": 0.2476288677986502,
+   "se": 0.04443375724239931,
+   "p_value": 1.1180306054676305e-06,
+   "frontier_slope_nats_per_year": 0.2199475480147667
+  },
+  {
+   "dataset": "ImageNet ReaL",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 53,
+   "slope_nats_per_year": 0.3720899864758818,
+   "se": 0.0484203462058095,
+   "p_value": 5.128623815202979e-10,
+   "frontier_slope_nats_per_year": 0.3972108088682571
+  },
+  {
+   "dataset": "ENZYMES",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 53,
+   "slope_nats_per_year": 0.20960503835631875,
+   "se": 0.06026601044704493,
+   "p_value": 0.0011323595929745593,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "D&D",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 53,
+   "slope_nats_per_year": 0.3009154513347681,
+   "se": 0.055451786187619825,
+   "p_value": 1.962137017529888e-06,
+   "frontier_slope_nats_per_year": 0.8041527837742044
+  },
+  {
+   "dataset": "LibriSpeech test-other",
+   "metric": "Word Error Rate (WER)",
+   "task": "Speech Recognition",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.3145870083808591,
+   "se": 0.05545159123693681,
+   "p_value": 8.377951989297329e-07,
+   "frontier_slope_nats_per_year": 0.3714234044003573
+  },
+  {
+   "dataset": "ImageNet 512x512",
+   "metric": "FID",
+   "task": "Image Generation",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.8746215153223006,
+   "se": 0.0492858294634652,
+   "p_value": 1.0068427110304381e-22,
+   "frontier_slope_nats_per_year": 0.8544927372951427
+  },
+  {
+   "dataset": "YouTube-VOS 2018",
+   "metric": "F-Measure (Seen)",
+   "task": "Video",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.6892952237586806,
+   "se": 0.045113389740664506,
+   "p_value": 4.591319627050257e-20,
+   "frontier_slope_nats_per_year": 0.6203781754267665
+  },
+  {
+   "dataset": "SQuAD1.1 dev",
+   "metric": "F1",
+   "task": "Question Answering",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.32168626630589303,
+   "se": 0.04269376769012991,
+   "p_value": 9.893896504227897e-10,
+   "frontier_slope_nats_per_year": 0.7328982416294006
+  },
+  {
+   "dataset": "ARC (Challenge)",
+   "metric": "Accuracy",
+   "task": "Common Sense Reasoning",
+   "n_submissions": 52,
+   "slope_nats_per_year": 1.0799035332956506,
+   "se": 0.16322351466343638,
+   "p_value": 4.6404614833279826e-08,
+   "frontier_slope_nats_per_year": 1.3108974245050617
+  },
+  {
+   "dataset": "Atari 2600 Frostbite",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.24500518750572903,
+   "se": 0.03439670258376258,
+   "p_value": 7.552942116723603e-09,
+   "frontier_slope_nats_per_year": 0.5001925990611514
+  },
+  {
+   "dataset": "Atari 2600 Gravitar",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.2951410067982646,
+   "se": 0.03467739727771239,
+   "p_value": 7.535723930550564e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ImageNet - 10% labeled data",
+   "metric": "Top 5 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.507935080274352,
+   "se": 0.07648706512575443,
+   "p_value": 2.8689213189353343e-08,
+   "frontier_slope_nats_per_year": 0.5722611779296459
+  },
+  {
+   "dataset": "ImageNet - 1% labeled data",
+   "metric": "Top 1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 52,
+   "slope_nats_per_year": 0.3558404669441007,
+   "se": 0.05115385797349759,
+   "p_value": 1.059770210728573e-08,
+   "frontier_slope_nats_per_year": 0.46523587557466317
+  },
+  {
+   "dataset": "S3DIS",
+   "metric": "Mean IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 51,
+   "slope_nats_per_year": 0.4979102251076492,
+   "se": 0.05270353090211109,
+   "p_value": 3.743687115527709e-12,
+   "frontier_slope_nats_per_year": 0.3743476673027252
+  },
+  {
+   "dataset": "Atari 2600 Pong",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 51,
+   "slope_nats_per_year": 0.25866867384720704,
+   "se": 0.040670454049290775,
+   "p_value": 8.338232122238385e-08,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Private Eye",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 51,
+   "slope_nats_per_year": 0.2901837902338696,
+   "se": 0.04935226188860335,
+   "p_value": 5.066388335796912e-07,
+   "frontier_slope_nats_per_year": 0.34666945821236167
+  },
+  {
+   "dataset": "Clothing1M",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 51,
+   "slope_nats_per_year": 0.45129213519671796,
+   "se": 0.04456706817507542,
+   "p_value": 4.5323912769930586e-13,
+   "frontier_slope_nats_per_year": 0.46926764975394036
+  },
+  {
+   "dataset": "Tiered ImageNet 5-way (5-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 51,
+   "slope_nats_per_year": 0.3840410384078945,
+   "se": 0.08006316806236298,
+   "p_value": 1.8042825291434538e-05,
+   "frontier_slope_nats_per_year": 0.6234515985823631
+  },
+  {
+   "dataset": "Flowers-102",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 50,
+   "slope_nats_per_year": 0.3095049274257285,
+   "se": 0.15696920477298507,
+   "p_value": 0.056149040904296364,
+   "frontier_slope_nats_per_year": 1.6292019798786108
+  },
+  {
+   "dataset": "CIFAR-10-LT (\u03c1=10)",
+   "metric": "Error Rate",
+   "task": "Image Classification",
+   "n_submissions": 50,
+   "slope_nats_per_year": 0.5442980495389437,
+   "se": 0.04614954940129121,
+   "p_value": 3.2442157161288592e-15,
+   "frontier_slope_nats_per_year": 0.6211271897516508
+  },
+  {
+   "dataset": "IMDb-B",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 50,
+   "slope_nats_per_year": 0.3689626709207699,
+   "se": 0.04267262002240282,
+   "p_value": 3.35864623477756e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Charades",
+   "metric": "MAP",
+   "task": "Video",
+   "n_submissions": 49,
+   "slope_nats_per_year": 0.29927532160009745,
+   "se": 0.04850397805025299,
+   "p_value": 1.7448607322346888e-07,
+   "frontier_slope_nats_per_year": 0.6232168220121207
+  },
+  {
+   "dataset": "Atari 2600 Montezuma's Revenge",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 49,
+   "slope_nats_per_year": 0.32162802257999923,
+   "se": 0.03927031130593307,
+   "p_value": 7.851430653851331e-10,
+   "frontier_slope_nats_per_year": 0.42641890982924335
+  },
+  {
+   "dataset": "Tiered ImageNet 5-way (1-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 49,
+   "slope_nats_per_year": 0.4149018496540051,
+   "se": 0.06523135933536578,
+   "p_value": 1.6362136700278683e-07,
+   "frontier_slope_nats_per_year": 0.5896591405157744
+  },
+  {
+   "dataset": "IMDb",
+   "metric": "Accuracy",
+   "task": "Sentiment Analysis",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.25717348224588404,
+   "se": 0.051114066963619406,
+   "p_value": 1.0713251315322333e-05,
+   "frontier_slope_nats_per_year": 0.3343894938955194
+  },
+  {
+   "dataset": "Manga109 - 4x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.23271013428148263,
+   "se": 0.02902896568540218,
+   "p_value": 3.820040713360371e-10,
+   "frontier_slope_nats_per_year": 0.3263359252736633
+  },
+  {
+   "dataset": "MSU SR-QA Dataset",
+   "metric": "SROCC",
+   "task": "Video Understanding",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.11555408161767354,
+   "se": 0.012037201236143555,
+   "p_value": 2.9384093980114076e-12,
+   "frontier_slope_nats_per_year": 0.11999873580045865
+  },
+  {
+   "dataset": "HMDB51",
+   "metric": "Top-1 Accuracy",
+   "task": "Activity Recognition",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.586201892463648,
+   "se": 0.03985646143194852,
+   "p_value": 8.374300465572005e-19,
+   "frontier_slope_nats_per_year": 0.6454280504870703
+  },
+  {
+   "dataset": "CNN / Daily Mail",
+   "metric": "ROUGE-1",
+   "task": "Text Summarization",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.39309540229164625,
+   "se": 0.041480335614165434,
+   "p_value": 6.937084372820729e-12,
+   "frontier_slope_nats_per_year": 0.36857957529197866
+  },
+  {
+   "dataset": "AudioSet",
+   "metric": "Test mAP",
+   "task": "Audio Classification",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.46017573103963055,
+   "se": 0.04750720309855613,
+   "p_value": 1.768149084537454e-12,
+   "frontier_slope_nats_per_year": 0.6217708012865473
+  },
+  {
+   "dataset": "SemEval-2014 Task-4",
+   "metric": "Restaurant (Acc)",
+   "task": "Sentiment Analysis",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.3718964174661084,
+   "se": 0.045814298473816684,
+   "p_value": 2.326757381066353e-10,
+   "frontier_slope_nats_per_year": 0.6559290399745298
+  },
+  {
+   "dataset": "Atari 2600 Crazy Climber",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.23831184789718748,
+   "se": 0.04527532628821271,
+   "p_value": 4.506013944548255e-06,
+   "frontier_slope_nats_per_year": 0.42307731061588616
+  },
+  {
+   "dataset": "Atari 2600 Alien",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.2589512927970993,
+   "se": 0.04506256577009263,
+   "p_value": 1.0736738778264547e-06,
+   "frontier_slope_nats_per_year": 0.16902649642291448
+  },
+  {
+   "dataset": "CIFAR-10, 4000 Labels",
+   "metric": "Percentage error",
+   "task": "Image Classification",
+   "n_submissions": 48,
+   "slope_nats_per_year": 0.3688470020359455,
+   "se": 0.030226546898411408,
+   "p_value": 7.143842341895502e-16,
+   "frontier_slope_nats_per_year": 0.31579261266801306
+  },
+  {
+   "dataset": "CVC-ClinicDB",
+   "metric": "mean Dice",
+   "task": "Medical Image Segmentation",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.4518192525009312,
+   "se": 0.04607219327568572,
+   "p_value": 1.5555214684058406e-12,
+   "frontier_slope_nats_per_year": 0.8187852803682458
+  },
+  {
+   "dataset": "UCF-101",
+   "metric": "FVD16",
+   "task": "Video",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.8515660200326945,
+   "se": 0.08417412875121137,
+   "p_value": 1.3805374845906556e-12,
+   "frontier_slope_nats_per_year": 1.4729084593997843
+  },
+  {
+   "dataset": "NExT-QA",
+   "metric": "Accuracy",
+   "task": "Video Question Answering",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.9561713436023495,
+   "se": 0.03820800611058245,
+   "p_value": 1.175630279575584e-27,
+   "frontier_slope_nats_per_year": 1.0436019098322324
+  },
+  {
+   "dataset": "ARC (Easy)",
+   "metric": "Accuracy",
+   "task": "Common Sense Reasoning",
+   "n_submissions": 47,
+   "slope_nats_per_year": 1.0920614353104936,
+   "se": 0.12011740849883658,
+   "p_value": 3.533749890171444e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Enduro",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.2266425120576139,
+   "se": 0.03649516519475272,
+   "p_value": 2.6442536554810593e-07,
+   "frontier_slope_nats_per_year": 0.3554701940011089
+  },
+  {
+   "dataset": "Atari 2600 Amidar",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.26723971348752945,
+   "se": 0.043112316213001954,
+   "p_value": 2.0562536462834636e-07,
+   "frontier_slope_nats_per_year": 0.45081877749436994
+  },
+  {
+   "dataset": "Atari 2600 Beam Rider",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.2613677881484408,
+   "se": 0.04093418039730698,
+   "p_value": 1.2256448513819845e-07,
+   "frontier_slope_nats_per_year": 0.5037354022335245
+  },
+  {
+   "dataset": "Atari 2600 Asterix",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 47,
+   "slope_nats_per_year": 0.26970607736626967,
+   "se": 0.04776580076252765,
+   "p_value": 1.2792310009448085e-06,
+   "frontier_slope_nats_per_year": 0.2758626008138374
+  },
+  {
+   "dataset": "Natural Questions",
+   "metric": "EM",
+   "task": "Question Answering",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.5220834583014282,
+   "se": 0.058591197688515444,
+   "p_value": 1.5844267375155693e-10,
+   "frontier_slope_nats_per_year": 0.7611256475326862
+  },
+  {
+   "dataset": "TriviaQA",
+   "metric": "EM",
+   "task": "Question Answering",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.3376897849368727,
+   "se": 0.036589294884522866,
+   "p_value": 1.1630750261898398e-11,
+   "frontier_slope_nats_per_year": 0.40209870276614024
+  },
+  {
+   "dataset": "MOT17",
+   "metric": "MOTA",
+   "task": "Multi-Object Tracking",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.38157477468578177,
+   "se": 0.025939273450755605,
+   "p_value": 3.586609135053585e-18,
+   "frontier_slope_nats_per_year": 0.4354129172812289
+  },
+  {
+   "dataset": "MPII Human Pose",
+   "metric": "PCKh-0.5",
+   "task": "Pose Estimation",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.28261502533032584,
+   "se": 0.0429040675090238,
+   "p_value": 6.328815254334141e-08,
+   "frontier_slope_nats_per_year": 0.36303699689488567
+  },
+  {
+   "dataset": "Atari 2600 Ms. Pacman",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.2225445522001009,
+   "se": 0.04100910474677234,
+   "p_value": 4.402888365034252e-06,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Battle Zone",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.27271349570182546,
+   "se": 0.04629334610885271,
+   "p_value": 8.03325559502824e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Kangaroo",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 46,
+   "slope_nats_per_year": 0.21190271883682404,
+   "se": 0.03856839377374628,
+   "p_value": 3.2970742634351916e-06,
+   "frontier_slope_nats_per_year": 0.42809955461267085
+  },
+  {
+   "dataset": "Office-Home",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 45,
+   "slope_nats_per_year": 0.591342621448363,
+   "se": 0.07643112163967083,
+   "p_value": 1.5322624977867306e-09,
+   "frontier_slope_nats_per_year": 0.8889611886486259
+  },
+  {
+   "dataset": "300W",
+   "metric": "NME_inter-ocular (%, Common)",
+   "task": "Facial Recognition and Modelling",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.37482279952344605,
+   "se": 0.07126751986437699,
+   "p_value": 5.508101512910167e-06,
+   "frontier_slope_nats_per_year": 0.5583093513177892
+  },
+  {
+   "dataset": "CIRR",
+   "metric": "R@5",
+   "task": "Image Retrieval",
+   "n_submissions": 44,
+   "slope_nats_per_year": 1.2306876917975325,
+   "se": 0.0889547969431211,
+   "p_value": 4.862753165849934e-17,
+   "frontier_slope_nats_per_year": 2.604190651583658
+  },
+  {
+   "dataset": "NAS-Bench-201, ImageNet-16-120",
+   "metric": "Accuracy (Test)",
+   "task": "Neural Architecture Search",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.4588951517497595,
+   "se": 0.0442562007705687,
+   "p_value": 1.2349655700082742e-12,
+   "frontier_slope_nats_per_year": 0.6347896678772676
+  },
+  {
+   "dataset": "Atari 2600 Boxing",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.28799946887205347,
+   "se": 0.04584563425220079,
+   "p_value": 2.6093920856079965e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Centipede",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.24676212591949465,
+   "se": 0.053009188249234625,
+   "p_value": 5.7583669789209665e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Krull",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.24680083646260587,
+   "se": 0.03951606245384427,
+   "p_value": 2.3615780216360186e-07,
+   "frontier_slope_nats_per_year": 0.3337168319147615
+  },
+  {
+   "dataset": "Atari 2600 Demon Attack",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.25143927261067,
+   "se": 0.048726597592297506,
+   "p_value": 7.545356480315075e-06,
+   "frontier_slope_nats_per_year": 0.2496227029618452
+  },
+  {
+   "dataset": "Atari 2600 Assault",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.24288947053546056,
+   "se": 0.05113413774479849,
+   "p_value": 2.747001418390523e-05,
+   "frontier_slope_nats_per_year": 0.5151387138215381
+  },
+  {
+   "dataset": "Atari 2600 Chopper Command",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.2673552536455406,
+   "se": 0.0503632691997345,
+   "p_value": 4.711323176948648e-06,
+   "frontier_slope_nats_per_year": 0.1312995152311684
+  },
+  {
+   "dataset": "Atari 2600 Bank Heist",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.22986403951467405,
+   "se": 0.048977680988293595,
+   "p_value": 3.444628582346643e-05,
+   "frontier_slope_nats_per_year": 0.3388821437890797
+  },
+  {
+   "dataset": "Peptides-func",
+   "metric": "AP",
+   "task": "Graph Classification",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.8922364872022687,
+   "se": 0.09686624993489697,
+   "p_value": 2.4876301209378654e-11,
+   "frontier_slope_nats_per_year": 1.2232440144967867
+  },
+  {
+   "dataset": "YouTube-VIS validation",
+   "metric": "mask AP",
+   "task": "Video Instance Segmentation",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.600976638631891,
+   "se": 0.045372806034589507,
+   "p_value": 2.1081553229364832e-16,
+   "frontier_slope_nats_per_year": 0.5814330210113718
+  },
+  {
+   "dataset": "OVIS validation",
+   "metric": "mask AP",
+   "task": "Video Instance Segmentation",
+   "n_submissions": 44,
+   "slope_nats_per_year": 0.8882627450922899,
+   "se": 0.04879528733151845,
+   "p_value": 5.84139869067251e-21,
+   "frontier_slope_nats_per_year": 0.8877031790925574
+  },
+  {
+   "dataset": "SUN-RGBD",
+   "metric": "Mean IoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.33281023149118816,
+   "se": 0.026164440727726345,
+   "p_value": 2.8653897000190998e-15,
+   "frontier_slope_nats_per_year": 0.3933031527280669
+  },
+  {
+   "dataset": "Penn Treebank (Word Level)",
+   "metric": "Test perplexity",
+   "task": "Language Modelling",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.35651314354950875,
+   "se": 0.06229928138424387,
+   "p_value": 1.6321867973481577e-06,
+   "frontier_slope_nats_per_year": 0.5938610342865608
+  },
+  {
+   "dataset": "LaSOT",
+   "metric": "AUC",
+   "task": "Object Tracking",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.5061816006863245,
+   "se": 0.02377312212608035,
+   "p_value": 1.9661817689475942e-23,
+   "frontier_slope_nats_per_year": 0.493196553636718
+  },
+  {
+   "dataset": "CIRCO",
+   "metric": "mAP@10",
+   "task": "Image Retrieval",
+   "n_submissions": 43,
+   "slope_nats_per_year": 1.2455092463231057,
+   "se": 0.10556009274280924,
+   "p_value": 1.3295289273103511e-14,
+   "frontier_slope_nats_per_year": 1.480811993641178
+  },
+  {
+   "dataset": "Atari 2600 Tutankham",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.2295011245076413,
+   "se": 0.04585487221797815,
+   "p_value": 1.818019047760562e-05,
+   "frontier_slope_nats_per_year": 0.23169659586951705
+  },
+  {
+   "dataset": "Atari 2600 James Bond",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.27424054886169524,
+   "se": 0.037267614348797,
+   "p_value": 8.086697284829654e-09,
+   "frontier_slope_nats_per_year": 0.3482620521696193
+  },
+  {
+   "dataset": "Atari 2600 Time Pilot",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.2982005461356762,
+   "se": 0.04733901136116697,
+   "p_value": 1.9894353025547517e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Bowling",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.2716278383012047,
+   "se": 0.0454228046315571,
+   "p_value": 9.142898958745792e-07,
+   "frontier_slope_nats_per_year": 0.4717110015333419
+  },
+  {
+   "dataset": "Atari 2600 Fishing Derby",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.2869496228984063,
+   "se": 0.050208506093341196,
+   "p_value": 1.2878673360238405e-06,
+   "frontier_slope_nats_per_year": 0.32083121927934766
+  },
+  {
+   "dataset": "Atari 2600 HERO",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.1790169075500941,
+   "se": 0.04258767699729823,
+   "p_value": 0.00015948981788824106,
+   "frontier_slope_nats_per_year": 0.294707620965661
+  },
+  {
+   "dataset": "Atari 2600 Road Runner",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.21982252611793676,
+   "se": 0.053740348225156935,
+   "p_value": 0.0002087579698038441,
+   "frontier_slope_nats_per_year": 0.28712140766966987
+  },
+  {
+   "dataset": "Atari 2600 Up and Down",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 43,
+   "slope_nats_per_year": 0.24966391758239403,
+   "se": 0.04582403336799751,
+   "p_value": 3.2495999569360667e-06,
+   "frontier_slope_nats_per_year": 0.1755116564735675
+  },
+  {
+   "dataset": "MSMT17",
+   "metric": "mAP",
+   "task": "Person Re-Identification",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.3558108995745459,
+   "se": 0.04526633535666612,
+   "p_value": 1.7394947741929447e-09,
+   "frontier_slope_nats_per_year": 0.530668105998903
+  },
+  {
+   "dataset": "NT-VOT211",
+   "metric": "AUC",
+   "task": "Video",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.2948623214369315,
+   "se": 0.024959809665435907,
+   "p_value": 4.049123834260671e-14,
+   "frontier_slope_nats_per_year": 0.28885293355682135
+  },
+  {
+   "dataset": "GOT-10k",
+   "metric": "Average Overlap",
+   "task": "Object Tracking",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.4739501618563513,
+   "se": 0.02741547896088173,
+   "p_value": 1.3429544857708263e-19,
+   "frontier_slope_nats_per_year": 0.5354620401360705
+  },
+  {
+   "dataset": "Atari 2600 Double Dunk",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.2370006193817394,
+   "se": 0.038508105231609746,
+   "p_value": 3.878787289387788e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Gopher",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.26755533457007025,
+   "se": 0.04974357111371366,
+   "p_value": 4.3566249261184075e-06,
+   "frontier_slope_nats_per_year": 0.23624197226199473
+  },
+  {
+   "dataset": "Atari 2600 Tennis",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.23396582483896938,
+   "se": 0.04888649351486442,
+   "p_value": 3.249334878620146e-05,
+   "frontier_slope_nats_per_year": 0.36547701653351977
+  },
+  {
+   "dataset": "Atari 2600 Asteroids",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.28566166646828534,
+   "se": 0.04257855894004126,
+   "p_value": 6.942369059486417e-08,
+   "frontier_slope_nats_per_year": 0.11474683967666613
+  },
+  {
+   "dataset": "Atari 2600 Kung-Fu Master",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.268309202505354,
+   "se": 0.043275467303487476,
+   "p_value": 3.3668135094960964e-07,
+   "frontier_slope_nats_per_year": 0.10110716251220242
+  },
+  {
+   "dataset": "Atari 2600 Name This Game",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.2960233769997097,
+   "se": 0.04747652925400542,
+   "p_value": 3.0182002218827553e-07,
+   "frontier_slope_nats_per_year": 0.22597735750912396
+  },
+  {
+   "dataset": "Atari 2600 Star Gunner",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.2325926305163598,
+   "se": 0.038068119992417014,
+   "p_value": 4.4576590192630534e-07,
+   "frontier_slope_nats_per_year": 0.4133612767983877
+  },
+  {
+   "dataset": "Atari 2600 Ice Hockey",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.3230870346000332,
+   "se": 0.05020756626807748,
+   "p_value": 1.443473823184635e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "COCO-O",
+   "metric": "Average mAP",
+   "task": "Object Detection",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.5087837685380016,
+   "se": 0.025700441395455968,
+   "p_value": 1.2881687149420993e-21,
+   "frontier_slope_nats_per_year": 0.4871566706967873
+  },
+  {
+   "dataset": "mini WebVision 1.0",
+   "metric": "Top-1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 42,
+   "slope_nats_per_year": 0.4645389779464524,
+   "se": 0.04411504238101815,
+   "p_value": 5.806531776583381e-13,
+   "frontier_slope_nats_per_year": 0.6580840958243586
+  },
+  {
+   "dataset": "Set5 - 2x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.2603252629513681,
+   "se": 0.03734252913315482,
+   "p_value": 3.5803691773066316e-08,
+   "frontier_slope_nats_per_year": 0.2899460662344316
+  },
+  {
+   "dataset": "SemanticKITTI",
+   "metric": "test mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.38607275557481174,
+   "se": 0.025041261531741178,
+   "p_value": 6.128006880488765e-18,
+   "frontier_slope_nats_per_year": 0.3977759601057126
+  },
+  {
+   "dataset": "ImageNet-C",
+   "metric": "mean Corruption Error (mCE)",
+   "task": "Domain Adaptation",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.6000295027991015,
+   "se": 0.08516918251856212,
+   "p_value": 2.468255654962747e-08,
+   "frontier_slope_nats_per_year": 0.8390393293847124
+  },
+  {
+   "dataset": "CoLA",
+   "metric": "Accuracy",
+   "task": "Linguistic Acceptability",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.50647393000382,
+   "se": 0.06039718851354408,
+   "p_value": 8.62707488464212e-10,
+   "frontier_slope_nats_per_year": 0.7219518233224812
+  },
+  {
+   "dataset": "ICDAR 2015",
+   "metric": "F-Measure",
+   "task": "Scene Text Detection",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.30243331360167625,
+   "se": 0.06737210718516855,
+   "p_value": 6.752924717530066e-05,
+   "frontier_slope_nats_per_year": 0.755265134664547
+  },
+  {
+   "dataset": "Kinetics-Skeleton dataset",
+   "metric": "Accuracy",
+   "task": "Video",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.23356425832479832,
+   "se": 0.1396454666093092,
+   "p_value": 0.10517192391402075,
+   "frontier_slope_nats_per_year": 0.5492682888505618
+  },
+  {
+   "dataset": "VisA",
+   "metric": "Detection AUROC",
+   "task": "Anomaly Detection",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.6673744888682597,
+   "se": 0.07452534158277002,
+   "p_value": 1.8201703619244618e-10,
+   "frontier_slope_nats_per_year": 0.6189670963172844
+  },
+  {
+   "dataset": "enwik8",
+   "metric": "Bit per Character (BPC)",
+   "task": "Language Modelling",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.3473860357267801,
+   "se": 0.0424104135828327,
+   "p_value": 6.406774290642622e-10,
+   "frontier_slope_nats_per_year": 0.6018336026748206
+  },
+  {
+   "dataset": "PASCAL VOC 2007",
+   "metric": "MAP",
+   "task": "Object Detection",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.30172514582642457,
+   "se": 0.0364808382307393,
+   "p_value": 5.044571149751637e-10,
+   "frontier_slope_nats_per_year": 0.24819488605769766
+  },
+  {
+   "dataset": "Atari 2600 Video Pinball",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.22762838346045122,
+   "se": 0.04998267262495756,
+   "p_value": 5.540462843991712e-05,
+   "frontier_slope_nats_per_year": 0.4140817184445161
+  },
+  {
+   "dataset": "Atari 2600 Robotank",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.2733055950750101,
+   "se": 0.04781020925203599,
+   "p_value": 2.0114651024462762e-06,
+   "frontier_slope_nats_per_year": 0.4364688482018891
+  },
+  {
+   "dataset": "Atari 2600 Atlantis",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.2497442530969652,
+   "se": 0.04304516690637077,
+   "p_value": 1.1646213809045358e-06,
+   "frontier_slope_nats_per_year": 0.2358600440276462
+  },
+  {
+   "dataset": "ImageNet-1K (with DeiT-S)",
+   "metric": "Top 1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 41,
+   "slope_nats_per_year": 0.9042287633709942,
+   "se": 0.1008124337110354,
+   "p_value": 1.750780843132725e-10,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "WIDER Face (Hard)",
+   "metric": "AP",
+   "task": "Facial Recognition and Modelling",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.2784288981446132,
+   "se": 0.03610447540227391,
+   "p_value": 3.2631915238092696e-09,
+   "frontier_slope_nats_per_year": 0.5170352970297664
+  },
+  {
+   "dataset": "Office-31",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.4389948141702368,
+   "se": 0.048620045269144006,
+   "p_value": 8.839189591652619e-11,
+   "frontier_slope_nats_per_year": 0.44280982574939143
+  },
+  {
+   "dataset": "MML",
+   "metric": "Average (%)",
+   "task": "Transfer Learning",
+   "n_submissions": 40,
+   "slope_nats_per_year": 1.1622502537833068,
+   "se": 0.13929008588276565,
+   "p_value": 9.681901463654823e-10,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "OpenBookQA",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.12022337600820868,
+   "se": 0.12652921142465096,
+   "p_value": 0.34873509988210183,
+   "frontier_slope_nats_per_year": 0.35141817194371844
+  },
+  {
+   "dataset": "WSJ0-2mix",
+   "metric": "SI-SDRi",
+   "task": "Speech Separation",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.2680741103890184,
+   "se": 0.025481802893336975,
+   "p_value": 1.57513430920298e-12,
+   "frontier_slope_nats_per_year": 0.35801969528642685
+  },
+  {
+   "dataset": "QNLI",
+   "metric": "Accuracy",
+   "task": "Natural Language Inference",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.37379337078034286,
+   "se": 0.1258839054339243,
+   "p_value": 0.005715068073292968,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "STS Benchmark",
+   "metric": "Spearman Correlation",
+   "task": "Semantic Textual Similarity",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.28354588719868296,
+   "se": 0.09977232830335496,
+   "p_value": 0.008124926447453282,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "RGBT234",
+   "metric": "Precision",
+   "task": "Visual Tracking",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.703916470252411,
+   "se": 0.045904095879287184,
+   "p_value": 4.201389984345502e-17,
+   "frontier_slope_nats_per_year": 0.6158801921272602
+  },
+  {
+   "dataset": "Fashion IQ",
+   "metric": "(Recall@10+Recall@50)/2",
+   "task": "Image Retrieval",
+   "n_submissions": 40,
+   "slope_nats_per_year": 1.1416037524421343,
+   "se": 0.10366127313854033,
+   "p_value": 3.101810887001186e-13,
+   "frontier_slope_nats_per_year": 1.9488502258847746
+  },
+  {
+   "dataset": "Atari 2600 Wizard of Wor",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.28342450360413696,
+   "se": 0.03797930733951917,
+   "p_value": 1.1691074285414841e-08,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Atari 2600 Zaxxon",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.26736360031715334,
+   "se": 0.0448134200343381,
+   "p_value": 8.555679793480884e-07,
+   "frontier_slope_nats_per_year": 0.19814634851944868
+  },
+  {
+   "dataset": "Atari 2600 River Raid",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 40,
+   "slope_nats_per_year": 0.22934793190454916,
+   "se": 0.04518303843917791,
+   "p_value": 1.1908855162176676e-05,
+   "frontier_slope_nats_per_year": 0.45048053970022234
+  },
+  {
+   "dataset": "Web-Bench",
+   "metric": "Pass@1",
+   "task": "",
+   "n_submissions": 40,
+   "slope_nats_per_year": null,
+   "se": null,
+   "p_value": null,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "COLLAB",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.0639854905841397,
+   "se": 0.05678770154737862,
+   "p_value": 0.2684952854818513,
+   "frontier_slope_nats_per_year": 0.9955657895309374
+  },
+  {
+   "dataset": "ImageNet-A",
+   "metric": "Top-1 accuracy %",
+   "task": "Domain Adaptation",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.3088661124098929,
+   "se": 0.031837442167475416,
+   "p_value": 2.5211163998593938e-11,
+   "frontier_slope_nats_per_year": 0.38637155109918914
+  },
+  {
+   "dataset": "ImageNet-R",
+   "metric": "Top-1 Error Rate",
+   "task": "Domain Adaptation",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.6452025064420988,
+   "se": 0.05135246188721129,
+   "p_value": 3.997376371511331e-14,
+   "frontier_slope_nats_per_year": 0.7260902721248244
+  },
+  {
+   "dataset": "TACRED",
+   "metric": "F1",
+   "task": "Relation Extraction",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.5122344338465135,
+   "se": 0.061633215180287686,
+   "p_value": 1.0613299142576931e-09,
+   "frontier_slope_nats_per_year": 0.5449697587503758
+  },
+  {
+   "dataset": "LOL",
+   "metric": "Average PSNR",
+   "task": "Image Enhancement",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.6741025414700741,
+   "se": 0.08874751253727634,
+   "p_value": 7.980084438207876e-09,
+   "frontier_slope_nats_per_year": 1.1086482621184026
+  },
+  {
+   "dataset": "FFHQ 256 x 256",
+   "metric": "FID",
+   "task": "Image Generation",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.4340074176670655,
+   "se": 0.0821620394851033,
+   "p_value": 9.557719023197217e-06,
+   "frontier_slope_nats_per_year": 0.6790626566826019
+  },
+  {
+   "dataset": "MSR-VTT",
+   "metric": "text-to-video R@1",
+   "task": "Video",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.4140482596079067,
+   "se": 0.023977768093873485,
+   "p_value": 5.319321640214813e-19,
+   "frontier_slope_nats_per_year": 0.42290731415092975
+  },
+  {
+   "dataset": "THUMOS\u201914",
+   "metric": "mAP IOU@0.5",
+   "task": "Video",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.3234917593676752,
+   "se": 0.012680632689949388,
+   "p_value": 1.2088843733808045e-24,
+   "frontier_slope_nats_per_year": 0.339750885709351
+  },
+  {
+   "dataset": "DiDeMo",
+   "metric": "text-to-video R@1",
+   "task": "Video",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.7823186719445842,
+   "se": 0.06765244716296573,
+   "p_value": 1.1161122372248933e-13,
+   "frontier_slope_nats_per_year": 0.9166023688785764
+  },
+  {
+   "dataset": "MVTec LOCO AD",
+   "metric": "Avg. Detection AUROC",
+   "task": "Anomaly Detection",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.5488406819281858,
+   "se": 0.054678261823608895,
+   "p_value": 5.618593587937055e-12,
+   "frontier_slope_nats_per_year": 0.5515994342039754
+  },
+  {
+   "dataset": "COCO 2014 val",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.6847627457303143,
+   "se": 0.0560803489359803,
+   "p_value": 2.3196484382818786e-14,
+   "frontier_slope_nats_per_year": 0.6877033622373093
+  },
+  {
+   "dataset": "Atari 2600 Berzerk",
+   "metric": "Score",
+   "task": "Atari Games",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.25619750454109547,
+   "se": 0.036144441336680176,
+   "p_value": 3.455917777147462e-08,
+   "frontier_slope_nats_per_year": 0.47478876193873626
+  },
+  {
+   "dataset": "CIFAR-FS 5-way (5-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.5354693094556262,
+   "se": 0.09242930748137579,
+   "p_value": 1.3129052328435502e-06,
+   "frontier_slope_nats_per_year": 0.6942338501786753
+  },
+  {
+   "dataset": "Peptides-struct",
+   "metric": "MAE",
+   "task": "Graph Regression",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.8708221027753904,
+   "se": 0.10995310316699976,
+   "p_value": 3.1745420529873197e-09,
+   "frontier_slope_nats_per_year": 1.1583778847403956
+  },
+  {
+   "dataset": "VoiceBank + DEMAND",
+   "metric": "PESQ (wb)",
+   "task": "Speech Enhancement",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.3870245806254992,
+   "se": 0.04370131551318219,
+   "p_value": 1.8416634297990642e-10,
+   "frontier_slope_nats_per_year": 0.456241757904585
+  },
+  {
+   "dataset": "CiteSeer with Public Split: fixed 20 nodes per class",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.2885890741178393,
+   "se": 0.030697207026596365,
+   "p_value": 3.149628685979159e-11,
+   "frontier_slope_nats_per_year": 0.3581234082279248
+  },
+  {
+   "dataset": "Criteo",
+   "metric": "AUC",
+   "task": "Click-Through Rate Prediction",
+   "n_submissions": 39,
+   "slope_nats_per_year": 0.30326629308366904,
+   "se": 0.02181251469324954,
+   "p_value": 4.806747496468597e-16,
+   "frontier_slope_nats_per_year": 0.3149921311743746
+  },
+  {
+   "dataset": "DomainNet",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.5780897476659475,
+   "se": 0.07226396831468271,
+   "p_value": 3.144922606916261e-09,
+   "frontier_slope_nats_per_year": 0.6892450363334867
+  },
+  {
+   "dataset": "DBP15k zh-en",
+   "metric": "Hits@1",
+   "task": "Data Integration",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.5513179243917016,
+   "se": 0.07773162977083316,
+   "p_value": 2.9027937800585638e-08,
+   "frontier_slope_nats_per_year": 0.5131043970502822
+  },
+  {
+   "dataset": "ICDAR2013",
+   "metric": "Accuracy",
+   "task": "Scene Parsing",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.3366883030912251,
+   "se": 0.015489729693910322,
+   "p_value": 6.577514964495244e-22,
+   "frontier_slope_nats_per_year": 0.3463015505568543
+  },
+  {
+   "dataset": "AVA v2.2",
+   "metric": "mAP",
+   "task": "Activity Recognition",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.8309163165627775,
+   "se": 0.0875761999646848,
+   "p_value": 8.073227550357137e-11,
+   "frontier_slope_nats_per_year": 0.6779031696363419
+  },
+  {
+   "dataset": "CommonsenseQA",
+   "metric": "Accuracy",
+   "task": "Common Sense Reasoning",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.3400175375667853,
+   "se": 0.08746149842831218,
+   "p_value": 0.000462339314943017,
+   "frontier_slope_nats_per_year": 0.49760375381863664
+  },
+  {
+   "dataset": "WikiText-2",
+   "metric": "Test perplexity",
+   "task": "Language Modelling",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.21262403557888665,
+   "se": 0.044718496764681696,
+   "p_value": 4.0482718264648235e-05,
+   "frontier_slope_nats_per_year": 0.30834769485433594
+  },
+  {
+   "dataset": "Pascal VOC 2012 12.5% labeled",
+   "metric": "Validation mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.4368075524769087,
+   "se": 0.050090893022640116,
+   "p_value": 3.4399595027568896e-10,
+   "frontier_slope_nats_per_year": 0.44758897980199397
+  },
+  {
+   "dataset": "GigaWord",
+   "metric": "ROUGE-1",
+   "task": "Text Summarization",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.506336766642826,
+   "se": 0.03944423657731565,
+   "p_value": 2.212837548865403e-14,
+   "frontier_slope_nats_per_year": 0.5304979671895016
+  },
+  {
+   "dataset": "CIFAR-FS 5-way (1-shot)",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.4580799288840644,
+   "se": 0.09990270915186135,
+   "p_value": 6.227164722022445e-05,
+   "frontier_slope_nats_per_year": 1.064190607575744
+  },
+  {
+   "dataset": "NCI109",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 38,
+   "slope_nats_per_year": 0.27603746024090914,
+   "se": 0.05573950437175265,
+   "p_value": 2.4624710710693673e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "AffectNet",
+   "metric": "Accuracy (8 emotion)",
+   "task": "Facial Recognition and Modelling",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.45798813130128446,
+   "se": 0.04670470724835061,
+   "p_value": 3.6529398815324203e-11,
+   "frontier_slope_nats_per_year": 0.4649825249421198
+  },
+  {
+   "dataset": "WIDER Face (Medium)",
+   "metric": "AP",
+   "task": "Facial Recognition and Modelling",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.3198140651747456,
+   "se": 0.03463251431505298,
+   "p_value": 8.608280054110348e-11,
+   "frontier_slope_nats_per_year": 0.48196195571744027
+  },
+  {
+   "dataset": "VLCS",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.5807779268896249,
+   "se": 0.06389673202526863,
+   "p_value": 1.6720104114130528e-10,
+   "frontier_slope_nats_per_year": 1.0612558885968773
+  },
+  {
+   "dataset": "LSMDC",
+   "metric": "text-to-video R@1",
+   "task": "Video",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.4757868835668256,
+   "se": 0.022291153306362683,
+   "p_value": 2.8573044784397314e-21,
+   "frontier_slope_nats_per_year": 0.44564040304552616
+  },
+  {
+   "dataset": "OK-VQA",
+   "metric": "Accuracy",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 37,
+   "slope_nats_per_year": 1.0974851851123826,
+   "se": 0.1344879891955055,
+   "p_value": 1.614657893074836e-09,
+   "frontier_slope_nats_per_year": 1.2729265553939821
+  },
+  {
+   "dataset": "VQA v2 test-std",
+   "metric": "overall",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.34820797964302935,
+   "se": 0.03512610421285223,
+   "p_value": 2.8057295947627813e-11,
+   "frontier_slope_nats_per_year": 0.3943993738678641
+  },
+  {
+   "dataset": "DanceTrack",
+   "metric": "HOTA",
+   "task": "Multi-Object Tracking",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.4612571516045628,
+   "se": 0.03392958992921964,
+   "p_value": 4.467104763218532e-15,
+   "frontier_slope_nats_per_year": 0.5050437440579533
+  },
+  {
+   "dataset": "SVT",
+   "metric": "Accuracy",
+   "task": "Scene Parsing",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.3244205971138148,
+   "se": 0.016315666259791917,
+   "p_value": 2.672008643023958e-20,
+   "frontier_slope_nats_per_year": 0.3370183766505601
+  },
+  {
+   "dataset": "Words in Context",
+   "metric": "Accuracy",
+   "task": "Word Sense Disambiguation",
+   "n_submissions": 37,
+   "slope_nats_per_year": -0.021508144631432788,
+   "se": 0.10116962191404914,
+   "p_value": 0.8332398699247591,
+   "frontier_slope_nats_per_year": 0.5045875914707745
+  },
+  {
+   "dataset": "LEVIR-CD",
+   "metric": "F1",
+   "task": "Remote Sensing",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.8359795946204401,
+   "se": 0.06989875922590293,
+   "p_value": 9.873890273014556e-14,
+   "frontier_slope_nats_per_year": 0.7556251454006815
+  },
+  {
+   "dataset": "HumanML3D",
+   "metric": "FID",
+   "task": "Pose Tracking",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.8073220318943738,
+   "se": 0.07778561900564462,
+   "p_value": 1.3089788183581651e-11,
+   "frontier_slope_nats_per_year": 0.7503051956194681
+  },
+  {
+   "dataset": "PTC",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.3427701330388166,
+   "se": 0.07967411074732138,
+   "p_value": 0.00014163814753579172,
+   "frontier_slope_nats_per_year": 1.180009742333077
+  },
+  {
+   "dataset": "Squirrel (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.35656773066901676,
+   "se": 0.05880299116166585,
+   "p_value": 1.023594351316728e-06,
+   "frontier_slope_nats_per_year": 0.2777833746234758
+  },
+  {
+   "dataset": "Chameleon (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.3034481771534385,
+   "se": 0.06867869821106569,
+   "p_value": 0.00011283626205254996,
+   "frontier_slope_nats_per_year": 0.285242297979895
+  },
+  {
+   "dataset": "PubMed (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.36377939050700336,
+   "se": 0.04410814551234272,
+   "p_value": 2.0177169373876147e-09,
+   "frontier_slope_nats_per_year": 0.28390013011856996
+  },
+  {
+   "dataset": "Film (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 37,
+   "slope_nats_per_year": 0.369387802071183,
+   "se": 0.04509882459746372,
+   "p_value": 2.34925863242785e-09,
+   "frontier_slope_nats_per_year": 0.415025389782005
+  },
+  {
+   "dataset": "ScanNet",
+   "metric": "test mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.29959576398364457,
+   "se": 0.021996421456054748,
+   "p_value": 4.236116113901384e-15,
+   "frontier_slope_nats_per_year": 0.3795839257683904
+  },
+  {
+   "dataset": "WFLW",
+   "metric": "NME (inter-ocular)",
+   "task": "Facial Recognition and Modelling",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.3205476969383803,
+   "se": 0.048767409337005026,
+   "p_value": 2.088510162345363e-07,
+   "frontier_slope_nats_per_year": 0.35949000411706633
+  },
+  {
+   "dataset": "Breakfast",
+   "metric": "Acc",
+   "task": "Action Localization",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.38491346954545547,
+   "se": 0.08201475716528585,
+   "p_value": 5.9467498237216816e-05,
+   "frontier_slope_nats_per_year": 0.47028727738818854
+  },
+  {
+   "dataset": "Kinetics-700",
+   "metric": "Top-1 Accuracy",
+   "task": "Video",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.6053415856371002,
+   "se": 0.08567150420239582,
+   "p_value": 8.988778061368143e-08,
+   "frontier_slope_nats_per_year": 0.6305921290718897
+  },
+  {
+   "dataset": "One-class CIFAR-10",
+   "metric": "AUROC",
+   "task": "Anomaly Detection",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.5231594467946563,
+   "se": 0.0772624780948216,
+   "p_value": 1.6524976438775465e-07,
+   "frontier_slope_nats_per_year": 0.7144046401250732
+  },
+  {
+   "dataset": "MRPC",
+   "metric": "Accuracy",
+   "task": "Semantic Textual Similarity",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.25383233265681954,
+   "se": 0.08493241302935987,
+   "p_value": 0.005347449283620528,
+   "frontier_slope_nats_per_year": 3.6829148628452284
+  },
+  {
+   "dataset": "MSVD-QA",
+   "metric": "Accuracy",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.3920892978931488,
+   "se": 0.045248588029744165,
+   "p_value": 5.146007243917798e-10,
+   "frontier_slope_nats_per_year": 0.41517368374330527
+  },
+  {
+   "dataset": "ActivityNet-QA",
+   "metric": "Accuracy",
+   "task": "Video Question Answering",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.5463597514040154,
+   "se": 0.10705072401094272,
+   "p_value": 1.7380049923057865e-05,
+   "frontier_slope_nats_per_year": 0.48982869388499356
+  },
+  {
+   "dataset": "DensePASS",
+   "metric": "mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.6783757893584205,
+   "se": 0.052205675606088436,
+   "p_value": 2.616145390382423e-14,
+   "frontier_slope_nats_per_year": 0.5012279703958686
+  },
+  {
+   "dataset": "TrackingNet",
+   "metric": "Normalized Precision",
+   "task": "Object Tracking",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.350886460483264,
+   "se": 0.015268138973776768,
+   "p_value": 7.037222396064578e-22,
+   "frontier_slope_nats_per_year": 0.36234006863281
+  },
+  {
+   "dataset": "LasHeR",
+   "metric": "Precision",
+   "task": "Visual Tracking",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.5758303368198038,
+   "se": 0.037434839684963694,
+   "p_value": 1.3010908815263128e-16,
+   "frontier_slope_nats_per_year": 0.5659930025448662
+  },
+  {
+   "dataset": "CARS196",
+   "metric": "R@1",
+   "task": "Metric Learning",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.4512964078898982,
+   "se": 0.0447834100882404,
+   "p_value": 3.822828341900353e-11,
+   "frontier_slope_nats_per_year": 0.5513597739885412
+  },
+  {
+   "dataset": "CUB 200 5-way 1-shot",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.42476304699583695,
+   "se": 0.059034800446457925,
+   "p_value": 3.008650842228248e-08,
+   "frontier_slope_nats_per_year": 0.6700403017717739
+  },
+  {
+   "dataset": "ZINC-500k",
+   "metric": "MAE",
+   "task": "Graph Regression",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.36899791764838974,
+   "se": 0.022462056470553098,
+   "p_value": 1.5277619598054462e-16,
+   "frontier_slope_nats_per_year": 0.4189703715351696
+  },
+  {
+   "dataset": "RefCoCo val",
+   "metric": "Overall IoU",
+   "task": "Instance Segmentation",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.3996613246945679,
+   "se": 0.020596928929413352,
+   "p_value": 1.2871505510200217e-19,
+   "frontier_slope_nats_per_year": 0.4237387038429285
+  },
+  {
+   "dataset": "Texas (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.20786129412704496,
+   "se": 0.0782075286129752,
+   "p_value": 0.012660754640687534,
+   "frontier_slope_nats_per_year": 0.3057775393310927
+  },
+  {
+   "dataset": "Cornell (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.25006520313593855,
+   "se": 0.06890568679333252,
+   "p_value": 0.001046322927609563,
+   "frontier_slope_nats_per_year": 0.33621308464214944
+  },
+  {
+   "dataset": "Cora with Public Split: fixed 20 nodes per class",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.2711790934005523,
+   "se": 0.03404401143717017,
+   "p_value": 4.309277915092594e-09,
+   "frontier_slope_nats_per_year": 0.3450506969551762
+  },
+  {
+   "dataset": "PubMed with Public Split: fixed 20 nodes per class",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.21106573266565934,
+   "se": 0.06968906562144885,
+   "p_value": 0.0049172736295207235,
+   "frontier_slope_nats_per_year": 0.3739369825280045
+  },
+  {
+   "dataset": "ogbg-molhiv",
+   "metric": "Test ROC-AUC",
+   "task": "Graph Property Prediction",
+   "n_submissions": 36,
+   "slope_nats_per_year": 0.4232547425312313,
+   "se": 0.06441375162263784,
+   "p_value": 2.4447998990326396e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Set14 - 2x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.20123947545656917,
+   "se": 0.02802680440839307,
+   "p_value": 6.647934498191839e-08,
+   "frontier_slope_nats_per_year": 0.211370303611831
+  },
+  {
+   "dataset": "TuSimple",
+   "metric": "Accuracy",
+   "task": "Autonomous Vehicles",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.43981570682610427,
+   "se": 0.07773887396599369,
+   "p_value": 5.239065173791058e-06,
+   "frontier_slope_nats_per_year": 0.4770633052911886
+  },
+  {
+   "dataset": "SYNTHIA-to-Cityscapes",
+   "metric": "MIoU (13 classes)",
+   "task": "Image-to-Image Translation",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.6585535181920452,
+   "se": 0.058644882976417415,
+   "p_value": 1.2339468765616984e-12,
+   "frontier_slope_nats_per_year": 0.6503108181224613
+  },
+  {
+   "dataset": "COCO Captions",
+   "metric": "BLEU-4",
+   "task": "Image Captioning",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.5273756069824995,
+   "se": 0.10725696663771653,
+   "p_value": 2.945254383236754e-05,
+   "frontier_slope_nats_per_year": 0.7683139783719717
+  },
+  {
+   "dataset": "ShanghaiTech A",
+   "metric": "MAE",
+   "task": "Crowds",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.23146553810305281,
+   "se": 0.02680252968735161,
+   "p_value": 7.207330285036942e-10,
+   "frontier_slope_nats_per_year": 0.2806903803998981
+  },
+  {
+   "dataset": "NAS-Bench-201, CIFAR-100",
+   "metric": "Accuracy (Test)",
+   "task": "Neural Architecture Search",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.5575331302979124,
+   "se": 0.05419050496411985,
+   "p_value": 1.1256068947824086e-11,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "IMDb-M",
+   "metric": "Accuracy",
+   "task": "Graph Classification",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.3579879296679408,
+   "se": 0.06934642274176823,
+   "p_value": 1.348580454961095e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Wisconsin (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.33445979044486707,
+   "se": 0.04731800851893928,
+   "p_value": 8.92968971505141e-08,
+   "frontier_slope_nats_per_year": 0.3022059279321409
+  },
+  {
+   "dataset": "USPTO-50k",
+   "metric": "Top-1 accuracy",
+   "task": "Single-step retrosynthesis",
+   "n_submissions": 35,
+   "slope_nats_per_year": 0.43318327142436325,
+   "se": 0.04281498428858826,
+   "p_value": 1.7019509640890482e-11,
+   "frontier_slope_nats_per_year": 0.523325081527405
+  },
+  {
+   "dataset": "IWSLT2014 German-English",
+   "metric": "BLEU score",
+   "task": "Machine Translation",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.4261824747945569,
+   "se": 0.05066391349192036,
+   "p_value": 1.6774600643090456e-09,
+   "frontier_slope_nats_per_year": 0.45717211480165887
+  },
+  {
+   "dataset": "ImageNet 64x64",
+   "metric": "FID",
+   "task": "Image Generation",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.577120078316071,
+   "se": 0.07026176943655489,
+   "p_value": 1.0748119441459986e-08,
+   "frontier_slope_nats_per_year": 0.5956553488651254
+  },
+  {
+   "dataset": "MS-COCO",
+   "metric": "mAP",
+   "task": "Multi-Label Classification",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.42774462449845546,
+   "se": 0.10872970062919995,
+   "p_value": 0.0004386914312864118,
+   "frontier_slope_nats_per_year": 0.8646349800402727
+  },
+  {
+   "dataset": "MSRVTT-QA",
+   "metric": "Accuracy",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.41748911985932313,
+   "se": 0.05978371720965799,
+   "p_value": 9.279724876196037e-08,
+   "frontier_slope_nats_per_year": 0.3781039043601284
+  },
+  {
+   "dataset": "WebQuestions",
+   "metric": "EM",
+   "task": "Question Answering",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.4061639423399484,
+   "se": 0.07315197873465634,
+   "p_value": 6.9348632847111524e-06,
+   "frontier_slope_nats_per_year": 0.3857392273129615
+  },
+  {
+   "dataset": "COCO 2014",
+   "metric": "Text-to-image R@1",
+   "task": "Image Retrieval with Multi-Modal Query",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.3971985165312476,
+   "se": 0.03832151650232648,
+   "p_value": 1.3522985721199815e-11,
+   "frontier_slope_nats_per_year": 0.4720938884059652
+  },
+  {
+   "dataset": "VTAB-1k",
+   "metric": "Top-1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 34,
+   "slope_nats_per_year": -0.07357953875623484,
+   "se": 0.09699813058484169,
+   "p_value": 0.4656146209301759,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ogbn-mag",
+   "metric": "Test Accuracy",
+   "task": "Node Property Prediction",
+   "n_submissions": 34,
+   "slope_nats_per_year": 0.4862779479666474,
+   "se": 0.049919764107499646,
+   "p_value": 1.711570511693156e-10,
+   "frontier_slope_nats_per_year": 0.2888956240751742
+  },
+  {
+   "dataset": "WN18",
+   "metric": "Hits@10",
+   "task": "Link Prediction",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.4317667400303075,
+   "se": 0.03982680135338731,
+   "p_value": 1.0240992221497273e-11,
+   "frontier_slope_nats_per_year": 0.5245335757002665
+  },
+  {
+   "dataset": "CUHK Avenue",
+   "metric": "AUC",
+   "task": "Anomaly Detection",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.28515315539749353,
+   "se": 0.04451697617445359,
+   "p_value": 4.514909229869023e-07,
+   "frontier_slope_nats_per_year": 0.3842903469114292
+  },
+  {
+   "dataset": "DocVQA test",
+   "metric": "ANLS",
+   "task": "Visual Question Answering (VQA)",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.7615524196762726,
+   "se": 0.10978936799271322,
+   "p_value": 1.8707595421588323e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "LAMBADA",
+   "metric": "Accuracy",
+   "task": "Language Modelling",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.373800539031558,
+   "se": 0.06078425063315686,
+   "p_value": 1.0573863049012353e-06,
+   "frontier_slope_nats_per_year": 0.5447482167216688
+  },
+  {
+   "dataset": "Cityscapes 12.5% labeled",
+   "metric": "Validation mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.44311261178599104,
+   "se": 0.034280765662949,
+   "p_value": 8.518434936003694e-14,
+   "frontier_slope_nats_per_year": 0.5101638191184501
+  },
+  {
+   "dataset": "NAS-Bench-201, CIFAR-10",
+   "metric": "Accuracy (Test)",
+   "task": "Neural Architecture Search",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.5423599125686349,
+   "se": 0.06360733160456968,
+   "p_value": 1.630481892216183e-09,
+   "frontier_slope_nats_per_year": 0.7006115087202357
+  },
+  {
+   "dataset": "MS-COCO (10-shot)",
+   "metric": "AP",
+   "task": "Object Detection",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.4144570428514226,
+   "se": 0.03701207346083493,
+   "p_value": 3.079696299764201e-12,
+   "frontier_slope_nats_per_year": 0.4227659428909882
+  },
+  {
+   "dataset": "ImageNet V2",
+   "metric": "Top 1 Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.7484888823755053,
+   "se": 0.1668943967019378,
+   "p_value": 0.00014166053557561852,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Stanford Online Products",
+   "metric": "R@1",
+   "task": "Metric Learning",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.4943945117711874,
+   "se": 0.07911707450802195,
+   "p_value": 9.392103832030232e-07,
+   "frontier_slope_nats_per_year": 0.4749536279560183
+  },
+  {
+   "dataset": "CiteSeer (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.2908416468221177,
+   "se": 0.05859243536767259,
+   "p_value": 3.356662948832506e-05,
+   "frontier_slope_nats_per_year": 0.29119712429521194
+  },
+  {
+   "dataset": "Cora (60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 33,
+   "slope_nats_per_year": 0.3283459085111446,
+   "se": 0.06135445788061455,
+   "p_value": 1.185660656388065e-05,
+   "frontier_slope_nats_per_year": 0.23794146691771106
+  },
+  {
+   "dataset": "ScanNetV2",
+   "metric": "mAP@0.25",
+   "task": "Object Detection",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.38044425905754753,
+   "se": 0.03923088761050268,
+   "p_value": 1.3185356439500904e-10,
+   "frontier_slope_nats_per_year": 0.4244870358833553
+  },
+  {
+   "dataset": "Set5 - 3x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.2533528691164811,
+   "se": 0.03442007715552888,
+   "p_value": 8.130477540854884e-08,
+   "frontier_slope_nats_per_year": 0.28673440900100655
+  },
+  {
+   "dataset": "Caltech",
+   "metric": "Reasonable Miss Rate",
+   "task": "Autonomous Vehicles",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.2523229257787039,
+   "se": 0.03048089525934386,
+   "p_value": 5.22763958498078e-09,
+   "frontier_slope_nats_per_year": 0.25751731817140716
+  },
+  {
+   "dataset": "EPIC-KITCHENS-100",
+   "metric": "Action@1",
+   "task": "Activity Recognition",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.42833452003118294,
+   "se": 0.04950046751210783,
+   "p_value": 5.456335396066719e-09,
+   "frontier_slope_nats_per_year": 0.4593807461666871
+  },
+  {
+   "dataset": "SOTS Indoor",
+   "metric": "PSNR",
+   "task": "Dehazing",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.32818389532541686,
+   "se": 0.029494683134902916,
+   "p_value": 8.662529505552421e-12,
+   "frontier_slope_nats_per_year": 0.38200467021263973
+  },
+  {
+   "dataset": "CelebA 64x64",
+   "metric": "FID",
+   "task": "Image Generation",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.3699775019638422,
+   "se": 0.07613470621238225,
+   "p_value": 4.8690967117592075e-05,
+   "frontier_slope_nats_per_year": 0.5652494738962865
+  },
+  {
+   "dataset": "COCO 2017 val",
+   "metric": "AP",
+   "task": "Object Detection",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.8991957134718795,
+   "se": 0.11954378740705617,
+   "p_value": 7.091858498480732e-08,
+   "frontier_slope_nats_per_year": 0.7270387606528527
+  },
+  {
+   "dataset": "ActivityNet-1.3",
+   "metric": "mAP",
+   "task": "Video",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.4177532974218594,
+   "se": 0.03712624638274336,
+   "p_value": 6.691060968739307e-12,
+   "frontier_slope_nats_per_year": 0.4210017132311066
+  },
+  {
+   "dataset": "MSCOCO",
+   "metric": "AP 0.5",
+   "task": "Object Detection",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.7027427023558951,
+   "se": 0.06804240446713887,
+   "p_value": 7.072387028232609e-11,
+   "frontier_slope_nats_per_year": 1.0469966894403493
+  },
+  {
+   "dataset": "ShanghaiTech B",
+   "metric": "MAE",
+   "task": "Crowds",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.21354722813302213,
+   "se": 0.0275136795446377,
+   "p_value": 1.4703503260572794e-08,
+   "frontier_slope_nats_per_year": 0.2563983037737336
+  },
+  {
+   "dataset": "CUB 200 5-way 5-shot",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.3927480919474439,
+   "se": 0.06827127554270518,
+   "p_value": 3.144996842830068e-06,
+   "frontier_slope_nats_per_year": 0.5034880388098422
+  },
+  {
+   "dataset": "Refer-YouTube-VOS (2021 public validation)",
+   "metric": "J&F",
+   "task": "Instance Segmentation",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.7060985586539487,
+   "se": 0.06141239162194124,
+   "p_value": 1.074912238038054e-11,
+   "frontier_slope_nats_per_year": 0.715257568424403
+  },
+  {
+   "dataset": "RefCOCO+ val",
+   "metric": "Overall IoU",
+   "task": "Instance Segmentation",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.3865072331820694,
+   "se": 0.02661058995341682,
+   "p_value": 1.456223669639539e-14,
+   "frontier_slope_nats_per_year": 0.4229426482547454
+  },
+  {
+   "dataset": "Penn94",
+   "metric": "Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.4441320517575819,
+   "se": 0.07322577467346672,
+   "p_value": 2.448455507028303e-06,
+   "frontier_slope_nats_per_year": 0.380028871005533
+  },
+  {
+   "dataset": "Chameleon(60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.2945570820657564,
+   "se": 0.07718334691348876,
+   "p_value": 0.0007534117527324645,
+   "frontier_slope_nats_per_year": 0.256900213242247
+  },
+  {
+   "dataset": "Texas(60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.29787376568418733,
+   "se": 0.07002746109578861,
+   "p_value": 0.0002576855249630408,
+   "frontier_slope_nats_per_year": 0.3038114589839627
+  },
+  {
+   "dataset": "Wisconsin(60%/20%/20% random splits)",
+   "metric": "1:1 Accuracy",
+   "task": "Node Classification",
+   "n_submissions": 32,
+   "slope_nats_per_year": 0.3800382326940928,
+   "se": 0.05393679554193136,
+   "p_value": 1.755360531317303e-07,
+   "frontier_slope_nats_per_year": 0.2982586118106013
+  },
+  {
+   "dataset": "nuScenes",
+   "metric": "NDS",
+   "task": "Object Detection",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.4001403931726103,
+   "se": 0.051792438340191094,
+   "p_value": 4.4107790046796055e-08,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "MSU Video Upscalers: Quality Enhancement",
+   "metric": "SSIM",
+   "task": "Super-Resolution",
+   "n_submissions": 31,
+   "slope_nats_per_year": -0.009802807774991063,
+   "se": 0.0778731973290783,
+   "p_value": 0.9009195104228483,
+   "frontier_slope_nats_per_year": 0.31320341468794627
+  },
+  {
+   "dataset": "HumanEva-I",
+   "metric": "Mean Reconstruction Error (mm)",
+   "task": "3D Human Pose Estimation",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.22175607381579698,
+   "se": 0.035386324842042766,
+   "p_value": 1.4786420371894794e-06,
+   "frontier_slope_nats_per_year": 0.22680909322374845
+  },
+  {
+   "dataset": "SOTS Outdoor",
+   "metric": "PSNR",
+   "task": "Dehazing",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.3320514050984827,
+   "se": 0.02602768661324052,
+   "p_value": 6.037497937110772e-13,
+   "frontier_slope_nats_per_year": 0.2879362075426059
+  },
+  {
+   "dataset": "Occluded-DukeMTMC",
+   "metric": "mAP",
+   "task": "Person Re-Identification",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.41586164407923526,
+   "se": 0.03845068088285472,
+   "p_value": 1.6589309789106933e-11,
+   "frontier_slope_nats_per_year": 0.5093811958131353
+  },
+  {
+   "dataset": "BAIR Robot Pushing",
+   "metric": "Cond",
+   "task": "Video",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.4058741762700144,
+   "se": 0.08588612954203928,
+   "p_value": 6.365564585659322e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ActivityNet",
+   "metric": "text-to-video R@1",
+   "task": "Video",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.6887302913587203,
+   "se": 0.05171716941913384,
+   "p_value": 1.228492111136553e-13,
+   "frontier_slope_nats_per_year": 0.8089157562868615
+  },
+  {
+   "dataset": "Moving MNIST",
+   "metric": "MSE",
+   "task": "Video",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.3666680928985297,
+   "se": 0.02704423642478212,
+   "p_value": 7.938113877902221e-14,
+   "frontier_slope_nats_per_year": 0.3747815887646755
+  },
+  {
+   "dataset": "KITTI Test (Online Methods)",
+   "metric": "MOTA",
+   "task": "Video",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.2549809819141252,
+   "se": 0.023047007136551625,
+   "p_value": 9.877492844384923e-12,
+   "frontier_slope_nats_per_year": 0.26134099918852677
+  },
+  {
+   "dataset": "Visual Genome",
+   "metric": "mR@20",
+   "task": "Scene Parsing",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.3549081579750777,
+   "se": 0.11694438131908745,
+   "p_value": 0.005887568493589508,
+   "frontier_slope_nats_per_year": 0.5997538499830327
+  },
+  {
+   "dataset": "VIST",
+   "metric": "METEOR",
+   "task": "Text Generation",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.4645377980900325,
+   "se": 0.0799830819477606,
+   "p_value": 4.045940706138899e-06,
+   "frontier_slope_nats_per_year": 0.7571418086720301
+  },
+  {
+   "dataset": "ChEBI-20",
+   "metric": "BLEU-2",
+   "task": "Molecule Captioning",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.5086574035815059,
+   "se": 0.10621299504439903,
+   "p_value": 7.100843000746808e-05,
+   "frontier_slope_nats_per_year": 0.7440032897853918
+  },
+  {
+   "dataset": "V-COCO",
+   "metric": "AP(S1)",
+   "task": "Human-Object Interaction Detection",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.5351700211533971,
+   "se": 0.04267065664643139,
+   "p_value": 5.218160598961873e-13,
+   "frontier_slope_nats_per_year": 0.572559287255032
+  },
+  {
+   "dataset": "RVL-CDIP",
+   "metric": "Accuracy",
+   "task": "Document Image Classification",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.2905613254152209,
+   "se": 0.06157603395622299,
+   "p_value": 7.061678817535413e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "DUTS-TE",
+   "metric": "MAE",
+   "task": "Object Detection",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.26363859463945954,
+   "se": 0.03020702816429799,
+   "p_value": 2.416652844081794e-09,
+   "frontier_slope_nats_per_year": 0.25699167357777136
+  },
+  {
+   "dataset": "ImageNet VID",
+   "metric": "MAP ",
+   "task": "Object Detection",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.4262681107044651,
+   "se": 0.04961887068079173,
+   "p_value": 4.532171578478431e-09,
+   "frontier_slope_nats_per_year": 0.3928994994067244
+  },
+  {
+   "dataset": "CIFAR-100-LT (\u03c1=10)",
+   "metric": "Error Rate",
+   "task": "Image Classification",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.5997824788853433,
+   "se": 0.062509789936062,
+   "p_value": 3.4209501522798836e-10,
+   "frontier_slope_nats_per_year": 0.7188650999158552
+  },
+  {
+   "dataset": "ImageNet-1k vs Textures",
+   "metric": "FPR95",
+   "task": "Out-of-Distribution Detection",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.5852556697031609,
+   "se": 0.10653278863225663,
+   "p_value": 1.3825452420520812e-05,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "ModelNet40 10-way (20-shot)",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.33893574838762336,
+   "se": 0.044782105579363865,
+   "p_value": 4.9223297920333275e-08,
+   "frontier_slope_nats_per_year": 0.383478064276807
+  },
+  {
+   "dataset": "ModelNet40 10-way (10-shot)",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.3586163449756179,
+   "se": 0.04459597711986143,
+   "p_value": 1.6053294404267795e-08,
+   "frontier_slope_nats_per_year": 0.44273930612441736
+  },
+  {
+   "dataset": "KIT Motion-Language",
+   "metric": "FID",
+   "task": "Pose Tracking",
+   "n_submissions": 31,
+   "slope_nats_per_year": 0.7148223990206649,
+   "se": 0.06582461607460903,
+   "p_value": 5.919479842757807e-11,
+   "frontier_slope_nats_per_year": 0.6812654450904131
+  },
+  {
+   "dataset": "BSD100 - 2x upscaling",
+   "metric": "PSNR",
+   "task": "Super-Resolution",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.2596248215192393,
+   "se": 0.024419739594583878,
+   "p_value": 5.831747195980268e-11,
+   "frontier_slope_nats_per_year": 0.2931377960136622
+  },
+  {
+   "dataset": "MSU Video Super Resolution Benchmark: Detail Restoration",
+   "metric": "Subjective score",
+   "task": "Super-Resolution",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.4106271930269629,
+   "se": 0.10021902648471846,
+   "p_value": 0.0003625870209958691,
+   "frontier_slope_nats_per_year": 0.6581631578430637
+  },
+  {
+   "dataset": "CUB-200-2011",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.30068002724299175,
+   "se": 0.04106616105845696,
+   "p_value": 7.091752162419528e-08,
+   "frontier_slope_nats_per_year": 0.38878190478201125
+  },
+  {
+   "dataset": "Bench2Drive",
+   "metric": "Driving Score",
+   "task": "Autonomous Vehicles",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.4871426106871122,
+   "se": 0.11430434067392989,
+   "p_value": 0.00029320980066978986,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "TerraIncognita",
+   "metric": "Average Accuracy",
+   "task": "Domain Adaptation",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.49926922743400315,
+   "se": 0.09987644650365725,
+   "p_value": 3.370529014670513e-05,
+   "frontier_slope_nats_per_year": 0.983981651448223
+  },
+  {
+   "dataset": "SemEval-2010 Task-8",
+   "metric": "F1",
+   "task": "Relation Extraction",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.2454418726080792,
+   "se": 0.02810041459674214,
+   "p_value": 3.2779070772457273e-09,
+   "frontier_slope_nats_per_year": 0.40386108710864577
+  },
+  {
+   "dataset": "ShanghaiTech",
+   "metric": "AUC",
+   "task": "Anomaly Detection",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.3681607044348229,
+   "se": 0.046199745105408016,
+   "p_value": 1.9028395647777678e-08,
+   "frontier_slope_nats_per_year": 0.45305978860033475
+  },
+  {
+   "dataset": "KTH",
+   "metric": "SSIM",
+   "task": "Video",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.4368574253202187,
+   "se": 0.06594290569405803,
+   "p_value": 5.01152488433145e-07,
+   "frontier_slope_nats_per_year": 0.4515520134121875
+  },
+  {
+   "dataset": "PubMedQA",
+   "metric": "Accuracy",
+   "task": "Question Answering",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.7774235457752863,
+   "se": 0.10487542171929896,
+   "p_value": 1.1837986297748405e-07,
+   "frontier_slope_nats_per_year": null
+  },
+  {
+   "dataset": "Cityscapes 25% labeled",
+   "metric": "Validation mIoU",
+   "task": "Semantic Segmentation",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.4351191785145114,
+   "se": 0.03837656979427673,
+   "p_value": 8.986124742421542e-12,
+   "frontier_slope_nats_per_year": 0.49136508702196763
+  },
+  {
+   "dataset": " CUB-200-2011",
+   "metric": "R@1",
+   "task": "Metric Learning",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.40400521524198574,
+   "se": 0.05332226291566267,
+   "p_value": 4.827381321287793e-08,
+   "frontier_slope_nats_per_year": 0.4381835325346068
+  },
+  {
+   "dataset": "FreiHAND",
+   "metric": "PA-MPVPE",
+   "task": "Hand",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.37066555089984893,
+   "se": 0.03748854250468508,
+   "p_value": 2.682226869806667e-10,
+   "frontier_slope_nats_per_year": 0.40814720540415017
+  },
+  {
+   "dataset": "SUN-RGBD val",
+   "metric": "mAP@0.25",
+   "task": "Object Detection",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.3417945150071264,
+   "se": 0.039245840382048834,
+   "p_value": 4.827807959003677e-09,
+   "frontier_slope_nats_per_year": 0.38939702783583446
+  },
+  {
+   "dataset": "NABirds",
+   "metric": "Accuracy",
+   "task": "Image Classification",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.2773962799107273,
+   "se": 0.03280050073073749,
+   "p_value": 4.5393943301849274e-09,
+   "frontier_slope_nats_per_year": 0.4477628633059849
+  },
+  {
+   "dataset": "ModelNet40 5-way (10-shot)",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.3398240440790399,
+   "se": 0.04511795817539183,
+   "p_value": 6.92762779080007e-08,
+   "frontier_slope_nats_per_year": 0.3337018039740021
+  },
+  {
+   "dataset": "ModelNet40 5-way (20-shot)",
+   "metric": "Overall Accuracy",
+   "task": "Shape Representation Of 3D Point Clouds",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.3368647687769376,
+   "se": 0.04579407887813883,
+   "p_value": 1.0475467416274953e-07,
+   "frontier_slope_nats_per_year": 0.3769105371114919
+  },
+  {
+   "dataset": "ScanNet(v2)",
+   "metric": "mAP @ 50",
+   "task": "Instance Segmentation",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.3702493114472621,
+   "se": 0.03194934230413286,
+   "p_value": 9.044674661454861e-12,
+   "frontier_slope_nats_per_year": 0.4138151987754182
+  },
+  {
+   "dataset": "ogbg-molpcba",
+   "metric": "Test AP",
+   "task": "Graph Property Prediction",
+   "n_submissions": 30,
+   "slope_nats_per_year": 0.378112047045359,
+   "se": 0.05689916270033303,
+   "p_value": 4.7595975918579976e-07,
+   "frontier_slope_nats_per_year": 0.40187495635914955
+  }
+ ]
+}

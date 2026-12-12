@@ -1,0 +1,26 @@
+{
+  "built": "2026-12-12T23:04:36Z",
+  "content_sha": "sha256:75fd98594f17cf0d4d55b7146d9460a5e073867fd3516b0095fc889d14ca78af",
+  "figures": {
+    "figures/argmax_horizon_scaling.pdf": "7e38d8c0e87fc12f9e09cc20d72a99d7c7bbc111b0ee7e35959c16c848858fed",
+    "figures/best-arm-budget.pdf": "5966bafc15e91cb2f94d4eb6c7b0bbb4e429ed740733a34004f082d3ce89a45f",
+    "figures/eval_e_process_ledger.pdf": "7f138af5dd7d7413963bc93caaeb7b200c7fadc3c836e6cd7dc4b29aa1ca9861",
+    "figures/eval_model_search.pdf": "e45c25cba47904f7ad0edcef070cf83363239cf85df85d5758ac4b94ea3d7d9d",
+    "figures/hot_hand_exact.pdf": "d9d9658b433d8f75378377fe85dd7bcfe662c05a25ca1104030072c3140f356b",
+    "figures/instance_ledger.pdf": "e210cefbd7f4df2b6bb7b8d6653f42be97889abb2749c980b3de8a86dcb434d7",
+    "figures/overlap_staircase.pdf": "75281bdb0fd7f07d65b01b7e4f4086123230620f3068e88946b27cd468492bc1",
+    "figures/peeking-dichotomy.pdf": "cf393d46dcf4bb0183c341c6231c77adc6b8a0b55aad3195aedef379d0c0cc37",
+    "figures/real-corpus-deployment.pdf": "5eda32b4c3fc082c6bbd6602fc0278b0e3b6a2143ef6fdbd85e2f3f168debdd7",
+    "figures/reporting_rules.pdf": "054f249cb3e187706dc38c76dc66418d8c1c6d983b55b87127461e312095474c",
+    "figures/structured-search-debt.pdf": "fd13094b168ee18ac30d7445bc27e4371fc751737550a051b92130e6937b99be",
+    "figures/taxonomy_typology.pdf": "80623bad791f70047373c411eb1cf23df9a5039a2de397030b161a9be1b1f847"
+  },
+  "pdf_bytes": 1485900,
+  "pdf_sha256": "9439f8cf1a292bacd71849fc194577a76fb291313e47bfd833ec9bb1abe6fef6",
+  "schema": 1,
+  "source": "manuscript",
+  "source_fingerprint": "b6579979c58303cf817be1e6d3466c9fa41d4b3c7a18acdb8404121ea02876d0",
+  "source_sha256": "57351f884eee2ab8a012bae454a693a0f4930b23da6172ef0146587aaa59389e",
+  "title": "Information at a random time",
+  "version": "v1"
+}

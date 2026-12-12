@@ -1,0 +1,20 @@
+{
+  "title": "Information at a random time: reproduction code",
+  "upload_type": "software",
+  "description": "The paper \"Information at a random time\", its PDF and its reproduction code. The paper has no arXiv identifier yet. It studies evidence read at a time chosen after seeing the data: the anticipation index and the survival factorization of a random time, the best expected log-growth of a bet cashed at the time, and the search debt of a choice among analyses. The folder's notebooks regenerate the paper's computed figures, its results table and its computed numbers on a CPU, reading only stored results, and its scripts rerun the paper's studies. The code is under the MIT license. That license does not cover the PDF under papers/*/paper/, which stays the author's copyright.",
+  "creators": [
+    {
+      "name": "Balsubramani, Akshay"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "random times",
+    "optional stopping",
+    "martingales",
+    "e-values",
+    "anytime-valid inference",
+    "p-hacking",
+    "mutual information"
+  ]
+}

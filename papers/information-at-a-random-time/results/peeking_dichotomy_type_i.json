@@ -1,0 +1,123 @@
+{
+  "experiment_id": "peeking_typeI",
+  "title": "Peeking type-I dichotomy: naive p-value inflation vs. the exact Ville bound",
+  "seed": 42,
+  "grid": {
+    "alphas": [
+      0.05,
+      0.01
+    ],
+    "look_budgets": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "n_max": 1000,
+    "n_min_look": 10,
+    "n_trials": 20000,
+    "mixture_c": 1.0
+  },
+  "by_alpha": {
+    "0.05": {
+      "look_budgets": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50,
+        100
+      ],
+      "naive_type_I_curve": [
+        0.04985,
+        0.0985,
+        0.19525,
+        0.2668,
+        0.327,
+        0.3878,
+        0.4157
+      ],
+      "eproc_type_I_curve": [
+        0.0003,
+        0.00225,
+        0.0062,
+        0.0097,
+        0.01455,
+        0.019,
+        0.0183
+      ],
+      "margin_curve": [
+        0.04955,
+        0.09625,
+        0.18905,
+        0.2571,
+        0.31245,
+        0.36879999999999996,
+        0.39740000000000003
+      ],
+      "ville_bound": 0.05,
+      "eproc_within_ville_all_K": true,
+      "naive_inflation_monotone_in_K": true,
+      "naive_type_I_at_K1": 0.04985,
+      "naive_type_I_at_Kmax": 0.4157,
+      "eproc_type_I_at_Kmax": 0.0183,
+      "margin_at_Kmax": 0.39740000000000003
+    },
+    "0.01": {
+      "look_budgets": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50,
+        100
+      ],
+      "naive_type_I_curve": [
+        0.012,
+        0.02025,
+        0.0411,
+        0.06425,
+        0.0878,
+        0.11025,
+        0.12165
+      ],
+      "eproc_type_I_curve": [
+        5e-05,
+        0.0005,
+        0.00095,
+        0.0018,
+        0.00195,
+        0.0036,
+        0.00405
+      ],
+      "margin_curve": [
+        0.01195,
+        0.01975,
+        0.04015,
+        0.06245,
+        0.08585000000000001,
+        0.10665,
+        0.1176
+      ],
+      "ville_bound": 0.01,
+      "eproc_within_ville_all_K": true,
+      "naive_inflation_monotone_in_K": true,
+      "naive_type_I_at_K1": 0.012,
+      "naive_type_I_at_Kmax": 0.12165,
+      "eproc_type_I_at_Kmax": 0.00405,
+      "margin_at_Kmax": 0.1176
+    }
+  },
+  "headline": {
+    "eproc_anytime_typeI_within_ville_all_alpha_all_K": true,
+    "naive_typeI_inflates_above_alpha_at_Kmax_all_alpha": true,
+    "naive_inflation_monotone_in_K_all_alpha": true,
+    "naive_K1_anchor_equals_alpha": true,
+    "verdict": "PASS"
+  }
+}

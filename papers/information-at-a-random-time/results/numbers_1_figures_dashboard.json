@@ -1,0 +1,306 @@
+{
+  "structured_tree_flat_charge_nats": {
+    "_in": [
+      "app:b-deferred-branch",
+      "fig:structured-search-debt"
+    ],
+    "_at": [
+      "the flat prior assigns",
+      "the flat debt is"
+    ],
+    "value": 7.803026643632217
+  },
+  "structured_tree_realized_span_nats": {
+    "_in": [
+      "app:b-deferred-branch",
+      "fig:structured-search-debt"
+    ],
+    "_at": [
+      "spanning",
+      "ranges over",
+      "path-dependent debt between"
+    ],
+    "min": 4.276666119016055,
+    "max": 10.38591370178042
+  },
+  "structured_tree_leaf_averaged_debt_nats": {
+    "_in": [
+      "app:b-deferred-branch",
+      "fig:structured-search-debt"
+    ],
+    "_at": [
+      "leaf-averaged structured debt is",
+      "uniform walk over leaves and"
+    ],
+    "uniform_walk": 8.634627854814102,
+    "width_seeking_walk": 9.60953490852569
+  },
+  "structured_tree_excess_identity_residual_nats": {
+    "_in": [
+      "app:b-deferred-branch",
+      "fig:structured-search-debt"
+    ],
+    "_at": "differ by at most",
+    "value": 1.7763568394002505e-15
+  },
+  "structured_tree_leaf_averaged_excess_nats": {
+    "_in": [
+      "app:b-deferred-branch",
+      "fig:structured-search-debt"
+    ],
+    "_at": [
+      "leaf-averaged excess is",
+      "uniform walk over leaves and"
+    ],
+    "uniform_walk": 0.8316012111818853,
+    "width_seeking_walk": 1.8065082648934734
+  },
+  "best_arm_test_level": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "gaussian arms",
+      "against a nominal",
+      "with $\\alpha="
+    ],
+    "value": 0.05
+  },
+  "best_arm_gaps": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "with $g\\in",
+    "values": [
+      0.15,
+      0.25,
+      0.4,
+      0.6
+    ]
+  },
+  "best_arm_assay_rates_nats_per_sample": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "assay rate",
+    "values": [
+      0.01125,
+      0.03125,
+      0.08000000000000002,
+      0.18
+    ]
+  },
+  "best_arm_measured_over_predicted": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "realized median runs",
+    "min": 1.3250975156015556,
+    "max": 3.732897747336922,
+    "median": 3.0577770466537237
+  },
+  "best_arm_fixed_rival_over_predicted": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "give a median of",
+      "which runs from"
+    ],
+    "min": 1.3250975156015556,
+    "max": 1.7550190901658662
+  },
+  "best_arm_selection_factor": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "multiplies the samples by",
+      "at $k=4$ and by"
+    ],
+    "four_arms": [
+      1.575,
+      1.6730769230769231
+    ],
+    "thirty_two_arms": [
+      2.126984126984127,
+      2.19375
+    ]
+  },
+  "best_arm_ratio_change_over_rates_two_arms": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "the ratio changes by",
+    "value": 0.17836593785960897,
+    "ci": [
+      0.16894977168949765,
+      0.1879350348027844
+    ]
+  },
+  "best_arm_ratio_change_over_rates_four_arms_up": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "range of rates is $",
+    "value": 0.053291536050156685
+  },
+  "best_arm_ratio_change_over_rates_four_arms_up_upper_end": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "upper interval ends at most",
+    "value": 0.057712486883525704
+  },
+  "best_arm_interval_level": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "shorter than a marker, are",
+      "distribution-free"
+    ],
+    "value": 0.95
+  },
+  "best_arm_null_rate_interval_level": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": "the wilson",
+    "value": 0.95
+  },
+  "best_arm_null_every_sample": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "falsely at",
+      "every-sample rate is"
+    ],
+    "two_arms": 0.18725,
+    "two_arms_ci": [
+      0.18484409099424592,
+      0.1896799372906835
+    ],
+    "four_arms": 0.00533,
+    "four_arms_ci": [
+      0.004897317671865048,
+      0.005800687353573893
+    ]
+  },
+  "best_arm_null_geometric_looks": {
+    "_in": [
+      "app:app-best-arm"
+    ],
+    "_at": [
+      "false-certification rates are",
+      "at $k=2$ and"
+    ],
+    "two_arms": 0.07125,
+    "two_arms_ci": [
+      0.06368257811984515,
+      0.07964017470833865
+    ],
+    "four_arms": 0.001
+  },
+  "naive_reading_type_i_across_look_budgets": {
+    "_in": [
+      "sec:defects",
+      "fig:peeking-dichotomy"
+    ],
+    "_at": [
+      "the naive rejection rate is",
+      "it climbs to"
+    ],
+    "at_one_look": 0.04985,
+    "at_largest_budget": 0.4157
+  },
+  "peeking_nominal_levels": {
+    "_in": [
+      "sec:defects",
+      "fig:peeking-dichotomy"
+    ],
+    "_at": [
+      "the two nominal levels",
+      "against the bounds"
+    ],
+    "high": 0.05,
+    "low": 0.01
+  },
+  "certified_reading_type_i_at_largest_budget": {
+    "_in": [
+      "sec:defects",
+      "fig:peeking-dichotomy"
+    ],
+    "_at": "e-process realized rates are",
+    "high_level": 0.0183,
+    "low_level": 0.00405
+  },
+  "binomial_band_confidence_level": {
+    "_in": [
+      "sec:defects",
+      "fig:peeking-dichotomy"
+    ],
+    "_at": [
+      "shaded bands are",
+      "error bars are"
+    ],
+    "value": 0.95
+  },
+  "type_i_wilson_bands": {
+    "_in": [
+      "sec:defects",
+      "fig:peeking-dichotomy"
+    ],
+    "_at": [
+      "intervals over the",
+      "trials, at most"
+    ],
+    "null_trials": 20000,
+    "widest_reach": 0.006845997996226538
+  },
+  "registry_median_search_debt_gap_nats": {
+    "_in": [
+      "sec:exp-registries",
+      "fig:real-corpus-deployment",
+      "app:b-exp-registry"
+    ],
+    "_at": [
+      "a switched trial primary owes",
+      "the median switched trial owes"
+    ],
+    "value": 1.7180608385068896
+  },
+  "registry_median_search_debt_by_group_nats": {
+    "_in": [
+      "sec:exp-registries",
+      "app:b-exp-registry"
+    ],
+    "switched": 2.0057429109586704,
+    "concordant": 0.28768207245178085,
+    "gap_ci": [
+      1.6582280766035327,
+      1.791759469228055
+    ],
+    "rank_biserial": 0.7496229397723151
+  },
+  "leaderboard_pooled_debt_growth_nats_per_year": {
+    "_in": [
+      "sec:exp-registries",
+      "fig:real-corpus-deployment",
+      "app:b-exp-leaderboards"
+    ],
+    "_at": [
+      "leaderboard debt inflates by",
+      "leaderboard debt climbs by a pooled"
+    ],
+    "value": 0.4263688041894846
+  },
+  "leaderboard_debt_growth_summaries_nats_per_year": {
+    "_in": [
+      "app:b-exp-leaderboards"
+    ],
+    "median_board": 0.3844772539766751,
+    "fraction_positive": 0.9920212765957447
+  }
+}

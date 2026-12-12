@@ -1,0 +1,27 @@
+# The notebooks, their record and the stored results that they read are in the repository.
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.npz
+*.npy
+*.h5
+*.parquet
+*.pt
+
+# Outputs and download caches of the scripts in reproduce/.
+reproduce/output/
+reproduce/*_results.json
+reproduce/horizon_scaling.json
+reproduce/reporting_rule_ledger.json
+reproduce/*.pdf
+reproduce/*.png
+reproduce/ct_cache.jsonl
+reproduce/.pwc_cache/
+
+# data/fetch_data.py downloads the other files of data/ from their public sources.
+data/*
+!data/README.md
+!data/fetch_data.py

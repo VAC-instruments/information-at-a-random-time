@@ -1,0 +1,27 @@
+# Spelling check (typos). Generated files and data files are skipped: the executed notebooks, the record
+# of each run, the stored results (JSON, JSON Lines and CSV) and the written tables.
+# The words below are short names of variables, columns and regular expressions in the scripts.
+[files]
+extend-exclude = [
+  "*.ipynb",
+  "*.pdf",
+  "*.png",
+  "*.gz",
+  "OUTPUTS.json",
+  "papers/*/data/**/*.csv",
+  "papers/*/data/**/*.json",
+  "papers/*/results/**/*.csv",
+  "papers/*/results/**/*.json",
+  "papers/*/results/**/*.jsonl",
+  "papers/*/tables/",
+]
+
+[default.extend-words]
+ba = "ba"
+bse = "bse"
+refere = "refere"
+sems = "sems"
+ser = "ser"
+strat = "strat"
+thr = "thr"
+vermillion = "vermillion"
