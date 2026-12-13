@@ -136,28 +136,34 @@ numbers = {
         "n_usable_trials": reported(
             n_trials, "the public results table lists compare's $67$ trials; $"),
         "n_records_in_table": reported(prov["n_rows"], "the public results table lists compare's $"),
-        "n_excluded_no_outcome_library": reported(
-            prov["n_excluded_no_library"], "with a declared outcome library ("),
-        "mean_total_debt_nats": reported(mean_k_total, "the corpus the mean total debt is $"),
-        "median_total_debt_nats": reported(led["median_k_total"], "nats (median $"),
-        "mean_suppression_debt_nats": reported(led["mean_k_supp"], "), split $"),
-        "mean_undeclared_search_debt_nats": reported(led["mean_k_add"], "suppression $+ "),
-        "max_total_debt_nats": reported(led["max_k_total"], "with a maximum of $"),
+        "n_excluded_no_outcome_library": {
+            "value": float(prov["n_excluded_no_library"]), "_in": "app:b-exp-compare"},
+        "mean_total_debt_nats": {
+            **reported(mean_k_total, "the corpus the mean total debt is $"), "_in": "app:b-exp-compare"},
+        "median_total_debt_nats": {
+            **reported(led["median_k_total"], "The median is $"), "_in": "app:b-exp-compare"},
+        "mean_suppression_debt_nats": {
+            **reported(led["mean_k_supp"], "nats, split $"), "_in": "app:b-exp-compare"},
+        "mean_undeclared_search_debt_nats": {
+            **reported(led["mean_k_add"], "suppression $+ "), "_in": "app:b-exp-compare"},
+        "max_total_debt_nats": reported(led["max_k_total"], "nats and the maximum $"),
         "median_debt_flagged_nats": reported(
             flag["median_k_flagged"], "the two groups: median $\\hat k$ is $"),
         "median_debt_unflagged_nats": reported(
             flag["median_k_nonflagged"], "(letter-required) trials versus $"),
-        "median_group_gap_nats": reported(median_gap, "unflagged trials, a median gap of $"),
-        "group_gap_ci_level": reported(CI_LEVEL, "nats whose two-sample bootstrap $"),
-        "group_gap_ci_low_nats": reported(flag["ci95"][0], "two-sample bootstrap $95\\%$ ci $["),
-        "group_gap_ci_high_nats": reported(flag["ci95"][1], "bootstrap $95\\%$ ci $[0.29, "),
+        "median_group_gap_nats": {
+            **reported(median_gap, "The median gap of $"), "_in": "app:b-exp-compare"},
+        "group_gap_ci_level": {
+            **reported(CI_LEVEL, "has a two-sample bootstrap $"), "_in": "app:b-exp-compare"},
+        "group_gap_ci_low_nats": {
+            **reported(flag["ci95"][0], "confidence interval $["), "_in": "app:b-exp-compare"},
+        "group_gap_ci_high_nats": reported(flag["ci95"][1], "interval $[0.29,\\,"),
         "group_gap_permutation_p": reported(
             flag["perm_p_value"], "excludes zero (permutation $p="),
         "n_flagged_trials": reported(n_flagged, "nats on the $"),
         "n_unflagged_trials": reported(n_unflagged, "trials versus $0.18$ on the $"),
-        "n_trials_without_final_decision": reported(
-            n_no_decision,
-            "the one other trial that lists a prespecified outcome has a blank final-decision entry"),
+        "n_trials_without_final_decision": {
+            "value": float(n_no_decision), "_in": "app:b-exp-compare"},
     },
 }
 
@@ -168,7 +174,7 @@ numbers = {
 
 # %%
 places = {
-    "compare_in_exact_readings_and_data": {
+    "compare_in_the_experiments": {
         "_in": "sec:exp-registries",
         "median_debt_flagged_nats": flag["median_k_flagged"],
         "median_debt_unflagged_nats": flag["median_k_nonflagged"],

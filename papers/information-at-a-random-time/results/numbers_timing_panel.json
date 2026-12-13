@@ -22,8 +22,7 @@
  },
  "headline_reading": {
   "at": [
-   "click streams, the timing panel reads",
-   "its timing panel reads an estimated debt of about"
+   "estimator reads a debt of about"
   ],
   "last_maximum": [
    0.790604626622286,
@@ -32,7 +31,7 @@
  },
  "maximum_reports_caption": {
   "at": [
-   "the two maximum reports read"
+   "The maximum reports read"
   ],
   "last_maximum": [
    0.790604626622286,
@@ -65,7 +64,7 @@
  "last_maximum_reading": {
   "at": [
    "interim look. It reads",
-   "its estimated debt reads"
+   "is anticipatory and reads"
   ],
   "reading": [
    0.790604626622286,
@@ -78,7 +77,7 @@
  },
  "last_maximum_floor_multiple": {
   "at": [
-   "about a thousand times its permutation floor"
+   "from finite pools, about"
   ],
   "debt_over_floor": [
    1045.2355959167303,
@@ -87,14 +86,13 @@
  },
  "maximum_reports_floor_multiple": {
   "at": [
-   "more than eight hundred times"
+   "Each reading is more than"
   ],
   "smallest_debt_over_floor": 866.7685519395966
  },
  "first_maximum_reading": {
   "at": [
-   "more than one look, and it reads",
-   "the same selection reads",
+   "at more than one look, reads",
    "attains its maximum, reads"
   ],
   "reading": [
@@ -118,8 +116,8 @@
  },
  "last_maximum_index_spread": {
   "at": [
-   "spreads across trajectories with a standard deviation of",
-   "against a permutation floor of"
+   "index has standard deviation",
+   "against a floor of"
   ],
   "index_sd": [
    0.7997902265518804,
@@ -139,7 +137,7 @@
  },
  "maximum_reports_covariance_z": {
   "at": [
-   "at $z$ between"
+   "of its permuted values by"
   ],
   "z": [
    215.99107182027424,
@@ -153,7 +151,7 @@
    0.7885463013156373
   ]
  },
- "exact_readings_and_data": {
+ "experiments": {
   "_in": "sec:exp-click-streams",
   "last_maximum_reading": [
    0.790604626622286,

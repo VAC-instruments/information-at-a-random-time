@@ -2,9 +2,9 @@
   "schema": 1,
   "notebooks": {
     "notebooks/1_figures_dashboard.py": {
-      "source_sha256": "5e4b02fff7f259fdb290e8b9a5a3e28f4908c45033f51bfa59fab8616864ddaa",
+      "source_sha256": "3b7bdf961f2ee3dfa8b0282c40f0a259a9568f96dc7a8c8e01a3607ffec1ce6f",
       "executed": "notebooks/1_figures_dashboard.ipynb",
-      "executed_sha256": "30e14ec4e698f23e6c288fd478a2e4ddba5637b229855a0922e4c5de1f5de77d",
+      "executed_sha256": "e4bed120aa62b89c7f523ff2757e486bc475bed21d5e4040060178e8747bb394",
       "inputs": {
         "results/best_arm_budget.json": "d1cf88b99bc987ad06480a9f668492d8dcb3fcd23d4d68e68fda5b753ade5cae",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
@@ -65,7 +65,7 @@
         "figures/peeking-dichotomy.pdf": "cf393d46dcf4bb0183c341c6231c77adc6b8a0b55aad3195aedef379d0c0cc37",
         "figures/real-corpus-deployment.pdf": "5eda32b4c3fc082c6bbd6602fc0278b0e3b6a2143ef6fdbd85e2f3f168debdd7",
         "figures/structured-search-debt.pdf": "fd13094b168ee18ac30d7445bc27e4371fc751737550a051b92130e6937b99be",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013"
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67"
       },
       "figure_checks": {
         "figures/best-arm-budget.pdf": {
@@ -117,13 +117,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261213T070753Z-4586",
-      "wall_s": 6.1
+      "ran": "20261213T151035Z-041f",
+      "wall_s": 8.7
     },
     "notebooks/2_body_numbers.py": {
-      "source_sha256": "7298d7f86fffb24848468a47887f7198c1de4029038a66e120178cac0b36fbf3",
+      "source_sha256": "eb84b7e5762837efbc2d04da65bc9fe2fcae66bdaccf7c6e6cb7995902dc574c",
       "executed": "notebooks/2_body_numbers.ipynb",
-      "executed_sha256": "f48e120424dd98579f3b9ffffbd769a9f9f6fc555f5a43c8ad32d9cbee3f26bf",
+      "executed_sha256": "78cde1d78eccf6cb628b5844178be2cf2458b3453db0f34ed190e8374ee865c9",
       "inputs": {
         "results/best_arm_budget.json": "d1cf88b99bc987ad06480a9f668492d8dcb3fcd23d4d68e68fda5b753ade5cae",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
@@ -143,7 +143,7 @@
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/registry_outcomes_2026-07-11.jsonl.gz": "de58115df16bfbc04f65d6a6a549cccd81310377e0b5e8d40e7b6c5b8f3719c0",
@@ -162,7 +162,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1"
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed"
       },
       "figure_checks": {},
       "environment": {
@@ -171,13 +171,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261213T070842Z-0cc5",
-      "wall_s": 3.9
+      "ran": "20261213T151117Z-ea54",
+      "wall_s": 2.5
     },
     "notebooks/4_corpus_scale_validation.py": {
-      "source_sha256": "149b78eaaf760838b1e5ac52c4b1bac31167ab8f61d80e7b5199575b4e59d2cf",
+      "source_sha256": "839f91b43c616f16746085bb6030a29f612ff8e521cc6730fe7b0cfb2c5835f5",
       "executed": "notebooks/4_corpus_scale_validation.ipynb",
-      "executed_sha256": "263a1be2316f03443c6e8b116918c11fc3fa9444bebd5d6447854ff48b39e722",
+      "executed_sha256": "20dbebec03dbb4aeb7af09452521b59dec4a448ef2fcf0f354bf0ed4f3fd76c9",
       "inputs": {
         "results/compare_trials_search_debt.json": "291916ec427894feee6f58ebd50c516d0b6a73057a7e60c81d7af5794dfbf0ae"
       },
@@ -195,8 +195,8 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -217,7 +217,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411"
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e"
       },
       "figure_checks": {},
       "environment": {
@@ -226,13 +226,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261213T070925Z-b32d",
-      "wall_s": 2.2
+      "ran": "20261213T151155Z-5161",
+      "wall_s": 2.3
     },
     "notebooks/5_branch_libraries.py": {
-      "source_sha256": "f03d6ccbcf492d10e33a583cb2d3f8acdde7f50929a7f27499d07c916e5a18b3",
+      "source_sha256": "ae36986380d717e3c87768d604700eeb0e22d3bcb06bb16ca144c4f14dd8604a",
       "executed": "notebooks/5_branch_libraries.ipynb",
-      "executed_sha256": "cd0cf517ff76eeb9ecd718de541eb1e25c8d6f8ec49aadaf302c757a724f726a",
+      "executed_sha256": "786d4b915bede015be29f881806c703b9d4d2b5d3f35bfe9b42c83a3c40f678f",
       "inputs": {
         "results/current_record_concordance.json": "f40389b4643d60e8b42355ee1a2fb344f2b31eb9c7822be77fa7999b776e3fe5",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf"
@@ -250,9 +250,9 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -273,7 +273,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb"
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955"
       },
       "figure_checks": {},
       "environment": {
@@ -282,13 +282,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261213T071000Z-db78",
-      "wall_s": 2.8
+      "ran": "20261213T151230Z-c544",
+      "wall_s": 3.2
     },
     "notebooks/6_leaderboards_and_peeking.py": {
-      "source_sha256": "bf7165a049ea349610619a61c76eb358d79fd7683b6511c757b949621d0c16aa",
+      "source_sha256": "d5aeecfaf3cdd18dd6e512a001a4bf8b1057c4e729cb4a3c89118a5216b9df84",
       "executed": "notebooks/6_leaderboards_and_peeking.ipynb",
-      "executed_sha256": "c46afa97d04cd6d1163ad808f61861cc6f17a7aff140d20caefae7b772792969",
+      "executed_sha256": "4a37a7c54ebbfaefec693e125c31fbcd3602c03ebd02c3c099360be0d68dc8ce",
       "inputs": {
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
@@ -307,10 +307,10 @@
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/registry_outcomes_2026-07-11.jsonl.gz": "de58115df16bfbc04f65d6a6a549cccd81310377e0b5e8d40e7b6c5b8f3719c0",
@@ -331,7 +331,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9"
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0"
       },
       "figure_checks": {},
       "environment": {
@@ -342,13 +342,13 @@
           "numpy": "2.4.4"
         }
       },
-      "ran": "20261213T071044Z-5414",
-      "wall_s": 2.5
+      "ran": "20261213T151307Z-f637",
+      "wall_s": 3.4
     },
     "notebooks/eval_reproduction.py": {
       "source_sha256": "c9842a61994019efbb5c3d7f7892ef553a81ac7d3549fef250757e2ad62d8c70",
       "executed": "notebooks/eval_reproduction.ipynb",
-      "executed_sha256": "2747e14af1b79044ed296176e73b1a664ac47f360cde9106aa4a4ff246d8056c",
+      "executed_sha256": "0d56c8aa3c3e090156a1079beb19a0852b879dc26665c6c0607e93f811c60798",
       "inputs": {
         "results/data_snooping_scaling_summary.json": "36149ee21e820a9bbe325ac5e3d9f3e3a418940f1a6a6160dcd7525f95b567fb",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
@@ -370,11 +370,11 @@
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -419,13 +419,13 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261213T071112Z-2b23",
-      "wall_s": 4.3
+      "ran": "20261213T151350Z-5806",
+      "wall_s": 5.8
     },
     "notebooks/figures_eval.py": {
       "source_sha256": "21eb63a104042ffa96e791c218884b86a2c2aa11c137b18d553f63a8b402fc30",
       "executed": "notebooks/figures_eval.ipynb",
-      "executed_sha256": "4d63f6beeb80ac16270a98b3520ee36f64988639fa19ebe3a06b0d67d78fc1db",
+      "executed_sha256": "e45a91379abda0e5c389ff46cba919a6949f7e58edd127e83095f4c9ec2a66e6",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -445,11 +445,11 @@
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -548,13 +548,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261213T071155Z-b451",
-      "wall_s": 7.8
+      "ran": "20261213T151425Z-27d7",
+      "wall_s": 8.0
     },
     "notebooks/figures_ledger.py": {
       "source_sha256": "639ffc351542325fac96e53489d4b03e633d7e1473fb054c7925d57f63e73ddc",
       "executed": "notebooks/figures_ledger.ipynb",
-      "executed_sha256": "f7c984488a4b9d5258cc0f228fe4de38550751c39bf5799ed040d6d38217a17e",
+      "executed_sha256": "0f7742326b7a0448ee8edc0cdb65dceb79c2b4a4dc0fc35d95159f9c10f29756",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -576,11 +576,11 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -668,13 +668,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261213T071230Z-1cef",
-      "wall_s": 5.8
+      "ran": "20261213T151500Z-8289",
+      "wall_s": 5.5
     },
     "notebooks/figures_main.py": {
       "source_sha256": "b1b4820cc614b401ad9be7550d96e9ee262ae901018adc558fa94649c9e5f66c",
       "executed": "notebooks/figures_main.ipynb",
-      "executed_sha256": "f5f43b3d8beba253ce108b57dbb001844b2006348cde63b345ca3e674aa03cf7",
+      "executed_sha256": "4b21e6bf9857e236d9292e68d81cfbe5c14b9766822b3165e85af87464f20af2",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -696,11 +696,11 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
         "results/registry_outcomes_2026-07-11.jsonl.gz": "de58115df16bfbc04f65d6a6a549cccd81310377e0b5e8d40e7b6c5b8f3719c0",
@@ -818,13 +818,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261213T071305Z-c995",
-      "wall_s": 7.8
+      "ran": "20261213T151531Z-7be5",
+      "wall_s": 11.0
     },
     "notebooks/numbers_ledger.py": {
       "source_sha256": "22ab831063b15e41da233c7d05cba8c61075508d0616043561d349508670d12c",
       "executed": "notebooks/numbers_ledger.ipynb",
-      "executed_sha256": "84d4a74a3dc2992d4daca77a276b01ecda931a140e6952b8a4c1c4c59506ba38",
+      "executed_sha256": "03b4aafce894575f802054c0c936134db5d039daca5c38f3113809b80d589e71",
       "inputs": {
         "reproduce/worked_instance_field.py": "6f848787b4fdfc2ee291b5949547e9ec68e322c219b198a20e0984f7255423fa",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
@@ -845,11 +845,11 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -879,13 +879,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261213T071338Z-21c6",
-      "wall_s": 2.3
+      "ran": "20261213T151615Z-02d6",
+      "wall_s": 2.5
     },
     "notebooks/numbers_main.py": {
-      "source_sha256": "726e4014c911197ddd38bdcdc1a340eadd50f58750e21666c054e16a0429d970",
+      "source_sha256": "4c1e702d4fc864d2287d1d26806bfc83ad0ed73fb88d94c5d1c3aaef688f9336",
       "executed": "notebooks/numbers_main.ipynb",
-      "executed_sha256": "173c22f62d316c97d5046b70c77dae64e9d7f9adc432a891a43b635a62b51967",
+      "executed_sha256": "a787f42333baeca743f6bd6b7a301cb1076210a808f8edce6281392d61c1c105",
       "inputs": {
         "reproduce/hot_hand_rate.py": "6d3b8ff78b2e303385788a7950a1181e319b9bbdb0d3df710afa24366dab18fb",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c"
@@ -904,11 +904,11 @@
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/numbers_ledger.json": "090ad5fb0f022577c515d1bd542eb5a27854dc47108967d96f79ed9130cc819e",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
@@ -938,7 +938,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_main.json": "82786910a773f200773a79bdea036881f8f655fa4f78ed80a5724664faf30cce"
+        "results/numbers_main.json": "62422d645ce0d5783806ee52a7d336100aebc0b8b7137ad6fbf3f04194dbf946"
       },
       "figure_checks": {},
       "environment": {
@@ -950,13 +950,13 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261213T071408Z-a6ab",
-      "wall_s": 5.2
+      "ran": "20261213T151652Z-4991",
+      "wall_s": 7.8
     },
     "notebooks/numbers_supplement.py": {
-      "source_sha256": "3f78a2dda1d6d8cd231797a4d9ec1c4d5b53847dbc8a68a12966b5942d87be12",
+      "source_sha256": "dfe1444c2a3b7d7b17004753ed79eea6ec47373fa143cd6ae2b62d4a587f6a44",
       "executed": "notebooks/numbers_supplement.ipynb",
-      "executed_sha256": "7eb03259313dbdc3f321f6ca9c3fd63d933ffed84c2b4aa15120a89731c28e11",
+      "executed_sha256": "11c830e5f1c02aed045987128831d845c46da44fa59c29597d2da8aee8598cdf",
       "inputs": {
         "reproduce/data_snooping_logK_scaling.py": "3e8de7edda3b11e040c00ebc907a88060ded383ad3a4bc1f02fa96d3b8709afe",
         "reproduce/hot_hand_rate.py": "6d3b8ff78b2e303385788a7950a1181e319b9bbdb0d3df710afa24366dab18fb",
@@ -981,13 +981,13 @@
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/numbers_ledger.json": "090ad5fb0f022577c515d1bd542eb5a27854dc47108967d96f79ed9130cc819e",
-        "results/numbers_main.json": "82786910a773f200773a79bdea036881f8f655fa4f78ed80a5724664faf30cce",
+        "results/numbers_main.json": "62422d645ce0d5783806ee52a7d336100aebc0b8b7137ad6fbf3f04194dbf946",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
         "results/registry_outcomes_2026-07-11.jsonl.gz": "de58115df16bfbc04f65d6a6a549cccd81310377e0b5e8d40e7b6c5b8f3719c0",
@@ -1040,7 +1040,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_supplement.json": "6dcfbabba0d1b937d73e84a29e396a3c1b711d0c604a60e70f0c751978a38a8a"
+        "results/numbers_supplement.json": "3a6e7029e7eaab2a0c245c4b5ac52c618b850a96a6e2a663407f2ef361a1a77b"
       },
       "figure_checks": {},
       "environment": {
@@ -1057,13 +1057,13 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261213T071441Z-54a3",
-      "wall_s": 23.6
+      "ran": "20261213T151737Z-b980",
+      "wall_s": 20.0
     },
     "notebooks/numbers_timing_panel.py": {
-      "source_sha256": "2989ef7e84cd133ca6fa87a5fa5c2d2d14ed03fa2753f970dacabd1cc69f5120",
+      "source_sha256": "975c46d5368c56eb35ca6c1725f0e9e30a0dfdbe5d138c0e5a1e75b1ada79164",
       "executed": "notebooks/numbers_timing_panel.ipynb",
-      "executed_sha256": "eea806e81f052eda1b173bcabc93fbd611c90f404c08ba08449d74d84218cf28",
+      "executed_sha256": "bdfbc858afc56586818fb9874eb8c28ec0242eebd8af8c6cfa45356c370daffe",
       "inputs": {
         "results/upworthy_anticipation_index_summary.json": "99904fdfa61e77c7efc5b2507ebaf73e4581dd260ecc67d334e043b7911823f2",
         "results/upworthy_timing_panel_summary.json": "c2a968bfda415336d6c57d155fd9a2722b4d8ac51865dbc83927b8fe27dc771e"
@@ -1083,14 +1083,14 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/numbers_ledger.json": "090ad5fb0f022577c515d1bd542eb5a27854dc47108967d96f79ed9130cc819e",
-        "results/numbers_main.json": "82786910a773f200773a79bdea036881f8f655fa4f78ed80a5724664faf30cce",
-        "results/numbers_supplement.json": "6dcfbabba0d1b937d73e84a29e396a3c1b711d0c604a60e70f0c751978a38a8a",
+        "results/numbers_main.json": "62422d645ce0d5783806ee52a7d336100aebc0b8b7137ad6fbf3f04194dbf946",
+        "results/numbers_supplement.json": "3a6e7029e7eaab2a0c245c4b5ac52c618b850a96a6e2a663407f2ef361a1a77b",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -1109,7 +1109,7 @@
         ]
       },
       "outputs": {
-        "results/numbers_timing_panel.json": "6fa28bafdb6c068d634ad4901e54d5c46115a6ab205a345c5192a5fa2955326c",
+        "results/numbers_timing_panel.json": "47185b9745cadb5e82dee96a39751b4f8d4d3877a03698162c56b36aeab91d07",
         "tables/upworthy_timing_reports.tex": "59d386786a2c842b24715b772373353137bef901753b2f2dd0c346f7a1c95b89"
       },
       "figure_checks": {},
@@ -1119,18 +1119,18 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261213T071542Z-3279",
-      "wall_s": 3.6
+      "ran": "20261213T151826Z-6224",
+      "wall_s": 2.4
     },
     "notebooks/webpage_animations.py": {
       "source_sha256": "2f1e81e8cddf357d2e73ec786c28f7307cbe73079e3a2dfadfe80b8dc7455080",
       "executed": "notebooks/webpage_animations.ipynb",
-      "executed_sha256": "61f0cddbc74243d88c9dae4522c8516053a8c1dbc823849b1956521acd7345ac",
+      "executed_sha256": "2fff657dd69de459db244740ff9fb8303737e8c139909af9ca20aaa35ffd6f7c",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
         "reproduce/worked_instance_field.py": "6f848787b4fdfc2ee291b5949547e9ec68e322c219b198a20e0984f7255423fa",
-        "results/numbers_main.json": "82786910a773f200773a79bdea036881f8f655fa4f78ed80a5724664faf30cce",
+        "results/numbers_main.json": "62422d645ce0d5783806ee52a7d336100aebc0b8b7137ad6fbf3f04194dbf946",
         "results/worked_instance_ledger.json": "f3fe0fcf03a7192f04aa9c68356bf5e86ed2ae843b09b38c9b530e0969bc83ad"
       },
       "unread": {
@@ -1148,14 +1148,14 @@
         "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
-        "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
-        "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
-        "results/numbers_4_corpus_scale_validation.json": "8eb0e23499717a82ebd710f8003cbed35fb1b17bf47b433c245a8a4db88ba411",
-        "results/numbers_5_branch_libraries.json": "af300a9625535ac3f206871931ec74dfcd44b39c0c5885cf493ec2285cba4edb",
-        "results/numbers_6_leaderboards_and_peeking.json": "ffc67e5eda9a631b59969cff8fd2a45a7b90d0c126d425d780e274c0e76cbba9",
+        "results/numbers_1_figures_dashboard.json": "1c0c0f44913de04700808184eabc27d0430d61c29baad002272dba33cc627f67",
+        "results/numbers_2_body_numbers.json": "b99a404126dcc8548860a9f0d0c755d08b24b0d7a87250dc29591c78692f12ed",
+        "results/numbers_4_corpus_scale_validation.json": "d69bb59fee3f15cf7efdd8241afb92c62c3712848875cb90a0475ea3db1a7b2e",
+        "results/numbers_5_branch_libraries.json": "0aad8f28a405b4788433b02c5589a93bb6ba5119e5b64651be63cfd21f094955",
+        "results/numbers_6_leaderboards_and_peeking.json": "d15049accd1d6e78b4c0a458f071ee803b854ba396ec1564212feb7b5da36ec0",
         "results/numbers_ledger.json": "090ad5fb0f022577c515d1bd542eb5a27854dc47108967d96f79ed9130cc819e",
-        "results/numbers_supplement.json": "6dcfbabba0d1b937d73e84a29e396a3c1b711d0c604a60e70f0c751978a38a8a",
-        "results/numbers_timing_panel.json": "6fa28bafdb6c068d634ad4901e54d5c46115a6ab205a345c5192a5fa2955326c",
+        "results/numbers_supplement.json": "3a6e7029e7eaab2a0c245c4b5ac52c618b850a96a6e2a663407f2ef361a1a77b",
+        "results/numbers_timing_panel.json": "47185b9745cadb5e82dee96a39751b4f8d4d3877a03698162c56b36aeab91d07",
         "results/overlap_staircase_per_cell.jsonl": "c8e925aa682993c184ee65be034cc92fcd090b91bf02932caa8050478971e9e4",
         "results/overlap_staircase_summary.json": "6fa71a754bc25856a817a806b31c4df8cea827ddeff9570ee1a7d79475da47fb",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
@@ -1212,8 +1212,8 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261213T071621Z-427b",
-      "wall_s": 10.4
+      "ran": "20261213T151855Z-88ca",
+      "wall_s": 15.9
     }
   },
   "images": {

@@ -59,7 +59,7 @@
    "low": 0.01
   },
   "null_trials": {
-   "_at": "null trials per",
+   "_at": "$k \\in \\{1, 2, 5, 10, 20, 50, 100\\}$ and",
    "value": 20000
   }
  },
@@ -113,8 +113,7 @@
   },
   "leaf_averaged_excess_width_seeking_walk_nats": {
    "_at": [
-    "uniform walk over leaves and",
-    "uniform walk and"
+    "uniform walk over leaves and"
    ],
    "value": 1.8065082648934734
   },
@@ -124,7 +123,6 @@
   },
   "structured_debt_span_nats": {
    "_at": [
-    "spanning",
     "ranges over",
     "path-dependent debt between"
    ],

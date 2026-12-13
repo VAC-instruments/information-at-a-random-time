@@ -4,12 +4,12 @@
     "n_benchmarks": 378,
     "n_benchmarks_fitted": 376,
     "n_named_tasks": {
-      "_at": "$378$ leaderboards spanning",
+      "_at": "$378$ leaderboards over $",
       "value": 83
     },
     "n_submissions": 21264,
     "n_submissions_with_slope": {
-      "_at": "$378$ leaderboards, holding",
+      "_at": "$378$ boards, with $",
       "value": 21159
     },
     "n_tasks": 84
@@ -25,7 +25,7 @@
     },
     "random_effects_nats_per_year": {
       "_at": [
-        "meta-analysis gives a pooled slope of",
+        "meta-analysis pools these to $",
         "search debt climbs by a pooled"
       ],
       "value": 0.4263688041894846
@@ -33,19 +33,19 @@
   },
   "leaderboard_sign_consistency": {
     "fraction_positive": {
-      "_at": "across leaderboards,",
+      "_at": "boards, $373$ ($",
       "value": 0.9920212765957447
     },
     "mean_slope_nats_per_year": {
-      "_at": "(median slope $0.384$, mean",
+      "_at": "(median $0.384$, mean $",
       "value": 0.4382001073994627
     },
     "median_slope_nats_per_year": {
-      "_at": "negative one (median slope",
+      "_at": "least-squares fit (median $",
       "value": 0.3844772539766751
     }
   },
-  "leaderboards_in_exact_readings_and_data": {
+  "leaderboards_in_the_experiments": {
     "_in": "sec:exp-registries",
     "n_leaderboards_with_slope": 376,
     "n_positive_slopes": 373,
@@ -80,7 +80,7 @@
       "value": 0.05
     },
     "rate_at_tighter_level": {
-      "_at": "the rate at $\\alpha = 0.01$ reaches",
+      "_in": "fig:peeking-dichotomy",
       "value": 0.12165
     },
     "rate_at_two_looks": {
@@ -93,16 +93,12 @@
     }
   },
   "peeking_naive_single_look_anchor": {
-    "rate_at_tighter_level": {
-      "_at": "the naive rejection rate is $0.050$ at $\\alpha = 0.05$ and",
-      "value": 0.012
-    },
     "rate_at_wider_level": {
       "_at": "at $k = 1$ the naive rejection rate is",
       "value": 0.04985
     },
     "tighter_level": {
-      "_at": "and the rate at $\\alpha =",
+      "_at": "(left) and",
       "value": 0.01
     },
     "wider_level": {

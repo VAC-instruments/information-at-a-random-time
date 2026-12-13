@@ -134,11 +134,11 @@ post_streak_debt_headline, post_streak_rate_headline = post_streak_debt(STREAK, 
 assert close(post_streak_rate_headline, exact_rate[str(STREAK)][str(RATE_FLIPS)], rel=1e-12)
 
 # the debt as the paper prints it in its experiments section
-NUMBERS["exact_readings_and_data"] = {
+NUMBERS["experiments"] = {
     "_in": "sec:exact-checks",
     "hot_hand_debt_three_heads_99_flips": post_streak_debt_headline,
 }
-print(json.dumps(NUMBERS["exact_readings_and_data"], indent=1))
+print(json.dumps(NUMBERS["experiments"], indent=1))
 
 # %% [markdown]
 # ## The e-process ledger across the taxonomy
@@ -321,10 +321,7 @@ record(
             "nested_at_largest": overlap_row(gaussian_rows, "nested_first_passage", MIXTURE, largest_k)["price_log_E_E_taustar"],
             "disjoint_at_largest": overlap_row(gaussian_rows, "disjoint_looks", MIXTURE, largest_k)["price_log_E_E_taustar"],
         },
-        "mixture_overlap_ratio_at_largest": {
-            "at": ["ratio accounts for this, reaching $", "for the nested class against $"],
-            **{f: overlap_row(gaussian_rows, f, MIXTURE, largest_k)["overlap_ratio_O_k_over_k"] for f in ("nested_first_passage", "disjoint_looks")},
-        },
+        "mixture_overlap_ratio_at_largest": {f: overlap_row(gaussian_rows, f, MIXTURE, largest_k)["overlap_ratio_O_k_over_k"] for f in ("nested_first_passage", "disjoint_looks")},
         "union_bound_over_price_at_largest": {f: union / overlap_row(gaussian_rows, f, WALD, largest_k)["price_log_E_E_taustar"] for f in ("disjoint_looks", "nested_first_passage")},
         "damped_control": {
             arm: {"smallest_mean": min(min(r["a_j"]) for r in rows), "largest_slack": max(r["bound_slack"] for r in rows)}

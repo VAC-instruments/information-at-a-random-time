@@ -244,16 +244,16 @@ numbers = {
         "n_submissions": scale["total_submissions"],
         # The run's count of task labels, the empty label among them (section 1).
         "n_tasks": scale["n_tasks_spanned"],
-        "n_named_tasks": {"_at": "$378$ leaderboards spanning", "value": len(named_tasks)},
+        "n_named_tasks": {"_at": "$378$ leaderboards over $", "value": len(named_tasks)},
         "n_submissions_with_slope": {
-            "_at": "$378$ leaderboards, holding",
+            "_at": "$378$ boards, with $",
             "value": n_submissions_sloped,
         },
         "largest_leaderboard_n": scale["largest_benchmark_n"],
     },
     "leaderboard_pooled_slope": {
         "random_effects_nats_per_year": {
-            "_at": ["meta-analysis gives a pooled slope of", "search debt climbs by a pooled"],
+            "_at": ["meta-analysis pools these to $", "search debt climbs by a pooled"],
             "value": pooled["pooled_slope_nats_per_year"],
         },
         "between_benchmark_tau2": {
@@ -264,15 +264,15 @@ numbers = {
     },
     "leaderboard_sign_consistency": {
         "fraction_positive": {
-            "_at": "across leaderboards,",
+            "_at": "boards, $373$ ($",
             "value": consistency["frac_positive_slope"],
         },
         "median_slope_nats_per_year": {
-            "_at": "negative one (median slope",
+            "_at": "least-squares fit (median $",
             "value": consistency["median_slope_nats_per_year"],
         },
         "mean_slope_nats_per_year": {
-            "_at": "(median slope $0.384$, mean",
+            "_at": "(median $0.384$, mean $",
             "value": consistency["mean_slope_nats_per_year"],
         },
     },
@@ -303,12 +303,8 @@ numbers = {
             "_at": "at $k = 1$ the naive rejection rate is $0.050$ at $\\alpha =",
             "value": peek["0.05"]["level"],
         },
-        "rate_at_tighter_level": {
-            "_at": "the naive rejection rate is $0.050$ at $\\alpha = 0.05$ and",
-            "value": peek["0.01"]["naive_at_one_look"],
-        },
         "tighter_level": {
-            "_at": r"and the rate at $\alpha =",
+            "_at": "(left) and",
             "value": peek["0.01"]["level"],
         },
     },
@@ -318,7 +314,7 @@ numbers = {
             "value": peek["0.05"]["naive_at_most_looks"],
         },
         "rate_at_tighter_level": {
-            "_at": r"the rate at $\alpha = 0.01$ reaches",
+            "_in": "fig:peeking-dichotomy",
             "value": peek["0.01"]["naive_at_most_looks"],
         },
         "rate_at_two_looks": {
@@ -333,9 +329,9 @@ numbers = {
 }
 
 # %% [markdown]
-# The paper prints the leaderboard study in three places: its introduction, its section on exact
-# readings and data, and the appendix section on the leaderboards. Each group below lists the
-# values that one of them prints.
+# The paper prints the leaderboard study in its abstract and in three sections: its
+# introduction, its experiments section, and the appendix section on the leaderboards.
+# Each group below lists the values that one of the three sections prints.
 
 # %%
 SLOPE_TEST_LEVEL = 0.05  # two-sided, for the p-value of each least-squares slope
@@ -350,7 +346,7 @@ places = {
         "n_leaderboards_with_slope": len(sloped),
         "pooled_slope_nats_per_year": pooled["pooled_slope_nats_per_year"],
     },
-    "leaderboards_in_exact_readings_and_data": {
+    "leaderboards_in_the_experiments": {
         "_in": "sec:exp-registries",
         "n_leaderboards_with_slope": len(sloped),
         "n_positive_slopes": n_positive,

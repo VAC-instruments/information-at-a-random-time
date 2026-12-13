@@ -10,27 +10,31 @@
   },
   "n_excluded_no_outcome_library": {
    "value": 2.0,
-   "_at": "with a declared outcome library ("
+   "_in": "app:b-exp-compare"
   },
   "mean_total_debt_nats": {
    "value": 1.186364393370645,
-   "_at": "the corpus the mean total debt is $"
+   "_at": "the corpus the mean total debt is $",
+   "_in": "app:b-exp-compare"
   },
   "median_total_debt_nats": {
    "value": 0.7985076962177716,
-   "_at": "nats (median $"
+   "_at": "The median is $",
+   "_in": "app:b-exp-compare"
   },
   "mean_suppression_debt_nats": {
    "value": 0.7434482109754416,
-   "_at": "), split $"
+   "_at": "nats, split $",
+   "_in": "app:b-exp-compare"
   },
   "mean_undeclared_search_debt_nats": {
    "value": 0.4429161823952033,
-   "_at": "suppression $+ "
+   "_at": "suppression $+ ",
+   "_in": "app:b-exp-compare"
   },
   "max_total_debt_nats": {
    "value": 4.3481250829982,
-   "_at": "with a maximum of $"
+   "_at": "nats and the maximum $"
   },
   "median_debt_flagged_nats": {
    "value": 0.9808292530117262,
@@ -42,19 +46,22 @@
   },
   "median_group_gap_nats": {
    "value": 0.7985076962177716,
-   "_at": "unflagged trials, a median gap of $"
+   "_at": "The median gap of $",
+   "_in": "app:b-exp-compare"
   },
   "group_gap_ci_level": {
    "value": 0.95,
-   "_at": "nats whose two-sample bootstrap $"
+   "_at": "has a two-sample bootstrap $",
+   "_in": "app:b-exp-compare"
   },
   "group_gap_ci_low_nats": {
    "value": 0.2876820724517809,
-   "_at": "two-sample bootstrap $95\\%$ ci $["
+   "_at": "confidence interval $[",
+   "_in": "app:b-exp-compare"
   },
   "group_gap_ci_high_nats": {
    "value": 0.9852836033611064,
-   "_at": "bootstrap $95\\%$ ci $[0.29, "
+   "_at": "interval $[0.29,\\,"
   },
   "group_gap_permutation_p": {
    "value": 0.0127,
@@ -70,10 +77,10 @@
   },
   "n_trials_without_final_decision": {
    "value": 1.0,
-   "_at": "the one other trial that lists a prespecified outcome has a blank final-decision entry"
+   "_in": "app:b-exp-compare"
   }
  },
- "compare_in_exact_readings_and_data": {
+ "compare_in_the_experiments": {
   "_in": "sec:exp-registries",
   "median_debt_flagged_nats": 0.9808292530117262,
   "median_debt_unflagged_nats": 0.1823215567939546,

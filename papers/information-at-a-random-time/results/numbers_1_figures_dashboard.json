@@ -16,7 +16,6 @@
       "fig:structured-search-debt"
     ],
     "_at": [
-      "spanning",
       "ranges over",
       "path-dependent debt between"
     ],
@@ -28,10 +27,6 @@
       "app:b-deferred-branch",
       "fig:structured-search-debt"
     ],
-    "_at": [
-      "leaf-averaged structured debt is",
-      "uniform walk over leaves and"
-    ],
     "uniform_walk": 8.634627854814102,
     "width_seeking_walk": 9.60953490852569
   },
@@ -40,7 +35,6 @@
       "app:b-deferred-branch",
       "fig:structured-search-debt"
     ],
-    "_at": "differ by at most",
     "value": 1.7763568394002505e-15
   },
   "structured_tree_leaf_averaged_excess_nats": {
@@ -103,10 +97,7 @@
     "_in": [
       "app:app-best-arm"
     ],
-    "_at": [
-      "give a median of",
-      "which runs from"
-    ],
+    "_at": "give a median of",
     "min": 1.3250975156015556,
     "max": 1.7550190901658662
   },
@@ -127,17 +118,6 @@
       2.19375
     ]
   },
-  "best_arm_ratio_change_over_rates_two_arms": {
-    "_in": [
-      "app:app-best-arm"
-    ],
-    "_at": "the ratio changes by",
-    "value": 0.17836593785960897,
-    "ci": [
-      0.16894977168949765,
-      0.1879350348027844
-    ]
-  },
   "best_arm_ratio_change_over_rates_four_arms_up": {
     "_in": [
       "app:app-best-arm"
@@ -149,7 +129,6 @@
     "_in": [
       "app:app-best-arm"
     ],
-    "_at": "upper interval ends at most",
     "value": 0.057712486883525704
   },
   "best_arm_interval_level": {
@@ -173,20 +152,13 @@
     "_in": [
       "app:app-best-arm"
     ],
-    "_at": [
-      "falsely at",
-      "every-sample rate is"
-    ],
+    "_at": "falsely at",
     "two_arms": 0.18725,
     "two_arms_ci": [
       0.18484409099424592,
       0.1896799372906835
     ],
-    "four_arms": 0.00533,
-    "four_arms_ci": [
-      0.004897317671865048,
-      0.005800687353573893
-    ]
+    "four_arms": 0.00533
   },
   "best_arm_null_geometric_looks": {
     "_in": [
@@ -241,10 +213,7 @@
       "sec:defects",
       "fig:peeking-dichotomy"
     ],
-    "_at": [
-      "shaded bands are",
-      "error bars are"
-    ],
+    "_at": "shaded bands are",
     "value": 0.95
   },
   "type_i_wilson_bands": {
@@ -252,10 +221,7 @@
       "sec:defects",
       "fig:peeking-dichotomy"
     ],
-    "_at": [
-      "intervals over the",
-      "trials, at most"
-    ],
+    "_at": "$k \\in \\{1, 2, 5, 10, 20, 50, 100\\}$ and",
     "null_trials": 20000,
     "widest_reach": 0.006845997996226538
   },
@@ -266,8 +232,8 @@
       "app:b-exp-registry"
     ],
     "_at": [
-      "a switched trial primary owes",
-      "the median switched trial owes"
+      "the median switched trial owes",
+      "the median gap of $"
     ],
     "value": 1.7180608385068896
   },
@@ -291,8 +257,9 @@
       "app:b-exp-leaderboards"
     ],
     "_at": [
-      "leaderboard debt inflates by",
-      "leaderboard debt climbs by a pooled"
+      "leaderboard debt climbs by a pooled",
+      "for their spread, is $",
+      "pools these to $"
     ],
     "value": 0.4263688041894846
   },

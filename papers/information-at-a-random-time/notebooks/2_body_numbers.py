@@ -160,7 +160,7 @@ NUMBERS = {
         "structured_debt_span_nats": {
             "low": span_low,
             "high": span_high,
-            "_at": ["spanning", "ranges over", "path-dependent debt between"],
+            "_at": ["ranges over", "path-dependent debt between"],
         },
         "leaf_averaged_excess_uniform_walk_nats": {
             "value": excess_uniform,
@@ -168,7 +168,7 @@ NUMBERS = {
         },
         "leaf_averaged_excess_width_seeking_walk_nats": {
             "value": excess_width,
-            "_at": ["uniform walk over leaves and", "uniform walk and"],
+            "_at": ["uniform walk over leaves and"],
         },
         "leaves": {"value": tree["n_leaves"], "_at": "analysis tree with"},
         "depth": {"value": tree["depth"], "_at": "leaves at depth"},
@@ -221,7 +221,10 @@ NUMBERS = {
             "value": band_level_percent,
             "_at": "shaded bands are",
         },
-        "null_trials": {"value": peeking["grid"]["n_trials"], "_at": "null trials per"},
+        "null_trials": {
+            "value": peeking["grid"]["n_trials"],
+            "_at": r"$k \in \{1, 2, 5, 10, 20, 50, 100\}$ and",
+        },
     },
     "real_corpus_deployment": {
         "_in": ["sec:exp-registries", "fig:real-corpus-deployment"],

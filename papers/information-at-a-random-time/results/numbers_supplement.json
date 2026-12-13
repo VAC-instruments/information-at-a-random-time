@@ -1,5 +1,5 @@
 {
- "exact_readings_and_data": {
+ "experiments": {
   "_in": "sec:exact-checks",
   "hot_hand_debt_three_heads_99_flips": 0.1369323061382989
  },
@@ -137,10 +137,6 @@
    "disjoint_at_largest": 0.6981022232013624
   },
   "mixture_overlap_ratio_at_largest": {
-   "at": [
-    "ratio accounts for this, reaching $",
-    "for the nested class against $"
-   ],
    "nested_first_passage": 0.9775823102939271,
    "disjoint_looks": 0.9619127292657514
   },

@@ -21,8 +21,7 @@
  "two_path_debt": {
   "at": [
    "\\tfrac12\\log 2\\approx",
-   "the debt $\\tfrac12\\log2\\approx",
-   "revision of $\\tfrac12\\log 2 \\approx"
+   "the debt $\\tfrac12\\log2\\approx"
   ],
   "half_log_2": 0.34657359027997264
  },
@@ -34,14 +33,12 @@
  },
  "doubling_martingale": {
   "at": [
-   "\\sup_t n_t]=\\log 2\\approx",
-   "otherwise, gives $\\log2\\approx"
+   "\\sup_t n_t]=\\log 2\\approx"
   ],
   "log_2": 0.6931471805599453
  },
  "best_of_k_debt": {
   "at": [
-   "$k=2$. it is $",
    "\\tfrac14$ at $k=2$,",
    "at $k=8$ and",
    "the limit is about"
@@ -52,9 +49,9 @@
  },
  "hot_hand_first_horizons": {
   "at": [
-   "formula. the exact rate is $",
-   "admissible position $n=k+1$ and $",
-   "while the rate sits at $",
+   ". The exact rate is $",
+   "streak of $k$ hits, and $",
+   "where $M\\equiv1$, it is $",
    "where the rate is exactly $",
    "time and the rate is $"
   ],
@@ -75,8 +72,7 @@
  },
  "hot_hand_minimum": {
   "at": [
-   "as the streak lengthens, from",
-   "for $k=1$ to"
+   "as the streak lengthens, from"
   ],
   "k1": 0.4047619047619047,
   "k3": 0.3508196692295711

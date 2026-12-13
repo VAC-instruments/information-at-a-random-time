@@ -148,11 +148,11 @@ print(json.dumps({k: NUMBERS[k] for k in NUMBERS}, indent=1))
 # %%
 record(
     "two_path_debt",
-    ["\\tfrac12\\log 2\\approx", "the debt $\\tfrac12\\log2\\approx", "revision of $\\tfrac12\\log 2 \\approx"],
+    ["\\tfrac12\\log 2\\approx", "the debt $\\tfrac12\\log2\\approx"],
     {"half_log_2": 0.5 * math.log(2)},
 )
 record("two_step_ceiling", ["falls below $\\log\\tfrac32\\approx"], {"log_three_halves": math.log(1.5)})
-record("doubling_martingale", ["\\sup_t n_t]=\\log 2\\approx", "otherwise, gives $\\log2\\approx"], {"log_2": math.log(2)})
+record("doubling_martingale", ["\\sup_t n_t]=\\log 2\\approx"], {"log_2": math.log(2)})
 
 # %% [markdown]
 # ## The debt of a best-of-$K$ selection
@@ -171,7 +171,7 @@ def selection_debt(k: int) -> float:
 terms = np.arange(2, 1_000_001, dtype=float)
 selection_limit = float(1 - np.sum(np.log(terms) / (terms * (terms - 1) ** 2)))
 assert selection_debt(2) == 0.25 and selection_debt(8) < selection_debt(256) < selection_limit
-record("best_of_k_debt", ["$k=2$. it is $", "\\tfrac14$ at $k=2$,", "at $k=8$ and", "the limit is about"], {"at_8": selection_debt(8), "at_256": selection_debt(256), "limit": selection_limit})
+record("best_of_k_debt", ["\\tfrac14$ at $k=2$,", "at $k=8$ and", "the limit is about"], {"at_8": selection_debt(8), "at_256": selection_debt(256), "limit": selection_limit})
 
 # %% [markdown]
 # ## The hot-hand selection, by enumeration
@@ -313,7 +313,7 @@ assert all(
 assert all(rate[int(k) + 1] == 0.5 and math.isclose(rate[int(k) + 2], 5 / 12, rel_tol=1e-14) for k, rate in hot.items())
 record(
     "hot_hand_first_horizons",
-    ["formula. the exact rate is $", "admissible position $n=k+1$ and $", "while the rate sits at $",
+    [". The exact rate is $", "streak of $k$ hits, and $", "where $M\\equiv1$, it is $",
      "where the rate is exactly $", "time and the rate is $"],
     {"n_k_plus_1": [rate[int(k) + 1] for k, rate in hot.items()], "n_k_plus_2": [rate[int(k) + 2] for k, rate in hot.items()]},
 )
@@ -325,7 +325,7 @@ assert minima["1"]["n"] == 4 and minima["3"]["n"] == 12
 ks = sorted(minima, key=int)
 # the minimum deepens and moves later as the streak lengthens
 assert all(minima[a]["n"] < minima[b]["n"] and minima[a]["rate"] > minima[b]["rate"] for a, b in itertools.pairwise(ks))
-record("hot_hand_minimum", ["as the streak lengthens, from", "for $k=1$ to"], {"k1": minima["1"]["rate"], "k3": minima["3"]["rate"]})
+record("hot_hand_minimum", ["as the streak lengthens, from"], {"k1": minima["1"]["rate"], "k3": minima["3"]["rate"]})
 record("hot_hand_rate_design_horizon", [", the exact rate is $"], {"k3_n99": hot["3"][99]})
 
 # %% [markdown]

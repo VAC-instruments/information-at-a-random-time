@@ -746,19 +746,17 @@ numbers = {
     },
     "structured_tree_realized_span_nats": {
         "_in": STRUCT_SCOPE["_in"],
-        "_at": ["spanning", "ranges over", "path-dependent debt between"],
+        "_at": ["ranges over", "path-dependent debt between"],
         "min": tree["k_structured_min_nats"],
         "max": tree["k_structured_max_nats"],
     },
     "structured_tree_leaf_averaged_debt_nats": {
         "_in": STRUCT_SCOPE["_in"],
-        "_at": ["leaf-averaged structured debt is", "uniform walk over leaves and"],
         "uniform_walk": tree["k_structured_mean_uniform_walk_nats"],
         "width_seeking_walk": tree["k_structured_mean_width_seeking_walk_nats"],
     },
     "structured_tree_excess_identity_residual_nats": {
         "_in": STRUCT_SCOPE["_in"],
-        "_at": "differ by at most",
         "value": max(tree["excess_identity"][w]["abs_residual"]
                      for w in ("uniform_walk", "width_seeking_walk")),
     },
@@ -794,7 +792,7 @@ numbers = {
     },
     "best_arm_fixed_rival_over_predicted": {
         "_in": BEST_ARM_SCOPE["_in"],
-        "_at": ["give a median of", "which runs from"],
+        "_at": "give a median of",
         "min": budget["control_ratio_min"],
         "max": budget["control_ratio_max"],
     },
@@ -804,12 +802,6 @@ numbers = {
         "four_arms": budget["by_k"]["4"]["selection_factor"],
         "thirty_two_arms": budget["by_k"]["32"]["selection_factor"],
     },
-    "best_arm_ratio_change_over_rates_two_arms": {
-        "_in": BEST_ARM_SCOPE["_in"],
-        "_at": "the ratio changes by",
-        "value": budget["by_k"]["2"]["ratio_change_over_rates"],
-        "ci": budget["by_k"]["2"]["ratio_change_over_rates_ci95"],
-    },
     "best_arm_ratio_change_over_rates_four_arms_up": {
         "_in": BEST_ARM_SCOPE["_in"],
         "_at": "range of rates is $",
@@ -817,7 +809,6 @@ numbers = {
     },
     "best_arm_ratio_change_over_rates_four_arms_up_upper_end": {
         "_in": BEST_ARM_SCOPE["_in"],
-        "_at": "upper interval ends at most",
         "value": budget["ratio_change_over_rates_at_k_ge_4"]["max_ci95_upper"],
     },
     "best_arm_interval_level": {
@@ -832,11 +823,10 @@ numbers = {
     },
     "best_arm_null_every_sample": {
         "_in": BEST_ARM_SCOPE["_in"],
-        "_at": ["falsely at", "every-sample rate is"],
+        "_at": "falsely at",
         "two_arms": null_es[2][budget["n_max"]]["certified_frac"],
         "two_arms_ci": null_es[2][budget["n_max"]]["ci95"],
         "four_arms": null_es[4][budget["n_max"]]["certified_frac"],
-        "four_arms_ci": null_es[4][budget["n_max"]]["ci95"],
     },
     "best_arm_null_geometric_looks": {
         "_in": BEST_ARM_SCOPE["_in"],
@@ -866,19 +856,19 @@ numbers = {
     },
     "binomial_band_confidence_level": {
         "_in": PEEK_SCOPE["_in"],
-        "_at": ["shaded bands are", "error bars are"],
+        "_at": "shaded bands are",
         "value": 0.95,
     },
     "type_i_wilson_bands": {
         "_in": PEEK_SCOPE["_in"],
-        "_at": ["intervals over the", "trials, at most"],
+        "_at": r"$k \in \{1, 2, 5, 10, 20, 50, 100\}$ and",
         "null_trials": peek["grid"]["n_trials"],
         "widest_reach": type_i_reach,
     },
 
     "registry_median_search_debt_gap_nats": {
         "_in": ["sec:exp-registries", "fig:real-corpus-deployment", "app:b-exp-registry"],
-        "_at": ["a switched trial primary owes", "the median switched trial owes"],
+        "_at": ["the median switched trial owes", "the median gap of $"],
         "value": h1["obs_median_diff"],
     },
     "registry_median_search_debt_by_group_nats": {
@@ -890,7 +880,7 @@ numbers = {
     },
     "leaderboard_pooled_debt_growth_nats_per_year": {
         "_in": ["sec:exp-registries", "fig:real-corpus-deployment", "app:b-exp-leaderboards"],
-        "_at": ["leaderboard debt inflates by", "leaderboard debt climbs by a pooled"],
+        "_at": ["leaderboard debt climbs by a pooled", "for their spread, is $", "pools these to $"],
         "value": pooled["pooled_slope_nats_per_year"],
     },
     "leaderboard_debt_growth_summaries_nats_per_year": {

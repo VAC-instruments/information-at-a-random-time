@@ -125,20 +125,21 @@ def at(value: float, anchor) -> dict:
 # %%
 registry_scale = {
     "current_record_sample_trials": at(
-        current_record["page_trials"], "eventually reported, so on a "
+        current_record["page_trials"], "reported ones: on the first $"
     ),
-    "mean_total_debt": at(ledger["mean_k_total"], "the mean total debt is $"),
-    "median_total_debt": at(
-        ledger["median_k_total"], r"nats (median $"
-    ),
-    "mean_suppression_debt": at(
-        ledger["mean_k_supp"], r"), split $"
-    ),
-    "mean_undeclared_search_debt": at(ledger["mean_k_add"], r"suppression $+ "),
-    "p90_total_debt": at(ledger["p90_k_total"], "th percentile of "),
-    "max_total_debt": at(ledger["max_k_total"], "nats and a maximum of "),
-    "matcher_threshold_default": at(0.5, "token match (threshold "),
-    "matcher_threshold_low": at(0.4, r"sweeping the threshold over $\{"),
+    "mean_total_debt": {
+        **at(ledger["mean_k_total"], "the mean total debt is $"), "_in": "app:b-exp-registry"},
+    "median_total_debt": {
+        **at(ledger["median_k_total"], r"The median is $"), "_in": "app:b-exp-registry"},
+    "mean_suppression_debt": {
+        **at(ledger["mean_k_supp"], r"nats, split $"), "_in": "app:b-exp-registry"},
+    "mean_undeclared_search_debt": {
+        **at(ledger["mean_k_add"], r"suppression $+ "), "_in": "app:b-exp-registry"},
+    "p90_total_debt": at(ledger["p90_k_total"], "the $90$th percentile $"),
+    "max_total_debt": {
+        **at(ledger["max_k_total"], "and the maximum $"), "_in": "app:b-exp-registry"},
+    "matcher_threshold_default": at(0.5, "reaches the threshold $"),
+    "matcher_threshold_low": at(0.4, r"Moving the threshold over $\{"),
     "matcher_threshold_mid": at(0.5, r"the threshold over $\{0.4,"),
     "matcher_threshold_high": at(0.6, r"over $\{0.4,0.5,"),
     "median_debt_threshold_low": at(
@@ -169,22 +170,21 @@ registry_scale = {
     "mean_primary_count_expansion": at(
         counts["mean_primary_count_delta"], "post fewer, a mean expansion of "
     ),
-    "switched_fraction": at(ledger["frac_switched"], "reports as most common). "),
+    "switched_fraction": at(ledger["frac_switched"], "By this flag $"),
     "median_debt_switched": at(
-        switch["median_k_switched"], r"sharply: median $\hat k$ is "
+        switch["median_k_switched"], r"the groups: median $\hat K$ is $"
     ),
     "median_debt_concordant": at(
         switch["median_k_concordant"], "switched trials versus "
     ),
     "median_debt_gap": at(
         switch["obs_median_diff"],
-        ["concordant ones, a median gap of ", "concordant records by more than ", "switched primary outcomes owes "],
+        ["concordant ones. The median gap of $", "The median switched trial owes ", "switched primary outcomes owes "],
     ),
-    "bootstrap_confidence_level": at(0.95, ["nats whose two-sample bootstrap ", "its two-sample bootstrap "]),
-    "median_gap_ci_low": at(
-        switch["ci95"][0], r"two-sample bootstrap $95\%$ ci $["
-    ),
-    "median_gap_ci_high": at(switch["ci95"][1], r"ci $[1.66, "),
+    "bootstrap_confidence_level": at(0.95, ["$1.72$ nats has a two-sample bootstrap $", "its two-sample bootstrap "]),
+    "median_gap_ci_low": {
+        **at(switch["ci95"][0], r"$95\%$ confidence interval $["), "_in": "app:b-exp-registry"},
+    "median_gap_ci_high": at(switch["ci95"][1], r"interval $[1.66,"),
     "rank_biserial_effect": at(
         switch["rank_biserial_effect"], "rank-biserial effect "
     ),
@@ -200,9 +200,9 @@ numbers = {
 }
 
 # %% [markdown]
-# The paper prints the registry study in three places: its introduction, its experiments
-# section, and the appendix section on the registered clinical trials.
-# Each group below lists the values that one of them prints.
+# The paper prints the registry study in its abstract and in three sections: its
+# introduction, its experiments section, and the appendix section on the registered clinical
+# trials. Each group below lists the values that one of the three sections prints.
 
 # %%
 places = {
@@ -210,7 +210,7 @@ places = {
         "_in": "sec:intro",
         "median_debt_gap_nats": switch["obs_median_diff"],
     },
-    "registry_in_exact_readings_and_data": {
+    "registry_in_the_experiments": {
         "_in": "sec:exp-registries",
         "n_trials": registry["provenance"]["n_usable_orig_and_posted"],
         "switched_fraction": ledger["frac_switched"],

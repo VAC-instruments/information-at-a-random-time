@@ -1,17 +1,4 @@
 {
-  "registry_in_exact_readings_and_data": {
-    "_in": "sec:exp-registries",
-    "median_debt_concordant_nats": 0.28768207245178085,
-    "median_debt_gap_ci_level": 0.95,
-    "median_debt_gap_ci_nats": [
-      1.6582280766035327,
-      1.791759469228055
-    ],
-    "median_debt_gap_nats": 1.7180608385068896,
-    "median_debt_switched_nats": 2.0057429109586704,
-    "n_trials": 16769,
-    "switched_fraction": 0.4577494185699803
-  },
   "registry_in_its_appendix": {
     "_in": "app:b-exp-registry",
     "fraction_posting_fewer_primaries": 0.07883594728367821,
@@ -55,6 +42,19 @@
     ],
     "switched_fraction": 0.4577494185699803
   },
+  "registry_in_the_experiments": {
+    "_in": "sec:exp-registries",
+    "median_debt_concordant_nats": 0.28768207245178085,
+    "median_debt_gap_ci_level": 0.95,
+    "median_debt_gap_ci_nats": [
+      1.6582280766035327,
+      1.791759469228055
+    ],
+    "median_debt_gap_nats": 1.7180608385068896,
+    "median_debt_switched_nats": 2.0057429109586704,
+    "n_trials": 16769,
+    "switched_fraction": 0.4577494185699803
+  },
   "registry_in_the_introduction": {
     "_in": "sec:intro",
     "median_debt_gap_nats": 1.7180608385068896
@@ -62,13 +62,13 @@
   "registry_scale_search_debt_ledger": {
     "bootstrap_confidence_level": {
       "_at": [
-        "nats whose two-sample bootstrap ",
+        "$1.72$ nats has a two-sample bootstrap $",
         "its two-sample bootstrap "
       ],
       "value": 0.95
     },
     "current_record_sample_trials": {
-      "_at": "eventually reported, so on a ",
+      "_at": "reported ones: on the first $",
       "value": 1000
     },
     "frac_posting_fewer_primaries": {
@@ -80,7 +80,7 @@
       "value": 0.19452561273778998
     },
     "matcher_threshold_default": {
-      "_at": "token match (threshold ",
+      "_at": "reaches the threshold $",
       "value": 0.5
     },
     "matcher_threshold_high": {
@@ -88,7 +88,7 @@
       "value": 0.6
     },
     "matcher_threshold_low": {
-      "_at": "sweeping the threshold over $\\{",
+      "_at": "Moving the threshold over $\\{",
       "value": 0.4
     },
     "matcher_threshold_mid": {
@@ -96,7 +96,8 @@
       "value": 0.5
     },
     "max_total_debt": {
-      "_at": "nats and a maximum of ",
+      "_at": "and the maximum $",
+      "_in": "app:b-exp-registry",
       "value": 5.8971538676367405
     },
     "mean_primary_count_expansion": {
@@ -104,15 +105,18 @@
       "value": 0.5184566760093029
     },
     "mean_suppression_debt": {
-      "_at": "), split $",
+      "_at": "nats, split $",
+      "_in": "app:b-exp-registry",
       "value": 0.7053335696866119
     },
     "mean_total_debt": {
       "_at": "the mean total debt is $",
+      "_in": "app:b-exp-registry",
       "value": 1.1939986030418874
     },
     "mean_undeclared_search_debt": {
       "_at": "suppression $+ ",
+      "_in": "app:b-exp-registry",
       "value": 0.48866503335527534
     },
     "median_debt_concordant": {
@@ -121,14 +125,14 @@
     },
     "median_debt_gap": {
       "_at": [
-        "concordant ones, a median gap of ",
-        "concordant records by more than ",
+        "concordant ones. The median gap of $",
+        "The median switched trial owes ",
         "switched primary outcomes owes "
       ],
       "value": 1.7180608385068896
     },
     "median_debt_switched": {
-      "_at": "sharply: median $\\hat k$ is ",
+      "_at": "the groups: median $\\hat K$ is $",
       "value": 2.0057429109586704
     },
     "median_debt_threshold_high": {
@@ -144,19 +148,21 @@
       "value": 0.7864351149835023
     },
     "median_gap_ci_high": {
-      "_at": "ci $[1.66, ",
+      "_at": "interval $[1.66,",
       "value": 1.791759469228055
     },
     "median_gap_ci_low": {
-      "_at": "two-sample bootstrap $95\\%$ ci $[",
+      "_at": "$95\\%$ confidence interval $[",
+      "_in": "app:b-exp-registry",
       "value": 1.6582280766035327
     },
     "median_total_debt": {
-      "_at": "nats (median $",
+      "_at": "The median is $",
+      "_in": "app:b-exp-registry",
       "value": 0.7864351149835023
     },
     "p90_total_debt": {
-      "_at": "th percentile of ",
+      "_at": "the $90$th percentile $",
       "value": 2.9535201831149047
     },
     "rank_biserial_effect": {
@@ -180,7 +186,7 @@
       "value": 0.4577494185699803
     },
     "switched_fraction": {
-      "_at": "reports as most common). ",
+      "_at": "By this flag $",
       "value": 0.4577494185699803
     }
   }

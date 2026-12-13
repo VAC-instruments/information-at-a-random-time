@@ -282,12 +282,12 @@ check("the discovery report's censored share does not depend on the grouping",
 
 record(
     "headline_reading",
-    ["click streams, the timing panel reads", "its timing panel reads an estimated debt of about"],
+    ["estimator reads a debt of about"],
     {"last_maximum": by_unit("lastmax", "debt_excess_over_floor")},
 )
 record(
     "maximum_reports_caption",
-    ["the two maximum reports read"],
+    ["The maximum reports read"],
     {"last_maximum": by_unit("lastmax", "debt_excess_over_floor"),
      "first_maximum": by_unit("lookahead", "debt_excess_over_floor")},
 )
@@ -303,22 +303,22 @@ record(
 )
 record(
     "last_maximum_reading",
-    ["interim look. It reads", "its estimated debt reads"],
+    ["interim look. It reads", "is anticipatory and reads"],
     {"reading": by_unit("lastmax", "debt_excess_over_floor"), "debt": by_unit("lastmax", "debt")},
 )
 record(
     "last_maximum_floor_multiple",
-    ["about a thousand times its permutation floor"],
+    ["from finite pools, about"],
     {"debt_over_floor": [ratio[("lastmax", u)] for _, u in UNITS]},
 )
 record(
     "maximum_reports_floor_multiple",
-    ["more than eight hundred times"],
+    ["Each reading is more than"],
     {"smallest_debt_over_floor": min(ratio[(r, u)] for r in maximum_rules for _, u in UNITS)},
 )
 record(
     "first_maximum_reading",
-    ["more than one look, and it reads", "the same selection reads", "attains its maximum, reads"],
+    ["at more than one look, reads", "attains its maximum, reads"],
     {"reading": by_unit("lookahead", "debt_excess_over_floor")},
 )
 record(
@@ -328,7 +328,7 @@ record(
 )
 record(
     "last_maximum_index_spread",
-    ["spreads across trajectories with a standard deviation of", "against a permutation floor of"],
+    ["index has standard deviation", "against a floor of"],
     {"index_sd": by_unit("lastmax", "index_sd"), "floor": by_unit("lastmax", "index_sd_floor_mean")},
 )
 record(
@@ -338,7 +338,7 @@ record(
 )
 record(
     "maximum_reports_covariance_z",
-    ["at $z$ between"],
+    ["of its permuted values by"],
     {"z": [min(max_cov_z), max(max_cov_z)]},
 )
 for name in ("headline_reading", "maximum_reports_caption", "discovery_reported_at_last_look", "discovery_floors",
@@ -357,7 +357,7 @@ NUMBERS["introduction"] = {
     "_in": "sec:intro",
     "last_maximum_reading": by_unit("lastmax", "debt_excess_over_floor"),
 }
-NUMBERS["exact_readings_and_data"] = {
+NUMBERS["experiments"] = {
     "_in": "sec:exp-click-streams",
     "last_maximum_reading": by_unit("lastmax", "debt_excess_over_floor"),
     "last_maximum_index_sd": by_unit("lastmax", "index_sd"),
@@ -375,7 +375,7 @@ NUMBERS["timing_panel_appendix"] = {
         cells[("lastmax", "iid")]["index_q05"], cells[("lastmax", "iid")]["index_q95"]],
     "maximum_reports_covariance_z": [min(max_cov_z), max(max_cov_z)],
 }
-for name in ("introduction", "exact_readings_and_data", "timing_panel_appendix"):
+for name in ("introduction", "experiments", "timing_panel_appendix"):
     print(name, {k: v for k, v in NUMBERS[name].items() if k != "_in"})
 
 # %% [markdown]
