@@ -60,7 +60,7 @@ debts on data:
 | The table `upworthy_timing_reports.tex`, and the timing panel on click streams | `numbers_timing_panel.py` | `upworthy_timing_panel_summary.json`, `upworthy_anticipation_index_summary.json` | `upworthy_timing_panel.py`, `upworthy_anticipation_index.py` |
 | The search debt on registered trials | `5_branch_libraries.py` | `full_scale_search_debt_ledger.json`, `current_record_concordance.json` | `compare_full.py`, `current_record_concordance.py` |
 | The search debt on the COMPare trials | `4_corpus_scale_validation.py` | `compare_trials_search_debt.json` | `compare_mini.py` |
-| The search debt on leaderboards | `6_leaderboards_and_fdr.py` | `leaderboard_depth_debt_inflation.json`, `leaderboard_per_benchmark_slopes.json` | `pwc_full.py` |
+| The search debt on leaderboards | `6_leaderboards_and_peeking.py` | `leaderboard_depth_debt_inflation.json`, `leaderboard_per_benchmark_slopes.json` | `pwc_full.py` |
 | The debt and the score gap of the model search on five tasks | `numbers_main.py`, `numbers_supplement.py` | `model_search_debt.json`, `data_snooping_scaling_summary.json`, `data_snooping_scaling_per_cell.jsonl` | `model_search_debt.py`, `data_snooping_logK_scaling.py` |
 | The five enumerated times, and the report at the maximum of a wealth process | `numbers_ledger.py` | `worked_instance_ledger.json`, `reporting_rule_ledger.json` | `worked_instance_ledger.py`, `reporting_rules.py` |
 | The best-of-`K` selection among i.i.d. continuous scores, the factor of the hot-hand selection, the two-step time, the example of dependent looks | `numbers_main.py` | none: closed forms and exact enumerations | |
@@ -108,7 +108,7 @@ The five numbered notebooks and `numbers_timing_panel.py` are on the search debt
 | `2_body_numbers.py` | Summary numbers of a declared hypothesis tree, best-arm selection, the type-I error of repeated looks and the two corpora of the figure `real-corpus-deployment`. |
 | `4_corpus_scale_validation.py` | The search debt on the COMPare trials. |
 | `5_branch_libraries.py` | The search debt on the trial registry: the suppression and undeclared-search debts and their matcher sensitivity. |
-| `6_leaderboards_and_fdr.py` | The growth of the search debt on the leaderboards, and the type-I error of repeated looks. |
+| `6_leaderboards_and_peeking.py` | The growth of the search debt on the leaderboards, and the type-I error of repeated looks. |
 | `numbers_timing_panel.py` | The timing panel on the click streams built from the Upworthy Research Archive, and the paper's table `upworthy_timing_reports`. |
 
 The others are on the survival pair, the anticipation debt and the ledger:

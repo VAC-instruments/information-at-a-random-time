@@ -30,7 +30,7 @@
 #
 # Output
 #
-# * `../results/numbers_6_leaderboards_and_fdr.json`
+# * `../results/numbers_6_leaderboards_and_peeking.json`
 
 # %%
 import hashlib
@@ -378,6 +378,6 @@ places = {
 for name, group in places.items():
     print(name, {k: v for k, v in group.items() if k != "_in"})
 
-out = RESULTS / "numbers_6_leaderboards_and_fdr.json"
+out = RESULTS / "numbers_6_leaderboards_and_peeking.json"
 out.write_text(json.dumps({**numbers, **places}, indent=2, sort_keys=True) + "\n")
 print(f"wrote results/{out.name}")

@@ -37,7 +37,7 @@ jobs:
         # The include list names the folder's notebooks.
         include:
           - paper: information-at-a-random-time
-            notebooks: "1_figures_dashboard.py 2_body_numbers.py 4_corpus_scale_validation.py 5_branch_libraries.py 6_leaderboards_and_fdr.py eval_reproduction.py figures_eval.py figures_ledger.py figures_main.py numbers_ledger.py numbers_main.py numbers_supplement.py numbers_timing_panel.py webpage_animations.py"
+            notebooks: "1_figures_dashboard.py 2_body_numbers.py 4_corpus_scale_validation.py 5_branch_libraries.py 6_leaderboards_and_peeking.py eval_reproduction.py figures_eval.py figures_ledger.py figures_main.py numbers_ledger.py numbers_main.py numbers_supplement.py numbers_timing_panel.py webpage_animations.py"
     defaults:
       run:
         shell: bash
