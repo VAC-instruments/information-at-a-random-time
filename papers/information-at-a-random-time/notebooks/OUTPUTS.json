@@ -4,11 +4,11 @@
     "notebooks/1_figures_dashboard.py": {
       "source_sha256": "5e4b02fff7f259fdb290e8b9a5a3e28f4908c45033f51bfa59fab8616864ddaa",
       "executed": "notebooks/1_figures_dashboard.ipynb",
-      "executed_sha256": "2b97f662116d10a20fe49af8aab94f419bb9c571f0999caf020cc19cd616995a",
+      "executed_sha256": "4b2ce2beded8e613fe5d993a44569897a488f47e7ec4c60cc2d8ab2796e68401",
       "inputs": {
         "results/best_arm_budget.json": "d1cf88b99bc987ad06480a9f668492d8dcb3fcd23d4d68e68fda5b753ade5cae",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
         "results/structured_search_debt_tree.json": "aa3f73531ac5a421ba4e95edc6e737401442b6ead4e5b90da7c13709a7941841"
@@ -117,17 +117,17 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T223720Z-c3e0",
-      "wall_s": 7.0
+      "ran": "20261212T234846Z-143e",
+      "wall_s": 6.1
     },
     "notebooks/2_body_numbers.py": {
       "source_sha256": "7298d7f86fffb24848468a47887f7198c1de4029038a66e120178cac0b36fbf3",
       "executed": "notebooks/2_body_numbers.ipynb",
-      "executed_sha256": "9129820a6a6779413ec709d31d86328199b68f11ab88401111ac9881abff8eb3",
+      "executed_sha256": "3df3be711ba8383c6be60f8eeced7f0cc150d3b4112f5b008eba727c12559c26",
       "inputs": {
         "results/best_arm_budget.json": "d1cf88b99bc987ad06480a9f668492d8dcb3fcd23d4d68e68fda5b753ade5cae",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561",
         "results/structured_search_debt_tree.json": "aa3f73531ac5a421ba4e95edc6e737401442b6ead4e5b90da7c13709a7941841"
       },
@@ -171,13 +171,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T223802Z-afe5",
-      "wall_s": 2.5
+      "ran": "20261212T234920Z-7b59",
+      "wall_s": 2.4
     },
     "notebooks/4_corpus_scale_validation.py": {
       "source_sha256": "149b78eaaf760838b1e5ac52c4b1bac31167ab8f61d80e7b5199575b4e59d2cf",
       "executed": "notebooks/4_corpus_scale_validation.ipynb",
-      "executed_sha256": "567289bae041e6b6bb3cfe2339a307ca46a87f7dbdc629ff2fa5860cc9647fce",
+      "executed_sha256": "9c8941b7f77b453f86c3386b189c3223ae93d03fb769b40acee5c9b9df973774",
       "inputs": {
         "results/compare_trials_search_debt.json": "291916ec427894feee6f58ebd50c516d0b6a73057a7e60c81d7af5794dfbf0ae"
       },
@@ -192,7 +192,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -226,13 +226,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T223838Z-7069",
-      "wall_s": 2.6
+      "ran": "20261212T235002Z-742b",
+      "wall_s": 2.3
     },
     "notebooks/5_branch_libraries.py": {
       "source_sha256": "f03d6ccbcf492d10e33a583cb2d3f8acdde7f50929a7f27499d07c916e5a18b3",
       "executed": "notebooks/5_branch_libraries.ipynb",
-      "executed_sha256": "8b1b8be561cd2ce90f0b18d9c00d0224013be36f55b6069141182c2b6e74cc2b",
+      "executed_sha256": "c66626c30d84ca29cf462934cc115fd255ea5a769d248f929c9d00e098c402c2",
       "inputs": {
         "results/current_record_concordance.json": "f40389b4643d60e8b42355ee1a2fb344f2b31eb9c7822be77fa7999b776e3fe5",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf"
@@ -247,7 +247,7 @@
         "results/e_inflation_ledger_per_cell.jsonl": "f52c96190ac9b8f89b14b304ea8e1156ecbe3c8a6b09c029270a4f9fd83f8b67",
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -282,15 +282,15 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T223919Z-ccc4",
-      "wall_s": 3.2
+      "ran": "20261212T235043Z-7479",
+      "wall_s": 2.6
     },
     "notebooks/6_leaderboards_and_fdr.py": {
       "source_sha256": "0921f5a035fa4a677a8bf6ab010fcc9ec10709dfc22b0113a463f0e079a2e7e7",
       "executed": "notebooks/6_leaderboards_and_fdr.ipynb",
-      "executed_sha256": "54c57401d99cffcbac4d7db6e5bd85894e9868f003dd7b3285b4e74c99ca3e7c",
+      "executed_sha256": "e2f6480adc377ddddebbd9beca67d1f335e631cb428161a34f562839c46e741b",
       "inputs": {
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/peeking_dichotomy_type_i.json": "f0ed0b70123caae65f10099816c46e48f37f044b3a950b4437011f9e7545e561"
       },
@@ -342,13 +342,13 @@
           "numpy": "2.4.4"
         }
       },
-      "ran": "20261212T224001Z-6ade",
-      "wall_s": 2.3
+      "ran": "20261212T235120Z-d72f",
+      "wall_s": 2.8
     },
     "notebooks/eval_reproduction.py": {
       "source_sha256": "c9842a61994019efbb5c3d7f7892ef553a81ac7d3549fef250757e2ad62d8c70",
       "executed": "notebooks/eval_reproduction.ipynb",
-      "executed_sha256": "789028048f3054a5ed40446eb6868b443e311d04cd2ea511f28f56a27cb5d405",
+      "executed_sha256": "533606d7cf89c9fe8c08094da35bbaef96310d5d77093b47b11ecff3a492b4a1",
       "inputs": {
         "results/data_snooping_scaling_summary.json": "36149ee21e820a9bbe325ac5e3d9f3e3a418940f1a6a6160dcd7525f95b567fb",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
@@ -368,7 +368,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
         "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
@@ -419,13 +419,13 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261212T224047Z-5114",
-      "wall_s": 5.1
+      "ran": "20261212T235202Z-23bd",
+      "wall_s": 4.5
     },
     "notebooks/figures_eval.py": {
       "source_sha256": "21eb63a104042ffa96e791c218884b86a2c2aa11c137b18d553f63a8b402fc30",
       "executed": "notebooks/figures_eval.ipynb",
-      "executed_sha256": "9ce9f9340f66d58e8c5987015c4eb1098a3327e3e7f0d50975b88fbee72b98e8",
+      "executed_sha256": "6b2f2ca486b0bdcf54ae05b6a84a3219a4c1274ff55791479983f989fcb4739b",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -443,7 +443,7 @@
         "results/e_inflation_ledger_per_cell.jsonl": "f52c96190ac9b8f89b14b304ea8e1156ecbe3c8a6b09c029270a4f9fd83f8b67",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
         "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
@@ -548,13 +548,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T233059Z-6433",
-      "wall_s": 7.9
+      "ran": "20261212T235238Z-2eb9",
+      "wall_s": 12.2
     },
     "notebooks/figures_ledger.py": {
       "source_sha256": "639ffc351542325fac96e53489d4b03e633d7e1473fb054c7925d57f63e73ddc",
       "executed": "notebooks/figures_ledger.ipynb",
-      "executed_sha256": "9f45c025a19555e51e5fcc43533b4993ccc7b0b4957fdc36bf011f0737ee0bf3",
+      "executed_sha256": "5977291db6d65eb80c2562082f438bc5f6ea0b8f8ba254d9e0604adb2e215a7d",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -573,7 +573,7 @@
         "results/e_inflation_ledger_per_cell.jsonl": "f52c96190ac9b8f89b14b304ea8e1156ecbe3c8a6b09c029270a4f9fd83f8b67",
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -668,13 +668,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T224216Z-f6f1",
-      "wall_s": 5.2
+      "ran": "20261212T235329Z-1ac0",
+      "wall_s": 6.0
     },
     "notebooks/figures_main.py": {
       "source_sha256": "b1b4820cc614b401ad9be7550d96e9ee262ae901018adc558fa94649c9e5f66c",
       "executed": "notebooks/figures_main.ipynb",
-      "executed_sha256": "358f2041d18219c84e70a53f63a71f1021ce903a26b8ce49fa31f675d6685588",
+      "executed_sha256": "5c3fc392540fad6cf738a9196531f2a9e3ba2bebbf355e6a3d30ed36b096c8c3",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -693,7 +693,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -818,13 +818,13 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T233143Z-c679",
-      "wall_s": 8.4
+      "ran": "20261212T235416Z-a903",
+      "wall_s": 8.3
     },
     "notebooks/numbers_ledger.py": {
       "source_sha256": "22ab831063b15e41da233c7d05cba8c61075508d0616043561d349508670d12c",
       "executed": "notebooks/numbers_ledger.ipynb",
-      "executed_sha256": "03c17bc9f04e0b5800db1e804991c09e6c62bfc12e94148fc040219f4cb13df5",
+      "executed_sha256": "745b2381046575b78ce5dea36d80bee5e37d714373db283790a16d0d332e8899",
       "inputs": {
         "reproduce/worked_instance_field.py": "6f848787b4fdfc2ee291b5949547e9ec68e322c219b198a20e0984f7255423fa",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
@@ -842,7 +842,7 @@
         "results/e_inflation_ledger_per_cell.jsonl": "f52c96190ac9b8f89b14b304ea8e1156ecbe3c8a6b09c029270a4f9fd83f8b67",
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -879,13 +879,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T224351Z-a806",
-      "wall_s": 2.7
+      "ran": "20261212T235501Z-9474",
+      "wall_s": 2.4
     },
     "notebooks/numbers_main.py": {
       "source_sha256": "726e4014c911197ddd38bdcdc1a340eadd50f58750e21666c054e16a0429d970",
       "executed": "notebooks/numbers_main.ipynb",
-      "executed_sha256": "688171bb15de149f68e68165d4f0d76d4cf0f28bc4740fb9ccea1b93848eaa4e",
+      "executed_sha256": "e90b7c24910406b58f93a648381be297fdcb87d241b18ea62f6ba6e01bd2f95a",
       "inputs": {
         "reproduce/hot_hand_rate.py": "6d3b8ff78b2e303385788a7950a1181e319b9bbdb0d3df710afa24366dab18fb",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c"
@@ -902,7 +902,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
         "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
@@ -950,13 +950,13 @@
           "scipy": "1.17.1"
         }
       },
-      "ran": "20261212T224423Z-c612",
-      "wall_s": 5.3
+      "ran": "20261212T235550Z-56e3",
+      "wall_s": 5.2
     },
     "notebooks/numbers_supplement.py": {
       "source_sha256": "3f78a2dda1d6d8cd231797a4d9ec1c4d5b53847dbc8a68a12966b5942d87be12",
       "executed": "notebooks/numbers_supplement.ipynb",
-      "executed_sha256": "02da12d4349179014b230c4abe73e0caf95e7f875e9f70b53e95d3e50cd77e33",
+      "executed_sha256": "de23b2329b068d93edf54a491c1561778b85c161fca203964a4e9b9031d20750",
       "inputs": {
         "reproduce/data_snooping_logK_scaling.py": "3e8de7edda3b11e040c00ebc907a88060ded383ad3a4bc1f02fa96d3b8709afe",
         "reproduce/hot_hand_rate.py": "6d3b8ff78b2e303385788a7950a1181e319b9bbdb0d3df710afa24366dab18fb",
@@ -979,7 +979,7 @@
         "results/e_inflation_ledger_per_cell.jsonl": "f52c96190ac9b8f89b14b304ea8e1156ecbe3c8a6b09c029270a4f9fd83f8b67",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
         "results/numbers_2_body_numbers.json": "327f3a687d68c6e73a60f4f5b17545e8eaf2cd434574a198b9ceeac88561a7b1",
@@ -1057,13 +1057,13 @@
           "threadpoolctl": "3.7.0"
         }
       },
-      "ran": "20261212T233230Z-252b",
-      "wall_s": 19.3
+      "ran": "20261212T235633Z-7950",
+      "wall_s": 23.6
     },
     "notebooks/numbers_timing_panel.py": {
       "source_sha256": "2989ef7e84cd133ca6fa87a5fa5c2d2d14ed03fa2753f970dacabd1cc69f5120",
       "executed": "notebooks/numbers_timing_panel.ipynb",
-      "executed_sha256": "121129294541290b82f8f8afcabb1fafef3e0d3b868330f0d8116b7e7349cf0f",
+      "executed_sha256": "d62d9afcdb985d479f812fa119c9dc02bced1c638b3034c45eb1c9f7fa03eec4",
       "inputs": {
         "results/upworthy_anticipation_index_summary.json": "99904fdfa61e77c7efc5b2507ebaf73e4581dd260ecc67d334e043b7911823f2",
         "results/upworthy_timing_panel_summary.json": "c2a968bfda415336d6c57d155fd9a2722b4d8ac51865dbc83927b8fe27dc771e"
@@ -1080,7 +1080,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -1119,13 +1119,13 @@
         "python": "3.12.1",
         "packages": {}
       },
-      "ran": "20261212T224558Z-7b0c",
-      "wall_s": 2.8
+      "ran": "20261212T235730Z-5aa3",
+      "wall_s": 3.7
     },
     "notebooks/webpage_animations.py": {
       "source_sha256": "2f1e81e8cddf357d2e73ec786c28f7307cbe73079e3a2dfadfe80b8dc7455080",
       "executed": "notebooks/webpage_animations.ipynb",
-      "executed_sha256": "53c25e71febe94aa163a2d8eff5aa2ba2d9031e2e5dfa14dd29af0986110a8ab",
+      "executed_sha256": "94c6708d126e2dd5166219a3f0a2867cc01c579b0098902c8071bfddd991526f",
       "inputs": {
         "notebooks/figure_common.py": "1ffa566ec98dea807a5a43887daebb1f496e17a57affa3bea9d0111cd1a66ab0",
         "notebooks/figure_style.py": "aa88b44036c3c83535f7631a11f067ed65b92a4831814edcc459c55d3273c6e8",
@@ -1145,7 +1145,7 @@
         "results/e_inflation_ledger_summary.json": "49b5e959e11a89ebc8391c51ae6d1699b4e2e9bd59b6f9f2c73006bf1df043eb",
         "results/full_scale_search_debt_ledger.json": "bf7b819e7af855d23405c6381aaa57fc242b1a233617a7c249697c4ffc3692cf",
         "results/horizon_scaling.json": "efa88edfd490dcc854e266911d777876b42b180129eb28168c71b1c5c3e14a47",
-        "results/leaderboard_depth_debt_inflation.json": "85b4a43bb5f1e960d5abfab12213e9094a0e227a6179329b86302645260b193b",
+        "results/leaderboard_depth_debt_inflation.json": "f880b3216ef7fb10ced4480ea9517b7df21b79d37964648f9bfd237762c4ddc9",
         "results/leaderboard_per_benchmark_slopes.json": "0731e51adda5227e91b276a5fac7abcc87dcd8ef9b1b19bda11e63f9e1b18f95",
         "results/model_search_debt.json": "53d72ce959ba950168b85907e53367f0a858cb726dc76dfc9db89f9e34b7a65c",
         "results/numbers_1_figures_dashboard.json": "155dd917f38e7ced9a923ffc33fc487d571c2d1ac633c20cf70f6fbf41844013",
@@ -1212,8 +1212,8 @@
           "python_dateutil": "2.9.0.post0"
         }
       },
-      "ran": "20261212T224640Z-33df",
-      "wall_s": 10.3
+      "ran": "20261212T235811Z-fb0f",
+      "wall_s": 8.9
     }
   },
   "images": {

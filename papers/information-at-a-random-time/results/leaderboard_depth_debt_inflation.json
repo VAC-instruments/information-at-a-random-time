@@ -12,7 +12,7 @@
     "H5_imagenetv2_anchor": {
       "source": "Recht et al. 2019 ImageNetV2 via modestyachts imagenet-testbed (Taori et al. 2020)",
       "repo": "https://github.com/modestyachts/imagenet-testbed",
-      "note": "the same file and columns as in pwc_mini.py"
+      "note": "the accuracy table robustness_top1s.csv of imagenet-testbed"
     }
   },
   "achieved_scale": {

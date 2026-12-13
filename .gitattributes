@@ -1,0 +1,4 @@
+# Every file checks out byte for byte as committed, with no line-ending conversion on
+# Windows: the notebooks compare the sha256 of a stored results file with the hash
+# recorded for it.
+* -text
