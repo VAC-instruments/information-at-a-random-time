@@ -213,12 +213,15 @@ places = {
     "registry_in_the_experiments": {
         "_in": "sec:exp-registries",
         "n_trials": registry["provenance"]["n_usable_orig_and_posted"],
-        "switched_fraction": ledger["frac_switched"],
-        "median_debt_switched_nats": switch["median_k_switched"],
-        "median_debt_concordant_nats": switch["median_k_concordant"],
-        "median_debt_gap_nats": switch["obs_median_diff"],
-        "median_debt_gap_ci_level": 0.95,
-        "median_debt_gap_ci_nats": switch["ci95"],
+        "switched_fraction": at(ledger["frac_switched"], "posted results, $"),
+        "median_debt_switched_nats": at(switch["median_k_switched"], "concordant one ($"),
+        "median_debt_concordant_nats": at(switch["median_k_concordant"], "($2.01$ against $"),
+        "median_debt_gap_nats": at(switch["obs_median_diff"], "trial owes $"),
+        "median_debt_gap_ci_level": at(0.95, ["two-sample bootstrap $", "$0.29$; bootstrap $"]),
+        "median_debt_gap_ci_nats": [
+            at(switch["ci95"][0], "$95\\%$ interval $["),
+            at(switch["ci95"][1], "interval $[1.66,"),
+        ],
     },
     "registry_in_its_appendix": {
         "_in": "app:b-exp-registry",
@@ -227,30 +230,41 @@ places = {
         "n_switched_trials": switch["n_switched"],
         "n_concordant_trials": switch["n_concordant"],
         "n_trials_on_the_current_record_page": current_record["page_trials"],
-        "mean_total_debt_nats": ledger["mean_k_total"],
-        "median_total_debt_nats": ledger["median_k_total"],
-        "mean_suppression_debt_nats": ledger["mean_k_supp"],
-        "mean_undeclared_search_debt_nats": ledger["mean_k_add"],
-        "p90_total_debt_nats": ledger["p90_k_total"],
-        "max_total_debt_nats": ledger["max_k_total"],
-        "switched_fraction": ledger["frac_switched"],
-        "matcher_thresholds": [0.4, 0.5, 0.6],
+        "mean_total_debt_nats": at(ledger["mean_k_total"], "total debt is $"),
+        "median_total_debt_nats": at(ledger["median_k_total"], "The median is $"),
+        "mean_suppression_debt_nats": at(ledger["mean_k_supp"], "nats, split $"),
+        "mean_undeclared_search_debt_nats": at(ledger["mean_k_add"], "suppression $+"),
+        "p90_total_debt_nats": at(ledger["p90_k_total"], "percentile $"),
+        "max_total_debt_nats": at(ledger["max_k_total"], "the maximum $"),
+        "switched_fraction": at(ledger["frac_switched"], "By this flag $"),
+        "matcher_thresholds": [
+            at(0.4, "threshold over $\\{"),
+            at(0.5, ["the threshold $", "over $\\{0.4,"]),
+            at(0.6, "over $\\{0.4,0.5,"),
+        ],
         "median_debt_by_threshold_nats": [
-            sensitivity[f"thr_{t}"]["median_k"] for t in (0.4, 0.5, 0.6)
+            at(sensitivity[f"thr_{t}"]["median_k"], anchor)
+            for t, anchor in zip((0.4, 0.5, 0.6), ("debt over $\\{", "over $\\{0.60,", "$\\{0.60,0.79,"), strict=True)
         ],
         "switch_rate_by_threshold": [
-            sensitivity[f"thr_{t}"]["switch_rate"] for t in (0.4, 0.5, 0.6)
+            at(sensitivity[f"thr_{t}"]["switch_rate"], anchor)
+            for t, anchor in zip(
+                (0.4, 0.5, 0.6), ("rate over $\\{", "over $\\{40.4\\%,", "$\\{40.4\\%,45.8\\%,"), strict=True
+            )
         ],
-        "fraction_posting_more_primaries": counts["frac_posted_more_primaries"],
-        "fraction_posting_fewer_primaries": counts["frac_posted_fewer_primaries"],
-        "mean_primary_count_expansion": counts["mean_primary_count_delta"],
-        "median_debt_switched_nats": switch["median_k_switched"],
-        "median_debt_concordant_nats": switch["median_k_concordant"],
-        "median_debt_gap_nats": switch["obs_median_diff"],
-        "median_debt_gap_ci_level": 0.95,
-        "median_debt_gap_ci_nats": switch["ci95"],
-        "rank_biserial_effect": switch["rank_biserial_effect"],
-        "spearman_debt_vs_switch_severity": direction["spearman_k_vs_primary_severity"],
+        "fraction_posting_more_primaries": at(counts["frac_posted_more_primaries"], "primary outcomes, $"),
+        "fraction_posting_fewer_primaries": at(counts["frac_posted_fewer_primaries"], "registered and $"),
+        "mean_primary_count_expansion": at(counts["mean_primary_count_delta"], "expansion of $+"),
+        "median_debt_switched_nats": at(switch["median_k_switched"], "$\\hat K$ is $"),
+        "median_debt_concordant_nats": at(switch["median_k_concordant"], "trials versus $"),
+        "median_debt_gap_nats": at(switch["obs_median_diff"], "median gap of $"),
+        "median_debt_gap_ci_level": at(0.95, "two-sample bootstrap $"),
+        "median_debt_gap_ci_nats": [
+            at(switch["ci95"][0], "confidence interval $["),
+            at(switch["ci95"][1], "interval $[1.66,"),
+        ],
+        "rank_biserial_effect": at(switch["rank_biserial_effect"], "rank-biserial effect $"),
+        "spearman_debt_vs_switch_severity": at(direction["spearman_k_vs_primary_severity"], "Spearman $\\rho="),
     },
 }
 

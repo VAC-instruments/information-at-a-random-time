@@ -242,13 +242,37 @@
       "sec:exp-registries",
       "app:b-exp-registry"
     ],
-    "switched": 2.0057429109586704,
-    "concordant": 0.28768207245178085,
+    "switched": {
+      "value": 2.0057429109586704,
+      "_at": [
+        "concordant one ($",
+        "groups: median $\\hat K$ is $"
+      ]
+    },
+    "concordant": {
+      "value": 0.28768207245178085,
+      "_at": [
+        "($2.01$ against $",
+        "trials versus $"
+      ]
+    },
     "gap_ci": [
-      1.6582280766035327,
-      1.791759469228055
+      {
+        "value": 1.6582280766035327,
+        "_at": [
+          "$95\\%$ interval $[",
+          "confidence interval $["
+        ]
+      },
+      {
+        "value": 1.791759469228055,
+        "_at": "interval $[1.66,"
+      }
     ],
-    "rank_biserial": 0.7496229397723151
+    "rank_biserial": {
+      "value": 0.7496229397723151,
+      "_at": "rank-biserial effect $"
+    }
   },
   "leaderboard_pooled_debt_growth_nats_per_year": {
     "_in": [

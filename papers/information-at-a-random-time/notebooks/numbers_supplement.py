@@ -219,12 +219,32 @@ record(
     "e-inflation-ledger",
     {
         "_in": ["sec:b-boundary", "sec:defects", "sec:exact-checks"],
-        "damped_supermartingale_at_trivial_factor": [exact_arm[t]["by_eprocess"][DAMPED]["E_E_tau"] for t in ("stopping_first_passage_2", "pseudo_stopping_hidden_coin")],
-        "oracle_witness": {t: exact_arm[t]["oracle_witness"]["E_E_tau"] for t in ("last_passage_above_0", "clairvoyant_argmax")},
-        "last_visit_largest_factor_deviation": exact_arm["honest_last_visit_nbhd"]["diagnostics"]["max_abs_M_minus_1"],
-        "last_visit_family_supremum": exact_arm["honest_last_visit_nbhd"]["family_sup_E_E_tau"],
-        "gap_in_nats": {t: exact_arm[t]["collectable_gap_log"] for t in ("honest_last_visit_nbhd", "clairvoyant_argmax")},
-        "family_infimum_range": [min(exact_arm[t]["family_inf_E_E_tau"] for t in ANTICIPATORY), max(exact_arm[t]["family_inf_E_E_tau"] for t in ANTICIPATORY)],
+        "damped_supermartingale_at_trivial_factor": [
+            {"value": exact_arm[t]["by_eprocess"][DAMPED]["E_E_tau"], "at": a}
+            for t, a in (
+                ("stopping_first_passage_2", "supermartingale returns $"),
+                ("pseudo_stopping_hidden_coin", "$0.667$ and $"),
+            )
+        ],
+        "oracle_witness": {
+            t: {"value": exact_arm[t]["oracle_witness"]["E_E_tau"], "at": a}
+            for t, a in (
+                ("last_passage_above_0", ["$\\E[M_\\tau]$ runs from $", "inflated, from $"]),
+                ("clairvoyant_argmax", ["$1.528$ to $", "above $0$ to $"]),
+            )
+        },
+        "last_visit_largest_factor_deviation": {
+            "value": exact_arm["honest_last_visit_nbhd"]["diagnostics"]["max_abs_M_minus_1"],
+            "at": "$\\max_{t,\\omega}|M_t-1|=",
+        },
+        "last_visit_family_supremum": {
+            "value": exact_arm["honest_last_visit_nbhd"]["family_sup_E_E_tau"],
+            "at": "$\\E[E_\\tau]$ is $",
+        },
+        "family_infimum_range": [
+            {"value": min(exact_arm[t]["family_inf_E_E_tau"] for t in ANTICIPATORY), "at": "infimum between $"},
+            {"value": max(exact_arm[t]["family_inf_E_E_tau"] for t in ANTICIPATORY), "at": "$0.320$ and $"},
+        ],
     },
 )
 print(json.dumps(NUMBERS["e-inflation-ledger"], indent=1))
@@ -270,7 +290,6 @@ TILT_NAME = next(n for n in exact_names if n.startswith("exptilt_theta"))
 WALD = next(n for n in gaussian_names if n.startswith("wald_lam+"))
 MIXTURE = next(n for n in gaussian_names if n.startswith("normal_mixture_rho"))
 standard_errors = [(a - 1) / s for r in gaussian_rows if martingale(r["eprocess"]) for a, s in zip(r["a_j"], r["a_j_se"]) if s > 0]
-wald_errors = [abs(a - 1) / s for r in gaussian_rows if r["eprocess"].startswith("wald") for a, s in zip(r["a_j"], r["a_j_se"]) if s > 0]
 assert close(max(standard_errors), overlap["verdicts"]["Q5_price_positive_on_all_stopping_class"]["arm_b_max_a_j_excess_over_1_in_standard_errors"])
 k_values = overlap["arm_b_gaussian_mc"]["config"]["k_values"]
 nested_wald = [overlap_row(gaussian_rows, "nested_first_passage", WALD, k)["price_log_E_E_taustar"] for k in k_values]
@@ -303,33 +322,68 @@ record(
     {
         "_in": ["app:b-deferred-selection", "fig:eval-overlap-staircase"],
         "k_grid": {"exact": sorted({r["k"] for r in exact_rows}), "gaussian": sorted({r["k"] for r in gaussian_rows})},
-        "betting_parameter": name_parameter(BET, "lam"),
-        "tilt_parameter": name_parameter(TILT_NAME, "theta"),
-        "wald_parameter": name_parameter(WALD, "lam"),
-        "mixture_scale": name_parameter(MIXTURE, "rho"),
-        "gaussian_means_in_standard_errors": [min(standard_errors), max(standard_errors)],
-        "wald_means_largest_standard_errors": max(wald_errors),
-        "lowest_mean": min(a for r in gaussian_rows if martingale(r["eprocess"]) for a in r["a_j"]),
-        "class_of_two_price": {f: overlap_row(exact_rows, f, BET, 2)["price_log_E_E_taustar"] for f in ("nested_first_passage", "disjoint_looks")},
+        "betting_parameter": {
+            "value": name_parameter(BET, "lam"),
+            "at": ["$\\xi_s$ at $\\lambda=\\pm", "betting e-process at $\\lambda="],
+        },
+        "tilt_parameter": {"value": name_parameter(TILT_NAME, "theta"), "at": "tilt at $\\theta="},
+        "wald_parameter": {
+            "value": name_parameter(WALD, "lam"),
+            "at": ["X_t-\\lambda^2t/2)$ at $\\lambda=\\pm", "Wald e-process at $\\lambda="],
+        },
+        "mixture_scale": {"value": name_parameter(MIXTURE, "rho"), "at": "$\\lambda\\sim\\mathcal N(0,"},
+        "class_of_two_price": {
+            f: {"value": overlap_row(exact_rows, f, BET, 2)["price_log_E_E_taustar"], "at": a}
+            for f, a in (("nested_first_passage", "already costs $"), ("disjoint_looks", "nested and $"))
+        },
         "smallest_price_at_two_or_more": {
-            "exact": min(r["price_log_E_E_taustar"] for r in exact_rows if martingale(r["eprocess"]) and r["k"] >= 2),
-            "gaussian": min(r["price_log_E_E_taustar"] for r in gaussian_rows if martingale(r["eprocess"]) and r["k"] >= 2),
+            "exact": {
+                "value": min(r["price_log_E_E_taustar"] for r in exact_rows if martingale(r["eprocess"]) and r["k"] >= 2),
+                "at": "exact arm is $",
+            },
         },
-        "wald_nested_price": {"at_4": nested_wald[k_values.index(4)], "at_largest": nested_wald[-1], "largest_move_after_4_bound": plateau_bound},
-        "mixture_price": {
-            "nested_at_4": overlap_row(gaussian_rows, "nested_first_passage", MIXTURE, 4)["price_log_E_E_taustar"],
-            "nested_at_largest": overlap_row(gaussian_rows, "nested_first_passage", MIXTURE, largest_k)["price_log_E_E_taustar"],
-            "disjoint_at_largest": overlap_row(gaussian_rows, "disjoint_looks", MIXTURE, largest_k)["price_log_E_E_taustar"],
+        "wald_nested_price": {
+            "at_4": {"value": nested_wald[k_values.index(4)], "at": "settles at $"},
+            "at_largest": {"value": nested_wald[-1], "at": "doublings, ending at $"},
+            "largest_move_after_4_bound": {"value": plateau_bound, "at": "moves by under $"},
         },
-        "mixture_overlap_ratio_at_largest": {f: overlap_row(gaussian_rows, f, MIXTURE, largest_k)["overlap_ratio_O_k_over_k"] for f in ("nested_first_passage", "disjoint_looks")},
-        "union_bound_over_price_at_largest": {f: union / overlap_row(gaussian_rows, f, WALD, largest_k)["price_log_E_E_taustar"] for f in ("disjoint_looks", "nested_first_passage")},
+        "union_bound_over_price_at_largest": {
+            f: {"value": union / overlap_row(gaussian_rows, f, WALD, largest_k)["price_log_E_E_taustar"], "at": a}
+            for f, a in (("disjoint_looks", "$\\log k$ is $"), ("nested_first_passage", "disjoint price and $"))
+        },
         "damped_control": {
-            arm: {"smallest_mean": min(min(r["a_j"]) for r in rows), "largest_slack": max(r["bound_slack"] for r in rows)}
-            for arm, rows in damped_rows.items()
+            "exact": {
+                "smallest_mean": {"value": min(min(r["a_j"]) for r in damped_rows["exact"]), "at": "$a_j$ is $0.9^9="},
+                "largest_slack": {
+                    "value": max(r["bound_slack"] for r in damped_rows["exact"]),
+                    "at": "$t=9$, and the slack reaches $",
+                },
+            },
+            "gaussian": {
+                "largest_slack": {
+                    "value": max(r["bound_slack"] for r in damped_rows["gaussian"]),
+                    "at": "$t=256$, and the slack reaches $",
+                },
+            },
         },
-        "damped_control_design": {arm: {"bet": damped_bet[arm], "damping": damping[arm]} for arm in DAMPED},
-        "gaussian_smallest_damped_mean_exact": smallest_damped_mean_exact["gaussian"],
-        "gaussian_nested_levels": gaussian_levels,
+        "damped_control_design": {
+            "exact": {
+                "bet": {"value": damped_bet["exact"], "at": "product at $\\lambda="},
+                "damping": {
+                    "value": damping["exact"],
+                    "at": ["$\\lambda=0.6$ damped by $", "exact arm the smallest $a_j$ is $"],
+                },
+            },
+            "gaussian": {
+                "bet": {"value": damped_bet["gaussian"], "at": "martingale at $\\lambda="},
+                "damping": {
+                    "value": damping["gaussian"],
+                    "at": ["$\\lambda=0.1$ damped by $", "Gaussian arm the smallest $a_j$ is $"],
+                },
+            },
+        },
+        "gaussian_smallest_damped_mean_exact": {"value": smallest_damped_mean_exact["gaussian"], "at": "$0.995^{256}="},
+        "gaussian_nested_levels": [{"value": gaussian_levels[0], "at": "evenly from $"}, gaussian_levels[1]],
     },
 )
 print(json.dumps(NUMBERS["overlap-staircase"], indent=1))
@@ -552,16 +606,40 @@ record(
     "data-snooping-scaling",
     {
         "_in": ["fig:eval-data-snooping-scaling", "app:b-exp-model-search"],
-        "debt_level_rounded_outward": outward([debt_tasks[t]["per_K"][k]["debt"] for t in tasks for k in FIT_K], 2),
-        "debt_slope_range_rounded_outward": outward(debt_slopes, 3),
-        "tie_free_debt": {k: tie_free[k]["debt"] for k in ("2", "32", "256")},
+        "debt_level_rounded_outward": [
+            {"value": v, "at": a}
+            for v, a in zip(
+                outward([debt_tasks[t]["per_K"][k]["debt"] for t in tasks for k in FIT_K], 2),
+                ("stays between $", "$0.24$ and $"),
+                strict=True,
+            )
+        ],
+        "debt_slope_range_rounded_outward": [
+            {"value": v, "at": a}
+            for v, a in zip(outward(debt_slopes, 3), ("lies between $-", "$-0.029$ and $-"), strict=True)
+        ],
+        "tie_free_debt": {
+            k: {"value": tie_free[k]["debt"], "at": a}
+            for k, a in (("2", "scores it is $"), ("32", "$K=2$, rises to $"), ("256", "and falls to $"))
+        },
         "best_32_distinct_values": {"adult": best_32["adult"], "other_tasks_least": min(best_32[t] for t in other_tasks)},
-        "untied_top_gap_to_tie_free_rounded_up": outward([untie_gap], 2)[1],
-        "other_tasks_gap_to_tie_free_rounded_up": outward([tie_gap], 2)[1],
-        "adult_debt_rounded_outward": outward(list(adult_debt.values()), 2),
-        "monte_carlo_largest_abs_z": search_mc["max_abs_z"],
-        "gap_constant_share_of_benchmark": {t: benchmark_share(task_rows[t]) for t in ("covertype", "adult", "electricity")},
-        "pool_gap_constant_share_of_benchmark": [benchmark_share(pool_rows[p]) for p in pools],
+        "untied_top_gap_to_tie_free_rounded_up": {"value": outward([untie_gap], 2)[1], "at": "debt within $"},
+        "other_tasks_gap_to_tie_free_rounded_up": {"value": outward([tie_gap], 2)[1], "at": "stays within $"},
+        "adult_debt_rounded_outward": [
+            {"value": v, "at": a}
+            for v, a in zip(outward(list(adult_debt.values()), 2), ("ranges from $", "from $0.24$ to $"), strict=True)
+        ],
+        "monte_carlo_largest_abs_z": {"value": search_mc["max_abs_z"], "at": "lies within $"},
+        "gap_constant_share_of_benchmark": {
+            t: {"value": benchmark_share(task_rows[t]), "at": a}
+            for t, a in (
+                ("covertype", "benchmark: from $"), ("adult", "covertype down to $"), ("electricity", "fitted slope is $")
+            )
+        },
+        "pool_gap_constant_share_of_benchmark": [
+            {"value": benchmark_share(pool_rows[p]), "at": a}
+            for p, a in zip(pools, ("draws, give $", "give $0.87$, $", "$1.54$ and $"), strict=True)
+        ],
         "pool_spread_75_99_gaussian_units": {
             "at": "lies between",
             "short_tasks_rounded_outward": outward([pool_spread[t] for t in short_tasks], 2),

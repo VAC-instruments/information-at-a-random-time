@@ -873,10 +873,13 @@ numbers = {
     },
     "registry_median_search_debt_by_group_nats": {
         "_in": ["sec:exp-registries", "app:b-exp-registry"],
-        "switched": h1["median_k_switched"],
-        "concordant": h1["median_k_concordant"],
-        "gap_ci": h1["ci95"],
-        "rank_biserial": h1["rank_biserial_effect"],
+        "switched": {"value": h1["median_k_switched"], "_at": ["concordant one ($", "groups: median $\\hat K$ is $"]},
+        "concordant": {"value": h1["median_k_concordant"], "_at": ["($2.01$ against $", "trials versus $"]},
+        "gap_ci": [
+            {"value": h1["ci95"][0], "_at": ["$95\\%$ interval $[", "confidence interval $["]},
+            {"value": h1["ci95"][1], "_at": "interval $[1.66,"},
+        ],
+        "rank_biserial": {"value": h1["rank_biserial_effect"], "_at": "rank-biserial effect $"},
     },
     "leaderboard_pooled_debt_growth_nats_per_year": {
         "_in": ["sec:exp-registries", "fig:real-corpus-deployment", "app:b-exp-leaderboards"],

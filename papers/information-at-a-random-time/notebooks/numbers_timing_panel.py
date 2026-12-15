@@ -304,7 +304,7 @@ record(
 record(
     "last_maximum_reading",
     ["interim look. It reads", "is anticipatory and reads"],
-    {"reading": by_unit("lastmax", "debt_excess_over_floor"), "debt": by_unit("lastmax", "debt")},
+    {"reading": by_unit("lastmax", "debt_excess_over_floor")},
 )
 record(
     "last_maximum_floor_multiple",
@@ -349,8 +349,8 @@ for name in ("headline_reading", "maximum_reports_caption", "discovery_reported_
 # %% [markdown]
 # ## The values by the place that prints them
 #
-# The paper prints this study in three places: the introduction, the experiments section, and the
-# appendix section on the timing panel with its table. Each group below lists the values that one place prints.
+# The paper prints this study in the introduction, in the experiments section with its table, and in the
+# appendix section on the timing panel. Each group below lists values printed in the places named by its `_in`.
 
 # %%
 NUMBERS["introduction"] = {
@@ -359,9 +359,20 @@ NUMBERS["introduction"] = {
 }
 NUMBERS["experiments"] = {
     "_in": "sec:exp-click-streams",
-    "last_maximum_reading": by_unit("lastmax", "debt_excess_over_floor"),
-    "last_maximum_index_sd": by_unit("lastmax", "index_sd"),
-    "last_maximum_index_sd_floor": by_unit("lastmax", "index_sd_floor_mean"),
+    "last_maximum_reading": [
+        {"value": v, "at": a}
+        for v, a in zip(
+            by_unit("lastmax", "debt_excess_over_floor"), ("anticipatory and reads $", "clicks and $"), strict=True
+        )
+    ],
+    "last_maximum_index_sd": [
+        {"value": v, "at": a}
+        for v, a in zip(by_unit("lastmax", "index_sd"), ("standard deviation $", "$0.800$ and $"), strict=True)
+    ],
+    "last_maximum_index_sd_floor": [
+        {"value": v, "at": a}
+        for v, a in zip(by_unit("lastmax", "index_sd_floor_mean"), ("a floor of $", "a floor of $"), strict=True)
+    ],
 }
 NUMBERS["timing_panel_appendix"] = {
     "_in": ["app:b-exp-upworthy", "tab:upworthy-timing"],

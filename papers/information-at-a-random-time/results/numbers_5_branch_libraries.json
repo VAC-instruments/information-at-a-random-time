@@ -1,59 +1,167 @@
 {
   "registry_in_its_appendix": {
     "_in": "app:b-exp-registry",
-    "fraction_posting_fewer_primaries": 0.07883594728367821,
-    "fraction_posting_more_primaries": 0.19452561273778998,
+    "fraction_posting_fewer_primaries": {
+      "_at": "registered and $",
+      "value": 0.07883594728367821
+    },
+    "fraction_posting_more_primaries": {
+      "_at": "primary outcomes, $",
+      "value": 0.19452561273778998
+    },
     "matcher_thresholds": [
-      0.4,
-      0.5,
-      0.6
+      {
+        "_at": "threshold over $\\{",
+        "value": 0.4
+      },
+      {
+        "_at": [
+          "the threshold $",
+          "over $\\{0.4,"
+        ],
+        "value": 0.5
+      },
+      {
+        "_at": "over $\\{0.4,0.5,",
+        "value": 0.6
+      }
     ],
-    "max_total_debt_nats": 5.8971538676367405,
-    "mean_primary_count_expansion": 0.5184566760093029,
-    "mean_suppression_debt_nats": 0.7053335696866119,
-    "mean_total_debt_nats": 1.1939986030418874,
-    "mean_undeclared_search_debt_nats": 0.48866503335527534,
+    "max_total_debt_nats": {
+      "_at": "the maximum $",
+      "value": 5.8971538676367405
+    },
+    "mean_primary_count_expansion": {
+      "_at": "expansion of $+",
+      "value": 0.5184566760093029
+    },
+    "mean_suppression_debt_nats": {
+      "_at": "nats, split $",
+      "value": 0.7053335696866119
+    },
+    "mean_total_debt_nats": {
+      "_at": "total debt is $",
+      "value": 1.1939986030418874
+    },
+    "mean_undeclared_search_debt_nats": {
+      "_at": "suppression $+",
+      "value": 0.48866503335527534
+    },
     "median_debt_by_threshold_nats": [
-      0.6013396313068224,
-      0.7864351149835023,
-      1.0986122886681096
+      {
+        "_at": "debt over $\\{",
+        "value": 0.6013396313068224
+      },
+      {
+        "_at": "over $\\{0.60,",
+        "value": 0.7864351149835023
+      },
+      {
+        "_at": "$\\{0.60,0.79,",
+        "value": 1.0986122886681096
+      }
     ],
-    "median_debt_concordant_nats": 0.28768207245178085,
-    "median_debt_gap_ci_level": 0.95,
+    "median_debt_concordant_nats": {
+      "_at": "trials versus $",
+      "value": 0.28768207245178085
+    },
+    "median_debt_gap_ci_level": {
+      "_at": "two-sample bootstrap $",
+      "value": 0.95
+    },
     "median_debt_gap_ci_nats": [
-      1.6582280766035327,
-      1.791759469228055
+      {
+        "_at": "confidence interval $[",
+        "value": 1.6582280766035327
+      },
+      {
+        "_at": "interval $[1.66,",
+        "value": 1.791759469228055
+      }
     ],
-    "median_debt_gap_nats": 1.7180608385068896,
-    "median_debt_switched_nats": 2.0057429109586704,
-    "median_total_debt_nats": 0.7864351149835023,
+    "median_debt_gap_nats": {
+      "_at": "median gap of $",
+      "value": 1.7180608385068896
+    },
+    "median_debt_switched_nats": {
+      "_at": "$\\hat K$ is $",
+      "value": 2.0057429109586704
+    },
+    "median_total_debt_nats": {
+      "_at": "The median is $",
+      "value": 0.7864351149835023
+    },
     "n_concordant_trials": 9093,
     "n_switched_trials": 7676,
     "n_trials": 16769,
     "n_trials_on_the_current_record_page": 1000,
     "n_trials_with_a_posted_primary": 17988,
-    "p90_total_debt_nats": 2.9535201831149047,
-    "rank_biserial_effect": 0.7496229397723151,
-    "spearman_debt_vs_switch_severity": 0.6659989222348974,
+    "p90_total_debt_nats": {
+      "_at": "percentile $",
+      "value": 2.9535201831149047
+    },
+    "rank_biserial_effect": {
+      "_at": "rank-biserial effect $",
+      "value": 0.7496229397723151
+    },
+    "spearman_debt_vs_switch_severity": {
+      "_at": "Spearman $\\rho=",
+      "value": 0.6659989222348974
+    },
     "switch_rate_by_threshold": [
-      0.40384041982229113,
-      0.4577494185699803,
-      0.529727473313853
+      {
+        "_at": "rate over $\\{",
+        "value": 0.40384041982229113
+      },
+      {
+        "_at": "over $\\{40.4\\%,",
+        "value": 0.4577494185699803
+      },
+      {
+        "_at": "$\\{40.4\\%,45.8\\%,",
+        "value": 0.529727473313853
+      }
     ],
-    "switched_fraction": 0.4577494185699803
+    "switched_fraction": {
+      "_at": "By this flag $",
+      "value": 0.4577494185699803
+    }
   },
   "registry_in_the_experiments": {
     "_in": "sec:exp-registries",
-    "median_debt_concordant_nats": 0.28768207245178085,
-    "median_debt_gap_ci_level": 0.95,
+    "median_debt_concordant_nats": {
+      "_at": "($2.01$ against $",
+      "value": 0.28768207245178085
+    },
+    "median_debt_gap_ci_level": {
+      "_at": [
+        "two-sample bootstrap $",
+        "$0.29$; bootstrap $"
+      ],
+      "value": 0.95
+    },
     "median_debt_gap_ci_nats": [
-      1.6582280766035327,
-      1.791759469228055
+      {
+        "_at": "$95\\%$ interval $[",
+        "value": 1.6582280766035327
+      },
+      {
+        "_at": "interval $[1.66,",
+        "value": 1.791759469228055
+      }
     ],
-    "median_debt_gap_nats": 1.7180608385068896,
-    "median_debt_switched_nats": 2.0057429109586704,
+    "median_debt_gap_nats": {
+      "_at": "trial owes $",
+      "value": 1.7180608385068896
+    },
+    "median_debt_switched_nats": {
+      "_at": "concordant one ($",
+      "value": 2.0057429109586704
+    },
     "n_trials": 16769,
-    "switched_fraction": 0.4577494185699803
+    "switched_fraction": {
+      "_at": "posted results, $",
+      "value": 0.4577494185699803
+    }
   },
   "registry_in_the_introduction": {
     "_in": "sec:intro",

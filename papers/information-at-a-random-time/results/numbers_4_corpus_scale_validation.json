@@ -82,12 +82,27 @@
  },
  "compare_in_the_experiments": {
   "_in": "sec:exp-registries",
-  "median_debt_flagged_nats": 0.9808292530117262,
-  "median_debt_unflagged_nats": 0.1823215567939546,
-  "median_group_gap_nats": 0.7985076962177716,
+  "median_debt_flagged_nats": {
+   "value": 0.9808292530117262,
+   "_at": "$\\hat K$ is $"
+  },
+  "median_debt_unflagged_nats": {
+   "value": 0.1823215567939546,
+   "_at": "letter and $"
+  },
+  "median_group_gap_nats": {
+   "value": 0.7985076962177716,
+   "_at": "other $9$ (gap $"
+  },
   "group_gap_ci_nats": [
-   0.2876820724517809,
-   0.9852836033611064
+   {
+    "value": 0.2876820724517809,
+    "_at": "$0.80$, interval $["
+   },
+   {
+    "value": 0.9852836033611064,
+    "_at": "interval $[0.29,"
+   }
   ],
   "n_flagged_trials": 55,
   "n_unflagged_trials": 9
@@ -99,19 +114,55 @@
   "n_trials_with_final_decision": 64,
   "n_flagged_trials": 55,
   "n_unflagged_trials": 9,
-  "mean_total_debt_nats": 1.186364393370645,
-  "median_total_debt_nats": 0.7985076962177716,
-  "mean_suppression_debt_nats": 0.7434482109754416,
-  "mean_undeclared_search_debt_nats": 0.4429161823952033,
-  "max_total_debt_nats": 4.3481250829982,
-  "median_debt_flagged_nats": 0.9808292530117262,
-  "median_debt_unflagged_nats": 0.1823215567939546,
-  "median_group_gap_nats": 0.7985076962177716,
-  "group_gap_ci_level": 0.95,
+  "mean_total_debt_nats": {
+   "value": 1.186364393370645,
+   "_at": "total debt is $"
+  },
+  "median_total_debt_nats": {
+   "value": 0.7985076962177716,
+   "_at": "The median is $"
+  },
+  "mean_suppression_debt_nats": {
+   "value": 0.7434482109754416,
+   "_at": "nats, split $"
+  },
+  "mean_undeclared_search_debt_nats": {
+   "value": 0.4429161823952033,
+   "_at": "suppression $+"
+  },
+  "max_total_debt_nats": {
+   "value": 4.3481250829982,
+   "_at": "the maximum $"
+  },
+  "median_debt_flagged_nats": {
+   "value": 0.9808292530117262,
+   "_at": "$\\hat K$ is $"
+  },
+  "median_debt_unflagged_nats": {
+   "value": 0.1823215567939546,
+   "_at": "trials versus $"
+  },
+  "median_group_gap_nats": {
+   "value": 0.7985076962177716,
+   "_at": "median gap of $"
+  },
+  "group_gap_ci_level": {
+   "value": 0.95,
+   "_at": "two-sample bootstrap $"
+  },
   "group_gap_ci_nats": [
-   0.2876820724517809,
-   0.9852836033611064
+   {
+    "value": 0.2876820724517809,
+    "_at": "confidence interval $["
+   },
+   {
+    "value": 0.9852836033611064,
+    "_at": "interval $[0.29,"
+   }
   ],
-  "group_gap_permutation_p": 0.0127
+  "group_gap_permutation_p": {
+   "value": 0.0127,
+   "_at": "(permutation $p="
+  }
  }
 }

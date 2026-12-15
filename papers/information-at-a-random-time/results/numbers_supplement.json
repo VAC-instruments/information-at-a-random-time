@@ -66,22 +66,48 @@
    "sec:exact-checks"
   ],
   "damped_supermartingale_at_trivial_factor": [
-   0.667248341732541,
-   0.7403756233491
+   {
+    "value": 0.667248341732541,
+    "at": "supermartingale returns $"
+   },
+   {
+    "value": 0.7403756233491,
+    "at": "$0.667$ and $"
+   }
   ],
   "oracle_witness": {
-   "last_passage_above_0": 1.5277044869407892,
-   "clairvoyant_argmax": 2.740467281313297
+   "last_passage_above_0": {
+    "value": 1.5277044869407892,
+    "at": [
+     "$\\E[M_\\tau]$ runs from $",
+     "inflated, from $"
+    ]
+   },
+   "clairvoyant_argmax": {
+    "value": 2.740467281313297,
+    "at": [
+     "$1.528$ to $",
+     "above $0$ to $"
+    ]
+   }
   },
-  "last_visit_largest_factor_deviation": 31.61518541104642,
-  "last_visit_family_supremum": 0.9569212826960001,
-  "gap_in_nats": {
-   "honest_last_visit_nbhd": 0.9478799770542196,
-   "clairvoyant_argmax": 0.023399581656843416
+  "last_visit_largest_factor_deviation": {
+   "value": 31.61518541104642,
+   "at": "$\\max_{t,\\omega}|M_t-1|="
+  },
+  "last_visit_family_supremum": {
+   "value": 0.9569212826960001,
+   "at": "$\\E[E_\\tau]$ is $"
   },
   "family_infimum_range": [
-   0.32048329014502247,
-   0.5612442847144447
+   {
+    "value": 0.32048329014502247,
+    "at": "infimum between $"
+   },
+   {
+    "value": 0.5612442847144447,
+    "at": "$0.320$ and $"
+   }
   ]
  },
  "overlap-staircase": {
@@ -108,65 +134,123 @@
     64
    ]
   },
-  "betting_parameter": 0.6,
-  "tilt_parameter": 0.5,
-  "wald_parameter": 0.1,
-  "mixture_scale": 0.1,
-  "gaussian_means_in_standard_errors": [
-   -4.097734237614769,
-   1.222011831365514
-  ],
-  "wald_means_largest_standard_errors": 1.218644736931556,
-  "lowest_mean": 0.9718537976060772,
+  "betting_parameter": {
+   "value": 0.6,
+   "at": [
+    "$\\xi_s$ at $\\lambda=\\pm",
+    "betting e-process at $\\lambda="
+   ]
+  },
+  "tilt_parameter": {
+   "value": 0.5,
+   "at": "tilt at $\\theta="
+  },
+  "wald_parameter": {
+   "value": 0.1,
+   "at": [
+    "X_t-\\lambda^2t/2)$ at $\\lambda=\\pm",
+    "Wald e-process at $\\lambda="
+   ]
+  },
+  "mixture_scale": {
+   "value": 0.1,
+   "at": "$\\lambda\\sim\\mathcal N(0,"
+  },
   "class_of_two_price": {
-   "nested_first_passage": 0.40782689648060455,
-   "disjoint_looks": 0.4433452526327057
+   "nested_first_passage": {
+    "value": 0.40782689648060455,
+    "at": "already costs $"
+   },
+   "disjoint_looks": {
+    "value": 0.4433452526327057,
+    "at": "nested and $"
+   }
   },
   "smallest_price_at_two_or_more": {
-   "exact": 0.11857091839244678,
-   "gaussian": 0.06990423658781579
+   "exact": {
+    "value": 0.11857091839244678,
+    "at": "exact arm is $"
+   }
   },
   "wald_nested_price": {
-   "at_4": 0.1600643180582529,
-   "at_largest": 0.16214432252098845,
-   "largest_move_after_4_bound": 0.003
-  },
-  "mixture_price": {
-   "nested_at_4": 0.07117327973487693,
-   "nested_at_largest": 0.0712738779053437,
-   "disjoint_at_largest": 0.6981022232013624
-  },
-  "mixture_overlap_ratio_at_largest": {
-   "nested_first_passage": 0.9775823102939271,
-   "disjoint_looks": 0.9619127292657514
+   "at_4": {
+    "value": 0.1600643180582529,
+    "at": "settles at $"
+   },
+   "at_largest": {
+    "value": 0.16214432252098845,
+    "at": "doublings, ending at $"
+   },
+   "largest_move_after_4_bound": {
+    "value": 0.003,
+    "at": "moves by under $"
+   }
   },
   "union_bound_over_price_at_largest": {
-   "disjoint_looks": 4.181453610201031,
-   "nested_first_passage": 25.64926738536487
+   "disjoint_looks": {
+    "value": 4.181453610201031,
+    "at": "$\\log k$ is $"
+   },
+   "nested_first_passage": {
+    "value": 25.64926738536487,
+    "at": "disjoint price and $"
+   }
   },
   "damped_control": {
    "exact": {
-    "smallest_mean": 0.387420488999995,
-    "largest_slack": 1.5453767468553428
+    "smallest_mean": {
+     "value": 0.387420488999995,
+     "at": "$a_j$ is $0.9^9="
+    },
+    "largest_slack": {
+     "value": 1.5453767468553428,
+     "at": "$t=9$, and the slack reaches $"
+    }
    },
    "gaussian": {
-    "smallest_mean": 0.27499653903032767,
-    "largest_slack": 2.873369005704627
+    "largest_slack": {
+     "value": 2.873369005704627,
+     "at": "$t=256$, and the slack reaches $"
+    }
    }
   },
   "damped_control_design": {
    "exact": {
-    "bet": 0.6,
-    "damping": 0.9
+    "bet": {
+     "value": 0.6,
+     "at": "product at $\\lambda="
+    },
+    "damping": {
+     "value": 0.9,
+     "at": [
+      "$\\lambda=0.6$ damped by $",
+      "exact arm the smallest $a_j$ is $"
+     ]
+    }
    },
    "gaussian": {
-    "bet": 0.1,
-    "damping": 0.995
+    "bet": {
+     "value": 0.1,
+     "at": "martingale at $\\lambda="
+    },
+    "damping": {
+     "value": 0.995,
+     "at": [
+      "$\\lambda=0.1$ damped by $",
+      "Gaussian arm the smallest $a_j$ is $"
+     ]
+    }
    }
   },
-  "gaussian_smallest_damped_mean_exact": 0.27714603575484426,
+  "gaussian_smallest_damped_mean_exact": {
+   "value": 0.27714603575484426,
+   "at": "$0.995^{256}="
+  },
   "gaussian_nested_levels": [
-   0.25,
+   {
+    "value": 0.25,
+    "at": "evenly from $"
+   },
    3.0
   ]
  },
@@ -176,38 +260,92 @@
    "app:b-exp-model-search"
   ],
   "debt_level_rounded_outward": [
-   0.24,
-   0.44
+   {
+    "value": 0.24,
+    "at": "stays between $"
+   },
+   {
+    "value": 0.44,
+    "at": "$0.24$ and $"
+   }
   ],
   "debt_slope_range_rounded_outward": [
-   -0.029,
-   -0.007
+   {
+    "value": -0.029,
+    "at": "lies between $-"
+   },
+   {
+    "value": -0.007,
+    "at": "$-0.029$ and $-"
+   }
   ],
   "tie_free_debt": {
-   "2": 0.24950878160183693,
-   "32": 0.43409713810817613,
-   "256": 0.30751090957777355
+   "2": {
+    "value": 0.24950878160183693,
+    "at": "scores it is $"
+   },
+   "32": {
+    "value": 0.43409713810817613,
+    "at": "$K=2$, rises to $"
+   },
+   "256": {
+    "value": 0.30751090957777355,
+    "at": "and falls to $"
+   }
   },
   "best_32_distinct_values": {
    "adult": 3,
    "other_tasks_least": 20
   },
-  "untied_top_gap_to_tie_free_rounded_up": 0.01,
-  "other_tasks_gap_to_tie_free_rounded_up": 0.02,
+  "untied_top_gap_to_tie_free_rounded_up": {
+   "value": 0.01,
+   "at": "debt within $"
+  },
+  "other_tasks_gap_to_tie_free_rounded_up": {
+   "value": 0.02,
+   "at": "stays within $"
+  },
   "adult_debt_rounded_outward": [
-   0.24,
-   0.36
+   {
+    "value": 0.24,
+    "at": "ranges from $"
+   },
+   {
+    "value": 0.36,
+    "at": "from $0.24$ to $"
+   }
   ],
-  "monte_carlo_largest_abs_z": 2.4871995334762915,
+  "monte_carlo_largest_abs_z": {
+   "value": 2.4871995334762915,
+   "at": "lies within $"
+  },
   "gap_constant_share_of_benchmark": {
-   "covertype": 0.30604332748247876,
-   "adult": 0.056976271544803336,
-   "electricity": 0.9178197708281981
+   "covertype": {
+    "value": 0.30604332748247876,
+    "at": "benchmark: from $"
+   },
+   "adult": {
+    "value": 0.056976271544803336,
+    "at": "covertype down to $"
+   },
+   "electricity": {
+    "value": 0.9178197708281981,
+    "at": "fitted slope is $"
+   }
   },
   "pool_gap_constant_share_of_benchmark": [
-   0.8741404811694448,
-   1.5407355546195671,
-   1.2804458065096298
+   {
+    "value": 0.8741404811694448,
+    "at": "draws, give $"
+   },
+   {
+    "value": 1.5407355546195671,
+    "at": "give $0.87$, $"
+   },
+   {
+    "value": 1.2804458065096298,
+    "at": "$1.54$ and $"
+   }
   ],
   "pool_spread_75_99_gaussian_units": {
    "at": "lies between",

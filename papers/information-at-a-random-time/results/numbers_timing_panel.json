@@ -69,10 +69,6 @@
   "reading": [
    0.790604626622286,
    0.7885463013156373
-  ],
-  "debt": [
-   0.7913617398922357,
-   0.7892584614225164
   ]
  },
  "last_maximum_floor_multiple": {
@@ -154,16 +150,34 @@
  "experiments": {
   "_in": "sec:exp-click-streams",
   "last_maximum_reading": [
-   0.790604626622286,
-   0.7885463013156373
+   {
+    "value": 0.790604626622286,
+    "at": "anticipatory and reads $"
+   },
+   {
+    "value": 0.7885463013156373,
+    "at": "clicks and $"
+   }
   ],
   "last_maximum_index_sd": [
-   0.7997902265518804,
-   0.7935703603710514
+   {
+    "value": 0.7997902265518804,
+    "at": "standard deviation $"
+   },
+   {
+    "value": 0.7935703603710514,
+    "at": "$0.800$ and $"
+   }
   ],
   "last_maximum_index_sd_floor": [
-   0.04326458322655734,
-   0.04260338052489682
+   {
+    "value": 0.04326458322655734,
+    "at": "a floor of $"
+   },
+   {
+    "value": 0.04260338052489682,
+    "at": "a floor of $"
+   }
   ]
  },
  "timing_panel_appendix": {

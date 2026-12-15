@@ -350,7 +350,10 @@ places = {
         "_in": "sec:exp-registries",
         "n_leaderboards_with_slope": len(sloped),
         "n_positive_slopes": n_positive,
-        "pooled_slope_nats_per_year": pooled["pooled_slope_nats_per_year"],
+        "pooled_slope_nats_per_year": {
+            "_at": ["Leaderboard debt climbs by a pooled $", "that allows for their spread, is $"],
+            "value": pooled["pooled_slope_nats_per_year"],
+        },
     },
     "leaderboards_in_their_appendix": {
         "_in": "app:b-exp-leaderboards",
